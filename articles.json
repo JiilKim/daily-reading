@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 06:50:54",
+  "last_updated": "2026-11-30 08:21:57",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -72,15 +72,6 @@
       "category": "Video",
       "date": "2026-11-27",
       "image_url": "https://i3.ytimg.com/vi/NP7IBdR0imE/hqhqdefault.jpg"
-    },
-    {
-      "title_en": "여행사 대표가 꼽은 최고의 항공사 (마이리얼트립 이동건 대표)",
-      "description_en": "여행사 대표가 꼽은 최고의 항공사 (마이리얼트립 이동건 대표)",
-      "url": "https://www.youtube.com/shorts/VF9L3fADITs",
-      "source": "B_ZCF YouTube",
-      "category": "Video",
-      "date": "2026-11-27",
-      "image_url": "https://i3.ytimg.com/vi/VF9L3fADITs/hqhqdefault.jpg"
     },
     {
       "title_en": "성공하는 사람 특 : 이번에도 안될거야 (토스 이승건 대표)",
@@ -207,9 +198,284 @@
       "category": "Video",
       "date": "2026-11-29",
       "image_url": "https://i1.ytimg.com/vi/TkwOD9vh0D0/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "한국인 정체성을 왜 지워? (마이리얼트립 이동건 대표)",
+      "description_en": "한국인 정체성을 왜 지워? (마이리얼트립 이동건 대표)",
+      "url": "https://www.youtube.com/shorts/9vyl98rFjpA",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-11-30",
+      "image_url": "https://i2.ytimg.com/vi/9vyl98rFjpA/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "비전 없어도 사업해도 된다 (마이리얼트립 이동건 대표)",
+      "description_en": "비전 없어도 사업해도 된다 (마이리얼트립 이동건 대표)",
+      "url": "https://www.youtube.com/shorts/bJAHLiI2mLg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-11-30",
+      "image_url": "https://i3.ytimg.com/vi/bJAHLiI2mLg/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "아이템도 없는데 투자 받은 이유 (마이리얼트립 이동건 대표)",
+      "description_en": "아이템도 없는데 투자 받은 이유 (마이리얼트립 이동건 대표)",
+      "url": "https://www.youtube.com/shorts/Au-va9AqkI0",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-11-30",
+      "image_url": "https://i2.ytimg.com/vi/Au-va9AqkI0/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "디자이너가 개발하는 시대 (마이리얼트립 이동건 대표)",
+      "description_en": "디자이너가 개발하는 시대 (마이리얼트립 이동건 대표)",
+      "url": "https://www.youtube.com/shorts/Pic442ckP-o",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-11-30",
+      "image_url": "https://i1.ytimg.com/vi/Pic442ckP-o/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "파리까지 가서 왜 한인민박 (마이리얼트립 이동건 대표)",
+      "description_en": "파리까지 가서 왜 한인민박 (마이리얼트립 이동건 대표)",
+      "url": "https://www.youtube.com/shorts/ZeWrJOq9Z9c",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-11-30",
+      "image_url": "https://i3.ytimg.com/vi/ZeWrJOq9Z9c/hqhqdefault.jpg"
     }
   ],
   "articles": [
+    {
+      "title_en": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "인공지능은 우리에게서 무엇을 배우며, 우리는 인공지능으로부터 어떻게 배울 수 있는가",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+      "url": "https://www.nature.com/articles/d41586-026-03883-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "생물학의 무한한 도서관 속 빈틈이 프랜시스 아놀드의 수상 연구에 영감을 준 방식",
+      "summary_kr": "노벨상 수상 화학자의 삶과 경력을 다룬 색다른 기록은 문학적 아이디어가 어떻게 생물학적 발견을 이끌어냈는지 보여준다."
+    },
+    {
+      "title_en": "The Moon needs its own official time: scientists can’t agree on what it should be",
+      "url": "https://www.nature.com/articles/d41586-026-03889-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "달에는 공식적인 표준 시간이 필요하지만 과학자들은 합의에 이르지 못했다",
+      "summary_kr": "우주 기관과 계측학자들은 표준화된 달 표준시를 원하지만 이를 가장 잘 정의하는 방법에 대해서는 의견 일치를 보이지 못하고 있다."
+    },
+    {
+      "title_en": "Competitions Give AI Drug Discovery a Reality Check",
+      "url": "https://www.the-scientist.com/competitions-give-ai-drug-discovery-a-reality-check-75301",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57386/computational-competitions-800-x-560-t.jpg",
+      "title": "인공지능 신약 개발의 현실을 점검하는 경진대회",
+      "summary_kr": "컴퓨팅 벤치마킹 챌린지는 새로운 치료제 설계 분야에서 인공지능과 전산화학의 실제 역량을 평가할 수 있습니다."
+    },
+    {
+      "title_en": "How Illumina Beat the Competition at the Virtual Cell Challenge",
+      "url": "https://www.the-scientist.com/how-illumina-beat-the-competition-at-the-virtual-cell-challenge-75307",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57400/illumina-team-t.jpg",
+      "title": "일루미나가 가상 세포 챌린지에서 우승한 비결",
+      "summary_kr": "일루미나는 Billion Cell Atlas 데이터를 기반으로 구축한 알고리즘인 CellularAI를 통해 CRISPRi 유전자 억제를 예측함으로써 Arc Institute의 가상 세포 챌린지에서 우승했습니다."
+    },
+    {
+      "title_en": "Then and Now: Jeremy Reiter Decodes Cilia in Cancer and the Brain",
+      "url": "https://www.the-scientist.com/then-and-now-jeremy-reiter-decodes-cilia-in-cancer-and-the-brain-75312",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57422/then-and-now-reiter-800-x-560-t.jpg",
+      "title": "발달유전학자가 밝혀낸 암과 뇌 속 섬모의 역할",
+      "summary_kr": "발달유전학자인 제러미 라이터(Jeremy Reiter)는 세포 신호 전달에서 섬모의 역할과 세포 안테나가 잘못 맞춰졌을 때 발생하는 현상을 연구합니다."
+    },
+    {
+      "title_en": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
+      "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/11/ks112426_Lupus_025-645x645.jpg",
+      "title": "미국 임상시험 속도 개선의 선결 과제는 환자 참여",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/10/AdobeStock_521699096_Editorial_Use_Only-645x645.jpeg",
+      "title": "FDA의 데라미오셀 승인 거부가 희귀질환 커뮤니티에 미친 영향",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+      "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2235980474-645x645.jpg",
+      "title": "캘리포니아주의 인공지능 의료 금지에 대한 비판과 유타주 사례 참고 제안",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
+      "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2025/10/AP24066542619697-645x645.jpg",
+      "title": "메디케어 어드밴티지, 대규모 규제 파도에 직면",
+      "summary_kr": "메디케어 어드밴티지(Medicare Advantage) 산업은 예산에서 매년 수십억 달러가 삭감될 수 있는 미래에 직면해 있다."
+    },
+    {
+      "title_en": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+      "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": "https://media.wired.com/photos/6b054c867982c4967c2f533c/master/pass/GraphSandwiches-crKristinaArmitage-Lede.jpg",
+      "title": "수학자들, 수십 년 만에 그래프 샌드위치 추측 해결",
+      "summary_kr": "그래프 샌드위치 추측(graph sandwich conjecture)을 풀면 그렇지 않으면 함께 분석하기 거의 불가능한 복잡한 네트워크를 매핑할 수 있는 방법을 제공한다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms\" hreflang=\"en\">Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report</a>",
+      "url": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "임상시험 활기 속 1상 시험은 감소, 중국은 임상 연구 주도권 확보",
+      "summary_kr": "유럽제약산업협회(EFPIA)와 아이큐비아(IQVIA)의 보고서에 따르면, 전체적인 임상시험 활동이 역대 최고 수준에 근접한 가운데 제약사 주도의 1상 임상시험 시작 건수는 감소한 것으로 나타났다. 또한 중국은 이러한 임상 연구에서 지배적 위치를 차지한 것으로 확인됐다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish\" hreflang=\"en\">FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish</a>",
+      "url": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "미국 FDA, 버텍스의 신장 질환 치료제 승인 심사 3개월 연기",
+      "summary_kr": "미국 식품의약국(FDA)이 버텍스 파마슈티컬스(Vertex Pharmaceuticals)의 신장 질환 치료제 포베타시셉트(povetacicept)에 대한 승인 결정 시기를 3개월 연기했다. 이 같은 연기에도 불구하고 애널리스트들은 해당 약물의 전망에 대해 여전히 긍정적인 입장을 유지하고 있다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026\" hreflang=\"en\">Xzōm showcases Xeed platform and new EV characterization data at ISEVxTech 2026</a>",
+      "url": "https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "엑솜, ISEVxTech 2026에서 Xeed 플랫폼 및 신규 세포외소포체 특성 분석 데이터 공개",
+      "summary_kr": "세포외소포체(EV) 진단 기업 엑솜(Xzōm)이 국제세포외소포체학회(International Society for Extracellular Vesicles)가 주최한 세포외소포체 기술 및 중개 서밋(Extracellular Vesicle Technology and Translation Summit)에서 Xeed 플랫폼의 초기 데이터를 발표했다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub\" hreflang=\"en\">Lab-grown human organs to support treatment research in new £20M Cambridge hub</a>",
+      "url": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "영국 케임브리지에 2천만 파운드 규모의 실험실 배양 인공장기 연구 허브 신설",
+      "summary_kr": "영국 케임브리지에 2천만 파운드(약 2,610만 달러) 규모의 새로운 연구 허브가 문을 열었으며, 이곳에서 실험실에서 배양한 소형 인공장기를 통해 과학자들이 차세대 의약품을 테스트할 예정이다."
+    },
+    {
+      "title_en": "How Structure Therapeutics plans to break into the obesity pill market",
+      "url": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "스트럭처 테라퓨틱스, 비만 치료제 시장 진입 전략 추진",
+      "summary_kr": "스트럭처 테라퓨틱스(Structure Therapeutics)는 경구용 비만 치료제가 주사제만큼 강력한 효과를 낼 수 있음을 입증하고자 한다. 이 회사의 선두 후보 물질인 알레니글리프론(aleniglipron)은 비만 환자와 비만 동반 당뇨병 환자를 대상으로 두 건의 주요 임상시험을 진행 중이다."
+    },
+    {
+      "title_en": "Novartis reports mixed Phase III data for Rhapsido in HS",
+      "url": "https://www.clinicaltrialsarena.com/news/novartis-reports-recharge-trial-results-rhapsido/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "노바티스, 화농성 한선염 치료제 랍시도 임상 3상에서 엇갈린 결과 발표",
+      "summary_kr": "노바티스(Novartis)는 중등도에서 중증 화농성 한선염(HS) 환자를 대상으로 랍시도(Rhapsido)를 평가한 반복 임상 3상 시험인 RECHARGE-1 및 RECHARGE-2의 16주 차 탑라인 데이터를 발표했다. 이번 임상시험 결과는 엇갈린 데이터 양상을 나타냈다."
+    },
+    {
+      "title_en": "Paulex Bio doses first participants in Phase I/IIa diabetes trial",
+      "url": "https://www.clinicaltrialsarena.com/news/paulex-bio-doses-first-participants-pal-119-trial/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "폴렉스 바이오, 1/2a상 당뇨병 임상시험서 첫 환자 투약 개시",
+      "summary_kr": "폴렉스 바이오(Paulex Bio)는 제1형 및 제2형 당뇨병 치료를 위한 경구용 후보물질 PAL-119를 평가하는 PAL-119-001 임상 1/2a상 시험에서 첫 번째 참가자들에게 투약을 진행했다."
+    },
+    {
+      "title_en": "CBD ineffective for behavioural problems in children with intellectual disability",
+      "url": "https://www.clinicaltrialsarena.com/news/cbd-ineffective-for-behavioural-problems-in-children-with-intellectual-disability/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "지적 장애 아동의 행동 문제에 CBD 치료 효과 없어",
+      "summary_kr": "호주에서 진행된 연구에 따르면, 칸비디올(CBD) 투여군과 위장약(placebo) 대조군 사이에 아동의 행동 문제 개선과 관련하여 유의미한 차이가 발견되지 않았다."
+    },
+    {
+      "title_en": "Same outcome, different neurobiology: Why the brain’s hidden sex differences matter",
+      "url": "https://www.thetransmitter.org/sex-differences-in-the-brain/same-outcome-different-neurobiology-why-the-brains-hidden-sex-differences-matter/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-11-30",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/11/SexDifferences-latent-525-2.png",
+      "title": "같은 결과, 다른 신경생물학: 뇌의 숨겨진 성별 차이가 중요한 이유",
+      "summary_kr": "남성과 여성은 때로는 서로 다른 기저 신경생물학에 의해 동일한 겉모습의 행동을 보이기도 한다. 이러한 잠재적 차이를 규명하는 것은 뇌를 이해하고 새로운 신약을 개발하는 데 모두 중요하다."
+    },
+    {
+      "title_en": "Chronically activated microglia restrict the reactivation of latent viral infection at the expense of neuronal synaptic connectivity",
+      "url": "https://www.nature.com/articles/s41593-026-02508-5",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "만성 활성화된 미세아교세포가 신경세포 시냅스 연결을 희생시키며 잠복 바이러스 감염의 재활성화를 제한한다",
+      "summary_kr": "휴면 상태의 뇌 바이러스를 통제하는 데는 대가가 따를 수 있다. 생쥐 실험에서 뇌의 면역세포는 감염을 제어하기 위해 경계 상태를 유지하지만, 이 지속적인 방어 작용은 뇌세포 간의 연결을 손상시켜 학습과 기억을 더 어렵게 만든다."
+    },
+    {
+      "title_en": "Preparing health systems for the next El Niño.",
+      "url": "https://www.nature.com/articles/s41591-026-04805-9",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "다음 엘니뇨에 대비하는 보건 체계 구축",
+      "summary_kr": "전 세계를 대상으로 한 분석에 따르면 매우 강력한 엘니뇨 발생 해에는 열대 지역에서 폭염 관련 사망자가 더 많이 발생하는 것으로 나타났습니다. 모든 엘니뇨 현상은 서로 다르지만, 이에 대응하여 보건 분야가 내려야 할 결정들은 사전에 합의할 수 있습니다."
+    },
+    {
+      "title_en": "New technologies for One Health surveillance",
+      "url": "https://www.nature.com/articles/s41591-026-04773-0",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-11-30",
+      "image_url": null,
+      "title": "원헬스 감시 체계를 위한 새로운 기술",
+      "summary_kr": "저자들은 감시 체계가 병원체와 발병 모니터링을 넘어 질병 전파의 기반이 되는 생태학적 변화를 예측하는 방향으로 전환되어야 한다고 주장합니다. 이를 위해 극복해야 할 기술적 기회와 실행 과제들을 개괄적으로 설명합니다."
+    },
     {
       "title_en": "New Group B Strep Vaccine Protects Against All Known Strains",
       "url": "https://www.the-scientist.com/new-group-b-strep-vaccine-protects-against-all-known-strains-75306",
@@ -1089,6 +1355,16 @@
       "image_url": null,
       "title": "다중 표적 분해를 위한 E3 리가아제 활성화",
       "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "여행사 대표가 꼽은 최고의 항공사 (마이리얼트립 이동건 대표)",
+      "url": "https://www.youtube.com/shorts/VF9L3fADITs",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-11-27",
+      "image_url": "https://i3.ytimg.com/vi/VF9L3fADITs/hqhqdefault.jpg",
+      "title": "여행사 대표가 꼽은 최고의 항공사와 그 이유",
+      "summary_kr": "마이리얼트립 이동건 대표는 지금까지 이용해 본 항공사 중 우리나라 국적기 항공사들이 가장 훌륭했다고 평가했습니다. 그는 여행 및 항공업을 환대를 의미하는 '호스피탈리티(Hospitality)' 산업으로 정의하며 그 이유를 설명했습니다. 비행기 기종 자체는 에어버스나 보잉 등 어느 항공사나 규격화된 하드웨어를 공유하고 있습니다. 따라서 항공기라는 기체 자체는 전 세계 주요 항공사들 사이에서 큰 차별점을 만들기 어렵습니다. 승객들이 항공권을 구매할 때 안전한 목적지 이동이라는 하드웨어적 물류 가치에 비용을 지불하기도 합니다. 그러나 진정한 부가가치는 승객을 맞이하는 서비스와 환대에서 발생한다고 강조했습니다. 이러한 서비스와 호스피탈리티 측면에서 한국의 국적기 항공사들은 전 세계적으로도 최상위권의 경쟁력을 갖추고 있습니다. 이는 개인적인 평가에 그치지 않고 대다수의 여행객들이 공통적으로 공감하는 부분이기도 합니다. 실제로 매년 전 세계 항공사와 공항 순위를 발표하는 공신력 있는 평가 기관인 스카이트랙스(Skytrax)에서도 한국 항공사들은 항상 높은 순위를 기록하고 있습니다. 결국 한국 항공사들이 뛰어난 평가를 받는 핵심 경쟁력은 정형화된 하드웨어가 아닌 세심하고 수준 높은 서비스 품질에 있습니다."
     },
     {
       "title_en": "Blend public cash and private innovation to unlock drug development",
