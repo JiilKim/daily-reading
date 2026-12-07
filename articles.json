@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 06:02:35",
+  "last_updated": "2026-12-07 06:48:54",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -126,9 +126,315 @@
       "category": "Video",
       "date": "2026-12-06",
       "image_url": "https://i3.ytimg.com/vi/RMXUjwYaKwI/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "유언장에 적은 투자법 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/Vv9FsUbrKhY",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-07",
+      "image_url": "https://i3.ytimg.com/vi/Vv9FsUbrKhY/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "첫 직장을 고르는 기준 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/XCD6TSZY818",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-07",
+      "image_url": "https://i1.ytimg.com/vi/XCD6TSZY818/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "평생 스무 번의 투자 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/4lXWbV-Wz78",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-07",
+      "image_url": "https://i1.ytimg.com/vi/4lXWbV-Wz78/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "돈과 행복의 관계 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/gEX_uSyHkFM",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-07",
+      "image_url": "https://i4.ytimg.com/vi/gEX_uSyHkFM/hqhqdefault.jpg"
     }
   ],
   "articles": [
+    {
+      "title_en": "Versatile antibody defangs two types of snake-venom toxins",
+      "url": "https://www.nature.com/articles/d41586-026-03901-7",
+      "source": "Nature (News & Comment)",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "다목적 항체, 두 종류의 뱀 독소 무력화",
+      "summary_kr": "일부 코브라와 맘바 종이 만드는 치명적인 화합물로부터 생쥐를 보호하는 면역 분자 연구 결과가 발표되었습니다. 해당 연구는 다목적 항체가 두 가지 형태의 뱀 독소 독성을 중화할 수 있음을 보여줍니다."
+    },
+    {
+      "title_en": "Will vibe-coded software help your research?",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "바이브 코딩 소프트웨어가 연구에 도움이 될까",
+      "summary_kr": "과학자들은 기존 상용 도구의 무료 버전을 포함하여 오픈소스 소프트웨어 프로그램을 만들기 위해 대규모 언어 모델을 활용하고 있습니다."
+    },
+    {
+      "title_en": "How secret work by female programmers laid the foundations for computing",
+      "url": "https://www.nature.com/articles/d41586-026-03963-7",
+      "source": "Nature (News & Comment)",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "여성 프로그래머들의 숨겨진 작업이 컴퓨팅의 토대를 다진 방법",
+      "summary_kr": "미국 국가안보국(NSA) 소속 여성들의 이야기는 오늘날 기술을 누가 통제하는지에 대한 의문을 제기합니다."
+    },
+    {
+      "title_en": "Cancer vaccines: how to achieve access for all",
+      "url": "https://www.nature.com/articles/d41586-026-03966-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "모두를 위한 암 백신 접근성 확보 방안",
+      "summary_kr": "개인 맞춤형 흑색종 백신의 놀라운 결과는 암 치료의 새로운 시대를 예고하고 있다. 그러나 혜택을 받을 모든 환자에게 도달하려면 암 백신의 개발, 제조, 임상시험 방식이 달라져야 한다."
+    },
+    {
+      "title_en": "A Heat-Stable Formulation Protects Vaginal Probiotics",
+      "url": "https://www.the-scientist.com/a-heat-stable-formulation-protects-vaginal-probiotics-75356",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57511/vaginalprobiotic-800-x-560-t.jpg",
+      "title": "열 안정성 제형을 통한 질내 유산균 보호",
+      "summary_kr": "안정화 화합물을 통해 세균성 질환 치료용 유산균의 냉장 보관 필요성을 없애고 접근성을 향상시킬 수 있다."
+    },
+    {
+      "title_en": "The Clinical Trial Protocol PDF is Ready for Retirement",
+      "url": "https://www.the-scientist.com/the-clinical-trial-protocol-pdf-is-ready-for-retirement-75357",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57517/clinical-trial-pdf-800x560-t.jpg",
+      "title": "임상시험 계획서 PDF의 전환 시점",
+      "summary_kr": "임상시험 실시기관이 계획서를 앱에 파일처럼 로드할 수 있다면 연구 설정이 빨라지고 지침이 명확해지며 수정 사항 관리가 용이해질 수 있다."
+    },
+    {
+      "title_en": "Can Raw Milk Ever Be Safe? Some Scientists Aim to Find Out",
+      "url": "https://www.the-scientist.com/can-raw-milk-ever-be-safe-some-scientists-aim-to-find-out-75361",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57519/raw-milk-800x560-t.jpg",
+      "title": "생우유는 과연 안전해질 수 있을까? 과학자들의 연구 도전",
+      "summary_kr": "생우유 섭취의 위험성은 주장되는 이점보다 크지만 잠재적인 영양학적 특성에 대한 관심이 높아지면서 연구자들이 더 안전하게 만드는 방법을 찾고 있습니다."
+    },
+    {
+      "title_en": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
+      "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AP26202749960158-645x645.jpg",
+      "title": "의견: 6명의 주지사가 지적한 홍역에 대한 연방정부의 책임 방기",
+      "summary_kr": "6명의 주지사는 연방정부가 홍역에 대한 책임을 포기했다고 주장했습니다."
+    },
+    {
+      "title_en": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+      "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2212452237-645x645.jpg",
+      "title": "의견: 유아용 기저귀는 예방 의료이며 메디케이드가 보장해야 한다",
+      "summary_kr": "아르셀라 버튼(Arsella Burton)은 도매가 기준으로 한 자녀의 1년치 기저귀 가격이 약 800달러에 달한다고 저술했습니다."
+    },
+    {
+      "title_en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1527600129-645x645.jpeg",
+      "title": "전직 하버드 의대 학장이 바라본 의학 교육 내 AI 도입의 명암과 기대",
+      "summary_kr": "제프리 플라이어(Jeffrey Flier)는 의학 교육과 진료 분야에서 인공지능(AI)이 가져올 미래의 혜택에 대해 조심스러운 낙관론을 표명했다."
+    },
+    {
+      "title_en": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+      "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/11/STAT_GLP1_push_F1_3000_flat-645x645.jpg",
+      "title": "GLP-1 원격 의료 기업들, 비용 절감과 임상 기준 완화로 환자 안전 우려 제기",
+      "summary_kr": "현직 및 전직 임상의들에 따르면 유명한 두 곳의 GLP-1 원격 의료 기업들이 비용을 절감하고 임상 기준을 느슨하게 만들면서 환자들을 위험에 빠뜨리고 있다."
+    },
+    {
+      "title_en": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+      "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2281598324-645x645.jpg",
+      "title": "특허 만료 임박한 사노피, 투자자 신뢰 회복과 혁신 가속화 추진",
+      "summary_kr": "사노피(Sanofi)가 최근 바이오 기업 인스메드(Insmed)를 인수한 것은 사업 재편 압박 속에서 회사가 진정성을 갖고 혁신을 추진하고 있음을 보여주는 신호이다."
+    },
+    {
+      "title_en": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+      "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AP26319787629747-645x645.jpg",
+      "title": "콩고 민주공화국 무장 공격으로 에볼라 구호 물품 운송 요원 사망",
+      "summary_kr": "세계보건기구(WHO) 사무총장은 일요일 콩고에서 에볼라 대응 물품을 운송하던 남성 2명이 무장 공격으로 사망했다고 밝혔다."
+    },
+    {
+      "title_en": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-645x645.jpg",
+      "title": "유나이티드헬스케어 CEO 살해범 루이지 맨지오네, \"나는 영웅이 아니다\"라며 사과",
+      "summary_kr": "루이지 맨지오네(Luigi Mangione)는 법원 제출 서면을 통해 유나이티드헬스케어(UnitedHealthcare) CEO 브라이언 톰슨(Brian Thompson)을 살해한 것에 대해 사과하며 자신은 영웅이 아니라고 밝혔다."
+    },
+    {
+      "title_en": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
+      "title": "천문학자들, 은하수 역대 가장 상세한 3차원 지도 공개",
+      "summary_kr": "1조 5000억 건의 관측 데이터를 모아 은하계의 전례 없는 모습을 담은 3차원 지도가 공개되었다. 이번에 공개된 지도를 통해 수천 개의 새로운 외계행성, 수십 개의 블랙홀, 수백만 개의 별이 드러났다."
+    },
+    {
+      "title_en": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg",
+      "title": "일라이 릴리의 신규 비만 치료제, 젭바운드보다 큰 체중 감량 효과 보여",
+      "summary_kr": "제약사는 2027년 초에 레타트루타이드(retatrutide)의 FDA 승인을 신청할 계획이다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev\" hreflang=\"en\">China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev</a>",
+      "url": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "중국 맵웰, 화이자의 패드셉 경쟁 약물인 ADC로 임상 3상 연이어 성공",
+      "summary_kr": "맵웰(Mabwell)의 Nectin-4 표적 항체-약물 접합체(antibody-drug conjugate) 임상 3상 시험 2건이 1차 유효성 평가변수를 충족했다. 이를 통해 해당 중국 바이오제약사는 아스텔라스와 화이자의 패드셉(Padcev)에 대항할 도전 주자를 전진시킬 수 있는 입지를 다지게 되었다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models\" hreflang=\"en\">NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research</a>",
+      "url": "https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "미국 국립암연구소, 종양학 연구를 위한 2,000개 이상의 환자 유래 종양 모델 저장소 공개",
+      "summary_kr": "미국 국립암연구소(National Cancer Institute)가 인간 종양을 긴밀하게 모사하는 2,000개 이상의 환자 유래 암 모델 저장소를 공개했다. 이 저장소는 연구자들이 임상 시험에 앞서 실험적 치료법을 시험하는 데 도움을 줄 수 있다."
+    },
+    {
+      "title_en": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+      "url": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "릴리, 비만 치료제 제프바운드와의 직접 비교 임상 승리로 레타트루타이드 가치 입증",
+      "summary_kr": "일라이 릴리의 삼중 작용제 레타트루타이드는 이미 교차 임상 비교에서 제프바운드보다 우수한 양상을 보였다. 월요일에 공개된 데이터는 이러한 우수성을 공식적인 기반 위에 올려놓았다. 릴리는 비만 치료 분야에서 가장 큰 이름이다."
+    },
+    {
+      "title_en": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+      "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "검정력이 90%인 임상시험이 약 50%의 성공 확률을 가질 수 있는 이유",
+      "summary_kr": "보증을 검정력과 함께 확인하는 것은 2상 또는 3상 임상 프로그램의 9개 영역 검토 중 한 단계이다."
+    },
+    {
+      "title_en": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
+      "url": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "복약 순응도는 환자만의 문제가 아니라 치료 결과에 영향을 미치는 디자인의 문제이다",
+      "summary_kr": "복용을 거르는 원인이 항상 환자에게만 있는 것은 아니며, 종종 범인은 약물이 설계된 방식에 있다."
+    },
+    {
+      "title_en": "Boehringer’s Hernexeos improves PFS in Phase Ib NSCLC trial",
+      "url": "https://www.clinicaltrialsarena.com/news/boehringer-phase-ib-results-zongertinib/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "베링거인겔하임의 '헤르넥세오스', 1상 임상시험에서 비소세포폐암 무진행 생존기간 개선",
+      "summary_kr": "베링거인겔하임(Boehringer Ingelheim)은 HER2 활성 돌연변이가 있는 진행성 비소세포폐암(NSCLC)의 1차 치료제로 헤르넥세os(Hernexeos)를 평가한 1상 Beamion LUNG-1 임상시험의 최신 연구 결과를 발표했다. 이번 연구에서 헤르넥세오스는 무진행 생존기간(PFS) 개선 효과를 보였다."
+    },
+    {
+      "title_en": "The universality of geometric computation in brains and machines",
+      "url": "https://www.thetransmitter.org/artificial-intelligence/the-universality-of-geometric-computation-in-brains-and-machines/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-07",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-Geometric-biological-computation-525.png",
+      "title": "뇌와 기계에 나타나는 기하학적 연산의 보편성",
+      "summary_kr": "진정한 인공지능 안전성을 확보하기 위해서는 우리가 이해할 수 있는 과학적 법칙이 필요하며, 뇌는 그러한 법칙의 존재 가능성을 시사한다."
+    },
+    {
+      "title_en": "Molecular signature and functional properties of human pluripotent stem cell-derived brain pericytes",
+      "url": "https://www.nature.com/articles/s41593-026-02518-3",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "인간 유도만능줄기세포 유래 뇌 주혈관세포의 분자적 특성과 기능적 성질",
+      "summary_kr": "인간 유도만능줄기세포(human iPSC)에서 유래한 뇌 주혈관세포(brain pericytes)는 실제 1차 뇌 주혈관세포와 매우 유사한 특징을 보였다. 이 세포들을 주혈관세포가 결핍된 생쥐에게 이식한 결과, 모세혈관으로 이동하여 혈뇌장벽(blood-brain barrier)의 누출을 복구하고 신경세포를 보호하는 것으로 나타났다. 또한 알츠하이머병과 관련된 아밀로이드-베타(amyloid-β)와 타우(tau) 단백질을 제거하는 효과도 확인되었다."
+    },
+    {
+      "title_en": "The National Clinical Research Program: a new chapter for clinical research in Brazil",
+      "url": "https://www.nature.com/articles/s41591-026-04788-7",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "국가 임상연구 프로그램: 브라질 임상연구의 새로운 장",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Acute infections and long-term conditions",
+      "url": "https://www.nature.com/articles/s41591-026-04779-8",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "급성 감염과 장기 질환의 연관성",
+      "summary_kr": "본 전망 논문은 급성 감염과 장기적인 건강 상태 사이의 관계를 뒷받침하는 공통 기전을 바탕으로, 이 문제를 공평하게 해결하기 위해 임상 진료 지침과 보건 시스템이 통합된 접근 방식을 취해야 할 필요성을 강조한다."
+    },
+    {
+      "title_en": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial",
+      "url": "https://www.nature.com/articles/s41591-026-04763-2",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-12-07",
+      "image_url": null,
+      "title": "선천성 난청 DFNB9 환자를 위한 내유모세포 표적 AAV 유전자 치료 단일군 임상시험",
+      "summary_kr": "귀의 내유모세포를 표적하는 아데노수반바이러스(Adeno-associated virus, AAV) 유전자 치료는 26주의 추적 관찰 기간 동안 용량 제한 독성을 보이지 않았으며, 8명의 참가자에게서 청력 개선 효과로 이어졌다."
+    },
     {
       "title_en": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
       "url": "https://www.nature.com/articles/d41586-026-03994-0",
