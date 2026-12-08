@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 06:48:54",
+  "last_updated": "2026-12-08 09:24:39",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -74,24 +74,6 @@
       "image_url": "https://i3.ytimg.com/vi/zl6XbBAM17M/hqhqdefault.jpg"
     },
     {
-      "title_en": "쓸모없어도 재밌으면 배워 (릭 루빈)",
-      "description_en": "",
-      "url": "https://www.youtube.com/shorts/_T1CkXF_BAk",
-      "source": "B_ZCF YouTube",
-      "category": "Video",
-      "date": "2026-12-05",
-      "image_url": "https://i4.ytimg.com/vi/_T1CkXF_BAk/hqhqdefault.jpg"
-    },
-    {
-      "title_en": "오픈AI가 생긴 진짜 이유 (일론 머스크)",
-      "description_en": "",
-      "url": "https://www.youtube.com/shorts/M1aZeIexuxY",
-      "source": "B_ZCF YouTube",
-      "category": "Video",
-      "date": "2026-12-05",
-      "image_url": "https://i2.ytimg.com/vi/M1aZeIexuxY/hqhqdefault.jpg"
-    },
-    {
       "title_en": "1등 못 해도 그냥 해 (릭 루빈)",
       "description_en": "",
       "url": "https://www.youtube.com/shorts/KQuIF2EofrA",
@@ -162,9 +144,1094 @@
       "category": "Video",
       "date": "2026-12-07",
       "image_url": "https://i4.ytimg.com/vi/gEX_uSyHkFM/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "2년 후면 테슬라 잡습니다 (현대자동차 정의선회장)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/xdN1toHWKBg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-08",
+      "image_url": "https://i1.ytimg.com/vi/xdN1toHWKBg/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "자율주행 늦은거 사실입니다 (현대자동차 정의선회장)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/7Q3RqgAbrIA",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-08",
+      "image_url": "https://i4.ytimg.com/vi/7Q3RqgAbrIA/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "빚내서 투자하지 않는 이유 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/YTs7-sBp1qo",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-08",
+      "image_url": "https://i2.ytimg.com/vi/YTs7-sBp1qo/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "좋아하는 사람과만 일한다 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/FBDROHfeUl0",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-08",
+      "image_url": "https://i3.ytimg.com/vi/FBDROHfeUl0/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "사업의 본질은 손님 한 사람 (워렌 버핏)",
+      "description_en": "",
+      "url": "https://www.youtube.com/shorts/4ONboq9mlmc",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-08",
+      "image_url": "https://i1.ytimg.com/vi/4ONboq9mlmc/hqhqdefault.jpg"
     }
   ],
   "articles": [
+    {
+      "title_en": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "향수와 복고풍 기술이 올해 주류로 자리 잡은 이유",
+      "summary_kr": "최신 스마트폰 대신 1987년 출시된 컴퓨터 등에 열광하는 유튜버 카리 롤러는 게임보이부터 초기 음성 합성기까지 오래된 기술을 다루며 10만 명의 구독자를 모았습니다."
+    },
+    {
+      "title_en": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인공지능의 암호학 관련 불안이 드러낸 소통 문제",
+      "summary_kr": "은행 정보와 국가 기밀 같은 민감한 데이터를 복잡한 수학 뒤에 숨기는 암호학은 평소에는 주목받지 않으나 최근 관련 이슈가 대두되면서 고질적인 소통 문제가 드러났습니다."
+    },
+    {
+      "title_en": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "오픈에이아이 수석 과학자의 인공지능 속도 조절 계획",
+      "summary_kr": "오픈에이아이의 수석 과학자 야쿠프 파초츠키는 인공지능의 미래에 대해 점점 더 우려를 표하며 멈춰야 할 지점을 설정해야 한다고 언급했습니다."
+    },
+    {
+      "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "오픈에이아이 수석 과학자 \"우리는 멈춰야 할 지점을 설정해야 한다\"",
+      "summary_kr": "오픈에이아이의 수석 과학자 야쿠프 파초츠키는 인공지능 개발 경쟁으로 진입하는 시나리오가 가장 우려된다며, 통제되지 않은 개발이 위험한 시스템으로 이어질 수 있다고 밝혔습니다."
+    },
+    {
+      "title_en": "Research careers should extend beyond university walls",
+      "url": "https://www.nature.com/articles/d41586-026-04008-9",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "연구 경력은 대학 울타리를 넘어 확장되어야 한다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "We should plan for the possibility of AI suffering",
+      "url": "https://www.nature.com/articles/d41586-026-04006-x",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인공지능의 고통 가능성에 대비해야 한다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Clinical guidelines should flag pivotal trials",
+      "url": "https://www.nature.com/articles/d41586-026-04007-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "임상 지침은 핵심 임상시험을 명시해야 한다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "AI should free workers, not overburden them",
+      "url": "https://www.nature.com/articles/d41586-026-04005-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인공지능은 노동자를 과부하시키지 말고 자유롭게 해야 한다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "How to advance universal health coverage in the poorest countries",
+      "url": "https://www.nature.com/articles/d41586-026-03965-5",
+      "source": "Nature (News & Comment)",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "최빈국의 보편적 건강 보장 진전 방안",
+      "summary_kr": "원조 공여국들은 단일 질병 중심의 분절된 프로그램에서 벗어나 저소득 국가의 일차 보건 의료를 강화하는 방향으로 글로벌 보건 재정을 재조정해야 합니다."
+    },
+    {
+      "title_en": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
+      "url": "https://www.nature.com/articles/d41586-026-03961-9",
+      "source": "Nature (News & Comment)",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "세계적인 금속 부족 위기, 암석을 먹는 미생물이 해결책 될까",
+      "summary_kr": "생명공학자들은 채굴 후 남은 광석에서 핵심 금속을 추출하기 위해 특수 미생물을 개발하고 있습니다."
+    },
+    {
+      "title_en": "Accelerating extinction risk for reef-building corals",
+      "url": "https://www.nature.com/articles/d41586-026-03618-7",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "조초(산호초)를 형성하는 산호의 멸종 위험 가속화",
+      "summary_kr": "25년 동안의 멸종 위험 평가 결과 전 세계 산호에 대한 위협이 커지고 있음이 드러났으며, 이는 이산화탄소 배출량을 줄여야 하는 당위성을 더욱 높이고 있습니다."
+    },
+    {
+      "title_en": "Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+      "url": "https://www.nature.com/articles/s41586-026-11508-1",
+      "source": "Nature (News & Comment)",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "저자 정정: 인간 표현형의 숨겨진 유전율 추정 및 매핑",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "<i>Nature</i>’s 10: Ten people who helped to shape science in 2026",
+      "url": "https://www.nature.com/articles/d41586-026-03739-z",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "네이처가 선정한 2026년 과학계를 빛낸 인물 10인",
+      "summary_kr": "인공지능 거물에 맞선 수학자, 인명을 구하려 한 빙하 과학자, 가장 치명적인 암 중 하나에 맞서 승리를 거둔 종양학자 등 2026년 과학계에 뚜렷한 족적을 남긴 인물들이 소개되었다."
+    },
+    {
+      "title_en": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+      "url": "https://www.nature.com/articles/d41586-026-04002-1",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "콜리플라워만 한 아메바와 밝은 밤하늘: 간이 도서 리뷰",
+      "summary_kr": "앤드루 로빈슨이 엄선한 최고의 과학 도서 5권을 리뷰한다."
+    },
+    {
+      "title_en": "Photochemical deconstruction of alkenes into alkylating reagents",
+      "url": "https://www.nature.com/articles/s41586-026-11502-7",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "알켄의 광화학적 분해를 통한 알킬화 시약 제조",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Cracked — researchers solve the paradox of egg shells",
+      "url": "https://www.nature.com/articles/d41586-026-03990-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "연구자들, 새알 껍질의 역설을 풀다",
+      "summary_kr": "튼튼하면서도 잘 깨지는 조류의 알 껍질이 지닌 비밀이 밝혀졌다."
+    },
+    {
+      "title_en": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+      "url": "https://www.nature.com/articles/s41586-026-11515-2",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "저자 정정: 인간 담즙산 수송체 OST알파-OST베타의 구조와 메커니즘",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Beyond big pharma: these innovative routes can transform drug development",
+      "url": "https://www.nature.com/articles/d41586-026-03960-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "대형 제약사를 넘어서: 신약 개발을 혁신할 대안적 경로들",
+      "summary_kr": "대안적 모델들은 전 세계에 의약품을 공급할 수 있는 더욱 신뢰할 수 있는 신약 개발 방식을 제공한다."
+    },
+    {
+      "title_en": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
+      "url": "https://www.nature.com/articles/d41586-026-03734-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "치료 불가능하다고 여겨진 췌장암 치료법 개발에 기여한 종양학자",
+      "summary_kr": "브라이언 월핀은 2026년 과학계를 이끈 인물인 네이처 10인에 선정되었다."
+    },
+    {
+      "title_en": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
+      "url": "https://www.nature.com/articles/d41586-026-03737-1",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "여왕의 비밀: 벌거숭이두더지쥐 사회의 미스터리를 풀어낸 신경과학자",
+      "summary_kr": "모하메드 칼라프는 2026년 과학계를 빛낸 인물 10인인 네이처 10인에 포함되었다."
+    },
+    {
+      "title_en": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+      "url": "https://www.nature.com/articles/d41586-026-03928-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "나사 로만 우주망원경의 놀라운 첫 이미지가 천문학자들을 감동시키다",
+      "summary_kr": "낸시 그레이스 로만 우주망원경은 암흑물질을 더 잘 이해하기 위해 외행성을 탐색하고 우주를 지도화하는 임무를 곧 시작할 예정이다."
+    },
+    {
+      "title_en": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
+      "url": "https://www.nature.com/articles/d41586-026-03732-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "20년의 추적 끝에 극도로 희귀한 글루볼 입자를 발견한 물리학자",
+      "summary_kr": "황옌핑은 2026년 과학계에 기여한 인물들을 선정하는 네이처 10인에 이름을 올렸다."
+    },
+    {
+      "title_en": "Daily briefing: How to create an unpoppable bubble",
+      "url": "https://www.nature.com/articles/d41586-026-04011-0",
+      "source": "Nature (News & Comment)",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "데일리 브리핑: 터지지 않는 거품을 만드는 방법",
+      "summary_kr": "진동하는 표면을 이용해 거품을 수일 동안 안정적으로 유지할 수 있는 기술이 소개되었다. 또한 오픈에이아이(OpenAI)는 푸앵카레 추측(Poincaré conjecture)의 마지막 미해결 문제를 반박했다고 주장했다."
+    },
+    {
+      "title_en": "Modular, portable, high-end microscopy inside and outside the lab",
+      "url": "https://www.nature.com/articles/s41586-026-11504-5",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "연구실 안팎에서 활용 가능한 모듈형 고성능 현미경",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "<i>Nature</i>’s 10 is a celebration of science for humanity",
+      "url": "https://www.nature.com/articles/d41586-026-03978-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인류를 위한 과학을 조명하는 네이처의 10인 선정",
+      "summary_kr": "네이처는 2026년 한 해 동안 영감을 주고, 어려운 문제에 굴하지 않으며 위험에 맞서 과학계에 기여한 인물들을 선정했다."
+    },
+    {
+      "title_en": "This doctor is fighting the deadliest Ebola outbreak on record",
+      "url": "https://www.nature.com/articles/d41586-026-03735-3",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "역사상 가장 치명적인 에볼라 발병에 맞서는 의사",
+      "summary_kr": "마리-로젤린 다르니카 벨리즈레(Marie-Roseline Darnycka Bélizaire)는 2026년 과학계를 이끈 인물들을 선정하는 '네이처 10'에 포함되었다."
+    },
+    {
+      "title_en": "The mathematician at the centre of the AI storm",
+      "url": "https://www.nature.com/articles/d41586-026-03730-8",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인공지능 폭풍의 중심에 선 수학자",
+      "summary_kr": "트리스탄 벅마스터(Tristan Buckmaster)는 2026년 과학계를 형성한 인물들을 다룬 '네이처 10'의 일원으로 선정되었다."
+    },
+    {
+      "title_en": "The vaccine champion who filled a science void left by the US government",
+      "url": "https://www.nature.com/articles/d41586-026-03738-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "미국 정부가 남긴 과학적 공백을 채운 백신 옹호자",
+      "summary_kr": "마이클 오스터홈(Michael Osterholm)은 2026년 과학계를 빛낸 인물들을 선정하는 '네이처 10'에 이름을 올렸다."
+    },
+    {
+      "title_en": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "url": "https://www.nature.com/articles/d41586-026-03733-5",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "역사적인 아르테미스 II 임무 중 달의 환희를 불러일으킨 NASA의 록스타 지질학자",
+      "summary_kr": "켈시 영(Kelsey Young)은 2026년 과학계를 주도한 인물들을 꼽는 '네이처 10'에 선정되었다."
+    },
+    {
+      "title_en": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
+      "url": "https://www.nature.com/articles/d41586-026-03964-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "아인슈타인을 위한 음악, 황혼의 눈표범, 그리고 불쾌한 냄새: 2026년 최고의 단편 도서",
+      "summary_kr": "평론가 앤드루 로빈슨(Andrew Robinson)이 올해의 단편 도서 칼럼에서 주목할 만한 10권의 우수 도서를 선정해 소개했다."
+    },
+    {
+      "title_en": "The science sleuth who made a fortune by flagging thousands of errors",
+      "url": "https://www.nature.com/articles/d41586-026-03740-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "수천 건의 오류를 지적해 명성을 얻은 과학 탐정",
+      "summary_kr": "숄토 데이비드(Sholto David)는 2026년 과학계에 큰 영향을 미친 인물들을 선정하는 '네이처 10'에 포함되었다."
+    },
+    {
+      "title_en": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+      "url": "https://www.nature.com/articles/d41586-026-03736-2",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "네팔의 치명적인 눈사태 원인을 밝혀낸 빙하 탐정",
+      "summary_kr": "모한 바하두르 찬드(Mohan Bahadur Chand)는 2026년 과학계에 기여한 인물들을 선정하는 '네이처 10'에 올랐다."
+    },
+    {
+      "title_en": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+      "url": "https://www.nature.com/articles/d41586-026-03764-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "HIV 연구로 전환하기 위해 샌프란시스코에서 동남아시아로 이주한 사연",
+      "summary_kr": "아네트 손(Annette Sohn)은 새로운 기회에 열린 태도를 가짐으로써 소아과 중심의 연구에서 벗어나 HIV 연구로 분야를 전환하게 된 배경을 설명했다."
+    },
+    {
+      "title_en": "Five joys and four frustrations of a life in science",
+      "url": "https://www.nature.com/articles/d41586-026-03967-3",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "과학자로 산다는 것: 연구 생활의 다섯 가지 즐거움과 네 가지 좌절",
+      "summary_kr": "전 세계 과학자들이 발견의 희열부터 동료들의 끝없는 질문에 이르기까지 연구 일상 속에서 겪는 긍정적이고 아쉬운 순간들을 직접 설명한다."
+    },
+    {
+      "title_en": "Nine books to help shape your science career in 2027",
+      "url": "https://www.nature.com/articles/d41586-026-04003-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "2027년 과학자 커리어를 설계하는 데 도움이 되는 도서 9권",
+      "summary_kr": "이 책들은 바쁜 연구자들이 페이스를 조절하고, 여성 과학자들이 직면한 장벽을 이해하며, 첫 세대 학생들을 지도하는 방법을 배우는 데 도움을 주는 필독서들이다."
+    },
+    {
+      "title_en": "This climate scientist provided cool guidance amid record heat",
+      "url": "https://www.nature.com/articles/d41586-026-03731-7",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "기록적인 폭염 속에서 냉철한 지침을 제시한 기후과학자",
+      "summary_kr": "사만다 버지스(Samantha Burgess)는 2026년 과학계를 형성한 인물 10인을 선정하는 네이처의 '네이처 10(Nature's 10)'에 포함되었다."
+    },
+    {
+      "title_en": "Daily briefing: NIH rule could transform academic publishing",
+      "url": "https://www.nature.com/articles/d41586-026-04001-2",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "일일 브리핑: 학술 출판을 바꿀 수 있는 NIH 규정",
+      "summary_kr": "이번 조치로 인해 모든 미국 국립보건원(NIH) 자금 지원 연구가 동료 심사 전에 프리프린트로 출판될 수 있다. 추가로 수학 시스템 린(Lean)과 달걀을 쉽게 꺼내면서도 깨뜨리기는 어려운 이유에 대해서도 다룬다."
+    },
+    {
+      "title_en": "Daily briefing: How tardigrades survive total dehydration",
+      "url": "https://www.nature.com/articles/d41586-026-03988-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "일일 브리핑: 완벽한 탈수 상태에서 살아남는 완보동물의 비결",
+      "summary_kr": "완보동물인 물곰이 물기 없이 생존하는 방식과 함께, 최고의 과학 이미지와 가이아(Gaia) 데이터를 통해 숨겨진 블랙홀과 수많은 새로운 행성이 공개되었다."
+    },
+    {
+      "title_en": "Postdoc Portrait: Miruthula Tamil Selvan Studies Tick Immunity",
+      "url": "https://www.the-scientist.com/postdoc-portrait-miruthula-tamil-selvan-studies-tick-immunity-75352",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57503/miruthula-tamil-selvan-800-x-560-t.jpg",
+      "title": "포스닥 초상화: 진드기 면역을 연구하는 미루툴라 타밀 셀반",
+      "summary_kr": "이 박사후연구원은 진드기 면역세포가 흡혈 과정에서 산화 스트레스를 관리하고 병원체 전파에 미치는 영향을 탐구한다."
+    },
+    {
+      "title_en": "AI-Powered Citizen Science Project Helps Map the Human Gut Microbiome",
+      "url": "https://www.the-scientist.com/ai-powered-citizen-science-project-helps-map-the-human-gut-microbiome-75369",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57556/borderlands-science-800-x-560-t.jpg",
+      "title": "AI 기반 시민과학 프로젝트, 인간 장내 마이크로바이옴 지도 작성 지원",
+      "summary_kr": "과학자들이 보더랜즈 사이언스(Borderlands Science)의 플레이어 생성 데이터와 인공지능을 결합하여 장내 세균과 염증성 장질환 사이의 연관성을 밝혀냈다."
+    },
+    {
+      "title_en": "Then and Now: Philip Low Decrypts Communication and Consciousness",
+      "url": "https://www.the-scientist.com/then-and-now-philip-low-decrypts-communication-and-consciousness-75370",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57558/low-then-and-now-800-x-560-t.jpg",
+      "title": "과거와 현재: 소통과 의식을 해독하는 필립 로",
+      "summary_kr": "아이브레인(iBrain) 발명가인 그는 마비 환자의 의사소통을 돕고, 환자 권리를 옹호하며, 비인간 동물의 의식에 대한 기존 견해에 도전해 왔다."
+    },
+    {
+      "title_en": "Catching CRISPR Cuts",
+      "url": "https://www.the-scientist.com/catching-crispr-cuts-75371",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57560/icon-questionmark-800x560-1-t.jpg",
+      "title": "CRISPR 절단 포착하기",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Immunologist Joins In Vivo Antibody Board as Founder Retires",
+      "url": "https://www.the-scientist.com/immunologist-joins-in-vivo-antibody-board-as-founder-retires-75367",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57551/vijay-kuchroo-immunologist-board-appointment-in-vivo-antibodies-t.png",
+      "title": "창립자 은퇴에 따라 생체 내 항체 이사회에 합류한 면역학자",
+      "summary_kr": "2002년에 면역관문 수용체를 발견한 과학자가 자신의 발견 및 기업 구축 경험을 바탕으로 생체 내 항체 공급업체에 합류한다."
+    },
+    {
+      "title_en": "AAV Avenues for Cell and Gene Therapy 2027",
+      "url": "https://www.the-scientist.com/aav-avenues-for-cell-and-gene-therapy-2027-75364",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57541/101747-ts-os-september-28-29-aav-avenues-for-cell-and-gene-therapy-kr-800-x-560-t.jpg",
+      "title": "세포 및 유전자 치료를 위한 AAV 발전 방안 2027",
+      "summary_kr": "연구자들은 세포 및 유전자 치료제 개발에서 수율, 순도, 일관성을 향상하기 위해 AAV 벡터 디자인, 생산, 특성 분석, 품질 관리의 발전 사항을 탐구할 예정이다."
+    },
+    {
+      "title_en": "Organoids: A Key Tool for Drug Discovery 2027",
+      "url": "https://www.the-scientist.com/organoids-a-key-tool-for-drug-discovery-2027-75365",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57543/101755-ts-os-october-20-21-2027-organoids-a-key-tool-for-drug-discovery-kr-800-x-560-t.jpg",
+      "title": "신약 개발의 핵심 도구로 부상하는 오가노이드",
+      "summary_kr": "연구진은 신약 개발과 질병 연구를 위해 오가노이드와 첨단 3차원 모델을 탐구할 예정이다. 이번 연구는 생리학적 관련성과 재현성, 확장성을 개선하는 기술들을 조명한다."
+    },
+    {
+      "title_en": "Omics and Sequencing 2027",
+      "url": "https://www.the-scientist.com/omics-and-sequencing-2027-75366",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57545/101756-ts-symposium-omics-banners-el-800-x-560-t.jpg",
+      "title": "오믹스 및 시퀀싱 기술의 최신 동향",
+      "summary_kr": "연구진은 유전체학(genomics), 시퀀싱, 다중오믹스(multiomic) 기술의 발전과 처리량, 정확도, 데이터 분석의 향상이 생물학적 통찰을 깊게 하는 방식을 살펴볼 예정이다."
+    },
+    {
+      "title_en": "Findings upend long-held ideas about how brain’s key gateway works",
+      "url": "https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "뇌의 주요 관문 작동 방식에 대한 기존 통념을 뒤엎은 연구 결과",
+      "summary_kr": "연구에 따르면 혈액뇌장벽(blood-brain barrier)을 통과하는 새로운 규칙이 밝혀졌으며, 이는 치료제를 전달하는 더 나은 방법을 시사한다."
+    },
+    {
+      "title_en": "NASA’s Roman telescope reveals its first sweeping views",
+      "url": "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "나사의 로먼 우주망원경이 포착한 최초의 광범위한 전경",
+      "summary_kr": "해당 관측소는 넓은 하늘 구역을 매핑하고 수만 개의 행성을 탐색할 예정이다."
+    },
+    {
+      "title_en": "How age can shape your reaction to the measles",
+      "url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2025/02/AP25056607178392-645x645.jpg",
+      "title": "나이가 홍역 반응에 미치는 영향",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2268781716-645x645.jpeg",
+      "title": "십 년 전 언론을 장식했던 나의 암 치료기",
+      "summary_kr": "셀린 라이언으로 알려진 환자 4095는 2015년 7월 1일 자신의 림프구 1,480억 개를 다시 주입받았다고 전했다."
+    },
+    {
+      "title_en": "Opinion: Who gets to say no to genetically modified mosquitoes?",
+      "url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-594886094-645x645.jpg",
+      "title": "유전자 변형 모기에 반대할 권리는 누구에게 있는가",
+      "summary_kr": "일각에서는 새로운 해충 방제 기술을 두려워하는 반면, 다른 이들은 모기 매개 질병으로부터의 보호를 원하며 누가 결정권을 가질 것인지에 대한 의문을 제기한다."
+    },
+    {
+      "title_en": "STAT+: MAHA nonprofit gets $1 million from rural health fund — with help from Dr. Oz",
+      "url": "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2277792301-645x645.jpg",
+      "title": "MAHA 비영리단체, 농어촌 건강 기금에서 100만 달러 지원 받아",
+      "summary_kr": "이전에 직접적인 공중보건 업무를 수행한 적이 없는 MAHA 센터는 웨스트버지니아주의 병원 급식을 개편하기 위해 연방 기금을 받았다."
+    },
+    {
+      "title_en": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
+      "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/TrissyChun08-645x645.jpg",
+      "title": "본토에서 원격 의료가 확대됨에 따라 하와이 의사들도 동참",
+      "summary_kr": "여러 미주 주에서 진료할 수 있는 면허를 가진 의사들의 인구가 작지만 증가함에 따라 하와이는 원격 의료의 중심지가 되었다."
+    },
+    {
+      "title_en": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2306274444-645x645.jpg",
+      "title": "공중보건 책임자들, 홍역 연관 사망에 대한 새로운 정의 승인",
+      "summary_kr": "공중보건 단체는 홍역 연관 사망의 기준이 되는 새로운 표준을 채택했으며, 이를 통해 질병의 영향에 대한 이해를 높이기를 기대하고 있다."
+    },
+    {
+      "title_en": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+      "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2016/11/AP_653201735623-645x645.jpg",
+      "title": "일라이 릴리, 월 1회 투여 비만 치료제 후기 임상시험 추진",
+      "summary_kr": "일라이 릴리(Eli Lilly)가 지속 효과가 더 긴 새로운 비만 치료제 개발에 집중하기 위해 월 1회 투여하는 체중 감량 신약의 핵심 임상시험을 추진한다."
+    },
+    {
+      "title_en": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+      "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2024/05/AdobeStock_517947710_Editorial_Use_Only-645x645.jpeg",
+      "title": "릴리의 차세대 비만 치료제 레타트루타이드, 맞대결 임상서젭바운드 능가",
+      "summary_kr": "일라이 릴리는 자사의 차세대 비만 치료제 레타트루타이드(retatrutide)가 블록버스터 약물인 젭바운드(Zepbound)와의 직접 비교(head-to-head) 임상시험에서 더 큰 체중 감량 효과를 보였다고 밝혔다."
+    },
+    {
+      "title_en": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-645x645.jpg",
+      "title": "사노피의 연구개발 부진 등 제약·바이오 소식",
+      "summary_kr": "3개월 전 연구개발(R&D) 운영을 맡은 파울로 폰투라(Paulo Fontoura)에 따르면, 사노피(Sanofi)가 뒤처지고 있는 것으로 나타났다."
+    },
+    {
+      "title_en": "DEA limits kratom derivatives nationally",
+      "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-530276368-645x645.jpg",
+      "title": "미국 마약단속국, 크라톰 유도체 국가 차원 규제 강화",
+      "summary_kr": "연방 당국은 제품 내 일정 기준치를 초과하는 크라톰 유도체 7-OH와 MGPI를 임시로 스케줄 1(Schedule I) 마약류로 지정했다."
+    },
+    {
+      "title_en": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-500x500.jpg",
+      "title": "나사 로만 우주망원경, 무한한 은하계 경이로움 포착",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The Data Center Industry Promises It’s Going to Do Better",
+      "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://media.wired.com/photos/6b17e2a19a266a7cd6029eea/master/pass/data%20center%20do%20better.jpg",
+      "title": "데이터센터 산업계, 에너지 및 수자원 사용 개선 약속",
+      "summary_kr": "데이터센터 산업에 대한 대중의 반발이 거세지는 가운데, 주요 무역 단체가 회원사들에게 에너지 및 물 사용량에 관한 서약 서명을 요구하고 있다."
+    },
+    {
+      "title_en": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
+      "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://media.wired.com/photos/6b171afe79f5cdf39d90326e/master/pass/Roman%20Carina%20Cosmic%20Cliffs%20Close-Up.jpg",
+      "title": "나사 최초의 로만 우주망원경 이미지, 천문학의 새로운 시대 열어",
+      "summary_kr": "일부 천문학자들은 새로운 우주 이미지를 보며 우주가 얼마나 놀랍도록 아름다운지 보여준다고 평가하며 눈물을 흘리기도 했다."
+    },
+    {
+      "title_en": "How a Secret Longevity Project in Bhutan Fell Apart",
+      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg",
+      "title": "부탄의 비밀 장수 프로젝트가 무산된 경위",
+      "summary_kr": "겔레푸 프론티어(Gelephu Frontier)는 스타트업이 느슨한 규제와 낮은 세금 속에서 항노화 치료를 테스트할 수 있는 장소가 될 예정이었으나, 결국 시작조차 하지 못했다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/immunics-aubagio-rival-flunks-phase-3-trials-sparking-rethink-and-cash-preservation\" hreflang=\"en\">Immunic’s Aubagio rival flunks phase 3 trials, sparking rethink and cash preservation</a>",
+      "url": "https://www.fiercebiotech.com/biotech/immunics-aubagio-rival-flunks-phase-3-trials-sparking-rethink-and-cash-preservation",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "이뮨익스의 오바지오 경쟁 약물, 3상 임상시험 실패로 전략 재검토",
+      "summary_kr": "이뮨익스(Immunic)의 비도플루디무스 칼슘(vidofludimus calcium)에 대한 두 건의 임상 3상 시험이 1차 평가지표를 달성하지 못했다. 이에 따라 바이오기업인 이뮨익스는 재발성 다발성 경화증에서의 개발을 중단하고, 다른 적응증에 대한 계획과 전략적 방향을 평가하기로 했다. 이 소식에 이뮨익스의 주가는 프리마켓 거래에서 84% 급락하여 1.26달러를 기록했다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/many-didnt-even-believe-it-chai-adds-gilead-tie-long-list-2026-ai-collabs\" hreflang=\"en\">After ‘dropping a bomb’ in AI drug development space, Chai has Big Pharmas queuing up for deals</a>",
+      "url": "https://www.fiercebiotech.com/biotech/many-didnt-even-believe-it-chai-adds-gilead-tie-long-list-2026-ai-collabs",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "AI 신약 개발 분야에서 주목받는 차이, 대형 제약사들과의 협력 이어져",
+      "summary_kr": "일라이 릴리, GSK, 브리스톨마이어스스큅(Bristol Myers Squibb), 노바티스, 화이자, 로슈 같은 대형 제약사들과 면역학 개척 기업 아르겐엑스(argenx)가 2026년에 차이 디스커버리(Chai Discovery)와 손을 잡았다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m\" hreflang=\"en\">Lilly-backed Epana launches with $118M to fuel mission to surpass ‘outdated’ autoimmune treatments</a>",
+      "url": "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "릴리의 지원을 받은 에파나, 자가면역 치료제 혁신 위해 1억 1,800만 달러 규모 투자 유치",
+      "summary_kr": "미국 샌프란시스코에 본사를 둔 인공지능 기반 면역학 바이오기업 에파나가 자가면역질환 및 만성 염증성 질환을 위한 정밀의학 개발을 위해 1억 1,800만 달러의 투자를 유치하며 공식 출범했다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins\" hreflang=\"en\">‘We run this flywheel better than anyone’: Lilly CEO eyes ‘durable growth’ as obesity pipeline shines</a>",
+      "url": "https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "릴리 CEO, 비만 치료제 파이프라인 성과 바탕으로 지속 가능한 성장 자신",
+      "summary_kr": "일라이 릴리의 데이비드 릭스 최고경영자에 따르면, 지난 5년간 이뤄낸 회사의 뛰어난 성장은 빙산의 일각에 불과하며 비만 치료제 파이프라인의 성과를 바탕으로 지속 가능한 성장을 이어갈 전망이다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing\" hreflang=\"en\">Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing</a>",
+      "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "데날리, 산필리포 증후군 치료제 임상 주요 목표 달성하며 FDA 허가 신청에 한 걸음 다가서",
+      "summary_kr": "데날리 테라퓨틱스의 산필리포 증후군 A형 치료제 후보물질에 대한 임상시험이 주요 평가변수를 충족했다. 이번 결과로 이 바이오기업은 내년 FDA 승인 신청을 추진할 수 있는 기반을 유지하게 되었다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives\" hreflang=\"en\">Vistagen rounds off year of clinical failures, layoffs by mulling ‘strategic alternatives’</a>",
+      "url": "https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "비스타젠, 잇따른 임상 실패와 구조조정 속 전략적 대안 모색",
+      "summary_kr": "사회불안증 치료용 비강 분무기의 잇따른 임상 실패로 어려움을 겪어온 비스타젠이 한 해를 마무리하며 자사의 미래를 위한 전략적 대안을 검토하고 있다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/sponsored/rethinking-clinical-trial-execution-more-responsive-connected-approach-emerging-biopharma\" hreflang=\"en\">A More Responsive Approach to Clinical Trial Execution</a>",
+      "url": "https://www.fiercebiotech.com/sponsored/rethinking-clinical-trial-execution-more-responsive-connected-approach-emerging-biopharma",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "임상시험 실행을 위한 더욱 유연하고 긴밀한 접근법",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline\" hreflang=\"en\">AbbVie turns to Halozyme to Enhanze the Big Pharma’s immunology pipeline</a>",
+      "url": "https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "애브비, 면역학 파이프라인 강화를 위해 할로자임과 협력 추진",
+      "summary_kr": "애브비는 면역학 분야 의약품 개발의 최전선을 유지하기 위해 할로자임과 손을 잡고 다양한 표적을 위한 피하주사 치료제를 공동 개발하기로 했다."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation\" hreflang=\"en\">More than one answer: a look at the future of blood cancer innovation</a>",
+      "url": "https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "혈액암 혁신의 미래를 조명하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science\" hreflang=\"en\">AI’s Real Value in R&amp;D Is Finishing the Hard Part of Science</a>",
+      "url": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "연구개발에서 인공지능의 진정한 가치는 과학의 난제 해결에 있다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work\" hreflang=\"en\">What Turns Model Intelligence Into Scientific Work</a>",
+      "url": "https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "모델의 지능을 과학적 연구 결과로 전환하는 방법",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "<a href=\"https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head\" hreflang=\"en\">Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head</a>",
+      "url": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
+      "source": "Fierce Biotech",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "릴리의 레타트루티드, 후기 임상 비교 시험에서 제프바운드보다 우수한 체중 감량 효과 입증",
+      "summary_kr": "일라이 릴리의 삼중 호르몬 수용체 작용제인 레타트루티드가 임상 3상 비교 연구에서 자사의 블록버스터 비만 치료제인 제프바운드보다 뛰어난 체중 감량 효과를 기록했다."
+    },
+    {
+      "title_en": "Epana launches with $118M to develop precision immunology therapies with AI",
+      "url": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인공지능 기반 정밀 면역 치료제 개발 기업 에파나, 1억 1,800만 달러 투자 유치로 출범",
+      "summary_kr": "질병을 유발하는 면역 세포를 정밀하게 제거하거나 조절하는 약물 개발에 초점을 맞춘 스타트업 에파나(Epana)가 화요일 1억 1,800만 달러의 투자금을 확보하며 공식 출범했다. 이 회사는 유전 및 분자 데이터를 학습한 인공지능(AI) 모델을 구축하고 있다."
+    },
+    {
+      "title_en": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
+      "url": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "코젠트의 비만세포 치료제 베주클라스티닙, 위해성평가관리제도(REMS) 적용 대상 지정에 주가 하락",
+      "summary_kr": "미국 식품의약국(FDA)은 코젠트 바이오사이언스(Cogent Biosciences)의 희귀 비만세포 질환 치료제 후보물질에 대해 약물 안전 프로그램인 위해성평가관리제도(REMS)가 필요하다고 통보했다. 이에 따라 바이오기업 측은 해당 후보물질의 12월 30일 처방의약품 사용자부담법(PDUFA) 심사 기한이 연장될 것으로 예상하고 있으며 주가는 하락했다."
+    },
+    {
+      "title_en": "Lilly outlines big plans to beat pharma's patent cliff curse",
+      "url": "https://endpoints.news/lilly-outlines-big-plans-to-beat-pharmas-patent-cliff-curse/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "릴리, 제약업계 특허 만료 위기 극복 위한 대규모 계획 공개",
+      "summary_kr": "일라이 릴리(Eli Lilly)는 체중 감량 치료제의 막대한 수익에 힘입어 세계에서 가장 가치 있는 기업 반열에 올랐으며 성장세를 늦출 계획이 없음을 밝혔다. 월요일, 회사는 특허 만료의 위기를 극복하기 위한 대규모 계획의 윤곽을 드러냈다."
+    },
+    {
+      "title_en": "HHS’ new 340B rebate model pilot gets early wins",
+      "url": "https://endpoints.news/hhs-new-340b-rebate-model-pilot-gets-early-wins/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "보건복지부의 새로운 340B 리베이트 모델 파일럿 프로그램, 초기 소송서 잇따라 승소",
+      "summary_kr": "제약 산업계는 병원 대상 연방 약가 할인 프로그램을 통제하려는 시도에서 두 건의 잠정적인 승소를 거뒀다. 메인주 연방 판사는 금요일 정부의 프로그램 조치를 중단해달라는 요청을 기각했다."
+    },
+    {
+      "title_en": "Telehealth startup Fabric’s latest acquisition pushes it into new territory",
+      "url": "https://endpoints.news/telehealth-startup-fabrics-latest-acquisition-pushes-it-into-new-territory/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "원격의료 스타트업 패브릭, 플러시케어 인수로 새로운 영역 진출",
+      "summary_kr": "패브릭(Fabric)은 지난주 가상 돌봄 기업인 플러시케어(PlushCare)를 인수했다고 발표했다. 7슬 말에 완료된 이번 거래는 패브릭의 여섯 번째 인수이자 가격 기준 역대 최대 규모이며, 패브릭 최고경영자(CEO)가 이를 주도했다."
+    },
+    {
+      "title_en": "FDA's Brenner vows to be 'relentless advocate' for staff",
+      "url": "https://endpoints.news/fdas-brenner-vows-to-be-relentless-advocate-for-staff/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "새로운 FDA 국장 대행 사라 브레너, 직원들을 위한 '끈질긴 대변자' 다짐",
+      "summary_kr": "신임 사라 브레너(Sara Brenner) 식품의약국(FDA) 국장 대행은 월요일 기관 직원들에게 보낸 첫 메시지에서 직원의 의견에 귀를 기울이고 그들이 업무를 수행할 수 있도록 지원을 이끌어내겠다고 약속했다. 그녀는 직원들을 위한 끈질긴 대변자가 되겠다고 밝혔다."
+    },
+    {
+      "title_en": "Drugmakers resist Democrats' call for Trump drug pricing disclosures",
+      "url": "https://endpoints.news/drugmakers-resist-democrats-call-for-trump-drug-pricing-disclosures/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "제약사들, 민주당의 트럼프 행정부 약가 계약 공개 요구에 반발",
+      "summary_kr": "관련 소식통에 따르면 다수의 제약사들이 의회 민주당 의원들과의 비공개 회의에서 트럼프 행정부와의 약가 계약서에 대한 무수정본 제출 요구에 반발하고 있다. 이번 회의들은 약가 관련 논의의 일환으로 진행되고 있다."
+    },
+    {
+      "title_en": "#ASH26: Roche’s lukewarm Lunsumio benefit in lymphoma; Novo’s sickle cell drug stumbles on fatigue",
+      "url": "https://endpoints.news/ash26-roches-lukewarm-lunsumio-benefit-in-lymphoma-novos-sickle-cell-drug-stumbles-on-fatigue/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "로슈 림프종 치료제 런숨리오 임상서 미미한 효과, 노보의 겸상 적혈구병 치료제는 피로감 부작용 노출",
+      "summary_kr": "미국혈액학회(ASH)는 이번 주 후반 뉴올리언스에서 열리는 연례 학술대회를 앞두고 늦깎이 초록들을 월요일에 공개했다. 이번 초록에는 림프종 치료제 런숨리오의 3상 임상시험 초기 수치가 포함되었다."
+    },
+    {
+      "title_en": "AbbVie to collaborate with Halozyme on immunology; Roche gets lupus go-ahead",
+      "url": "https://endpoints.news/abbvie-to-collaborate-with-halozyme-on-immunology-roche-gets-lupus-go-ahead/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "애브비, 면역학 분야 위해 할로자임과 협력 체결 및 로슈의 루푸스 치료 승인 획득",
+      "summary_kr": "애브비(AbbVie)는 약물전달 전문 샌디에이고 바이오기업인 할로자임 테라퓨틱스(Halozyme Therapeutics)와 면역학 분야 협력 계약을 체결했다. 양사는 피하주사 방식의 치료제 개발을 위해 협력할 예정이다."
+    },
+    {
+      "title_en": "Denali to seek accelerated approval for rare disease drug after Phase 1/2 win",
+      "url": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "데날리, 1/2상 성공 힘입어 희귀병 치료제 가속 승인 추진",
+      "summary_kr": "데날리 테라퓨틱스(Denali Therapeutics)의 실험적 희귀질환 치료제가 소규모 공개 임상시험에서 성공을 거두었다고 월요일 아침 밝혔다. 이에 따라 내년 미국 식품의약국(FDA) 허가 신청이 유력해졌다. 회사는 해당 프로그램이 자피노푸스프 알파(zafinofusp alfa)로 알려져 있다고 전했다."
+    },
+    {
+      "title_en": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+      "url": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "애브비·젠맙, 림프종 치료제 에프킨리 데이터 재검토로 FDA 허가 신청 연기",
+      "summary_kr": "애브비(AbbVie)와 젠맙(Genmab)은 미국 식품의약국(FDA)의 피드백에 따라 특정 혈액암 치료제로 개발 중인 에프킨리(Epkinly)의 등록 데이터에 대한 새로운 검토를 거치기로 했다고 밝혔습니다. 이에 따라 양사는 에프킨리의 허가 신청 계획을 연기했습니다."
+    },
+    {
+      "title_en": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+      "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "완치 가능성 목표로 한 면역질환 신약 개발사 에파나 출범",
+      "summary_kr": "에파나(Epana)는 환자가 평생 치료제를 투여받도록 하는 대신 완치 가능성을 지닌 정확한 면역질환 치료제를 발굴하기 위해 인공지능(AI) 중심의 접근 방식을 활용하는 기업입니다."
+    },
+    {
+      "title_en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "울트라제닉스 창립 CEO 사임 및 새로운 유전자 치료제 스타트업 합류",
+      "summary_kr": "울트라제닉스(Ultragenyx)를 스타트업에서 여러 시판 유전자 치료제를 보유한 제약사로 성장시킨 에밀 카키스(Emil Kakkis) CEO가 회사의 격동기를 거친 끝에 사임하고 새로운 유전자 치료제 스타트업을 이끌 예정입니다."
+    },
+    {
+      "title_en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "릴리의 삼중 작용 비만 치료제, 맞대결 임상에서 제프바운드 앞서",
+      "summary_kr": "블록버스터가 될 것으로 기대되는 레타트루티드(retatrutide)는 임상시험 참가자들이 체중의 4분의 1 이상을 감량하도록 도왔으며, 제프바운드(Zepbound)와의 직접 비교 임상에서 우수한 성적을 거두었습니다. 다만 이 과정에서 더 많은 부작용이 동반되었습니다."
+    },
+    {
+      "title_en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "데이터 불일치로 지연된 애브비·젠맙의 1차 림프종 치료 표준 변경 계획",
+      "summary_kr": "미국 식품의약국(FDA)은 흔한 혈액암에서 에프킨리(Epkinly) 기반 요법이 새로운 치료 표준이 될 수 있음을 시사한 최근 연구 결과에 대해 독립적인 평가를 요구했습니다. 이로 인해 애브비와 젠맙의 1차 림프종 치료 표준 변경 계획이 지연되었습니다."
+    },
+    {
+      "title_en": "Denali Therapeutics to file for approval of rare disease drug on Phase I/II data",
+      "url": "https://www.clinicaltrialsarena.com/news/denali-therapeutics-to-file-for-approval-of-rare-disease-drug-on-phase-i-ii-data/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "데날리 테라퓨틱스, 1/2상 데이터를 바탕으로 희귀질환 치료제 승인 신청 예정",
+      "summary_kr": "데날리 테라퓨틱스(Denali Therapeutics)는 1/2상 임상시험 결과를 바탕으로 MPS IIIA 치료제인 자피노푸스프 알파(zafinofusp alfa)의 가속 승인을 신청할 계획입니다."
+    },
+    {
+      "title_en": "Ray Therapeutics’ RTx-015 trial shows visual function improvements in RP",
+      "url": "https://www.clinicaltrialsarena.com/news/ray-therapeutics-rtx-015-trial-rp/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "레이 테라퓨틱스의 RTx-015 임상, 망막색소변성증 환자의 시각 기능 개선 확인",
+      "summary_kr": "레이 테라퓨틱스(Ray Therapeutics)의 연구용 유전자 치료제 RTx-015는 진행성 망막색소변성증(RP) 성인 환자를 대상으로 한 1/2상 임상시험에서 시각 기능 지표의 개선을 보였습니다."
+    },
+    {
+      "title_en": "Mabwell tees up double indication expansion on ADC’s double Phase III win",
+      "url": "https://www.clinicaltrialsarena.com/news/mabwell-bulumtatug-fuvedotin-phase-iii-urothelial-carcinoma-cervical-cancer/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "맙웰, 항체약물접합체(ADC)의 3상 연속 성공으로 두 가지 적응증 확대 추진",
+      "summary_kr": "맙웰(Mabwell)은 규제 기관과의 허가 신청 전 회의(pre-BLA meetings)를 진행하고 있으며, 이를 통해 불룸타투그 퓌베도틴(bulumtatug fuvedotin)이 자궁경부암과 요로상피암에서 승인을 받을 가능성이 열렸습니다."
+    },
+    {
+      "title_en": "Donor BMT improves failure-free survival in aplastic anaemia patients",
+      "url": "https://www.clinicaltrialsarena.com/news/cibmtrs-trial-failure-free-survival-bmt/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "공혈자 골수이식, 재생불량성 빈혈 환자의 무실패 생존율 개선",
+      "summary_kr": "면역억제제를 투여받은 환자에 비해 혈연관계가 없는 공혈자로부터 골수이식(BMT)을 받은 재생불량성 빈혈 환자들은 무실패 생존율(FFS)이 향상되었습니다."
+    },
+    {
+      "title_en": "Lilly’s retatrutide beats Zepbound in head-to-head trial",
+      "url": "https://www.clinicaltrialsarena.com/news/lillys-retatrutide-beats-zepbound-in-head-to-head-trial/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "릴리 레타트루티드, 맞대결 3상 임상서 제프바운드 제쳐",
+      "summary_kr": "일라이 릴리(Lilly)는 레타트루티드가 3상 맞대결 임상시험에서 자사의 주력 주사제를 능가한 유일한 약물이라고 밝혔습니다."
+    },
+    {
+      "title_en": "AstraZeneca asserts Tagrisso’s SoC status on long-term lung cancer data debut",
+      "url": "https://www.clinicaltrialsarena.com/news/astrazeneca-tagrisso-egfr-mutated-nsclc-phase-iii-flaura2/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "아스트라제네카, 장기 폐암 데이터 공개로 타그리소 표준치료제 지위 강조",
+      "summary_kr": "아스트라제네카는 2030년대 이후의 지속적인 성장을 이끌 주요 항암제 중 하나인 타그리소(Tagrisso)의 장기 폐암 데이터를 공개하며 표준치료제(SoC) 지위를 공고히 했다."
+    },
+    {
+      "title_en": "GRIN shares Phase Ib Honeycomb study results for radiprodil",
+      "url": "https://www.clinicaltrialsarena.com/news/grin-phase-ib-radiprodil-study-results/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "그린 테라퓨틱스, 라디프로딜의 허니콤 임상 1b상 결과 발표",
+      "summary_kr": "GRIN 테라퓨틱스(GRIN Therapeutics)는 GRIN-NDD 환자를 대상으로 라디프로딜(radiprodil)을 평가한 허니콤(Honeycomb) 임상 1b상 연구의 장기 안전성 및 예비 유효성 결과를 보고했다."
+    },
+    {
+      "title_en": "‘A Brain for Europe,’ an excerpt",
+      "url": "https://www.thetransmitter.org/community/a-brain-for-europe-an-excerpt-mahfoud/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-08",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-mahfoud-europe-human-brain-project.png",
+      "title": "유럽의 뇌, 신간 도서 발췌",
+      "summary_kr": "사회학자 타라 마푸드(Tara Mahfoud)는 신간을 통해 인간 뇌 프로젝트(Human Brain Project)에 대한 사후 분석을 제시한다."
+    },
+    {
+      "title_en": "New tools and resources for autism researchers; and more",
+      "url": "https://www.thetransmitter.org/spectrum/new-tools-and-resources-for-autism-researchers-and-more/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-08",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-social-spotted-20260208.png",
+      "title": "자폐증 연구자를 위한 새로운 도구 및 자원 외",
+      "summary_kr": "12월 7일 주간 동안 웹상에서 포착된 자폐증 관련 뉴스 및 연구 소식을 정리했다."
+    },
+    {
+      "title_en": "This is your mitochondria on psychedelics",
+      "url": "https://www.thetransmitter.org/psychedelics/this-is-your-mitochondria-on-psychedelics/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-08",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/525-mitochondria-psilocybin.png",
+      "title": "환각제가 미토콘드리아에 미치는 영향",
+      "summary_kr": "새롭게 부상하는 에너지학 가설은 세포소기관인 미토콘드리아가 향정신성 약물로 인해 뇌에 지속적인 영향이 유발되는 과정을 설명하는 데 도움이 될 수 있음을 시사한다."
+    },
+    {
+      "title_en": "Principles for modeling neurodegenerative disease with human stem cells",
+      "url": "https://www.nature.com/articles/s41593-026-02560-1",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "인간 줄기세포를 이용한 신경퇴행성 질환 모델링 원칙",
+      "summary_kr": "인간 줄기세포 유래 모델은 신경퇴행성 질환을 연구할 전례 없는 기회를 제공한다. 연구진은 발달 상태와 질병 표현형을 구분하고, 재현성과 엄격한 벤치마킹을 통해 인간 질과의 연관성을 확립하는 모델 정렬 원칙을 제안했다."
+    },
+    {
+      "title_en": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis",
+      "url": "https://www.nature.com/articles/s41593-026-02524-5",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "반복 서가 포함된 인트론 발현이 루게릭병의 질병 진행과 R-루프를 연결",
+      "summary_kr": "연구진은 반복 서열을 포함한 인트론의 RNA가 혈액과 혈장 내에서 근위축성 측삭경화증(ALS)의 진행을 예측하며, 기존 바이오마커를 보완하고 변경된 RNA 조절을 질병과 연결한다고 밝혔다."
+    },
+    {
+      "title_en": "Building a better board",
+      "url": "https://www.nature.com/articles/s41587-026-03425-5",
+      "source": "Nature Biotechnology",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "더 나은 이사회 구축하기",
+      "summary_kr": "기능적인 이사회를 구성하려면 바이오텍 기업이 인재 채용의 장애물을 극복하고 후보자의 합류 결정에 영향을 미치는 요소를 처음부터 고려해야 한다."
+    },
+    {
+      "title_en": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "url": "https://www.nature.com/articles/s41587-026-03367-y",
+      "source": "Nature Biotechnology",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "미스매치 프로그래밍 기반 ADAR을 활용한 정밀 아데닌 및 시토신 DNA 염기 교정",
+      "summary_kr": "RNA에 작용하는 엔지니어드 아데노신 탈아미노효소(engineered adenosine deaminases)를 통해 정밀한 DNA 염기 교정이 달성된다."
+    },
+    {
+      "title_en": "Daily briefing: Super El Niño linked to mass animal die-offs",
+      "url": "https://www.nature.com/articles/d41586-026-03974-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-08",
+      "image_url": null,
+      "title": "일일 브리핑: 대규모 동물 떼죽음과 연관된 슈퍼 엘니뇨",
+      "summary_kr": "해당 기상 현상은 대규모로 해양 먹이사슬을 교란하고 있으며, 생물학자들이 양자역학에 관심을 가지는 이유와 도청하는 바닷새가 은밀한 해운 활동을 포착할 수 있는 가능성을 다룬다."
+    },
     {
       "title_en": "Versatile antibody defangs two types of snake-venom toxins",
       "url": "https://www.nature.com/articles/d41586-026-03901-7",
@@ -1284,6 +2351,26 @@
       "image_url": null,
       "title": "CAR-T 치료 후 발생한 장염과 살아있는 약물의 위험성",
       "summary_kr": "네이처 메디신(Nature Medicine)에 발표된 연구에 따르면,  ciltacabtagene autoleucel 치료 후 발생한 장염은 지속형 CAR T 세포의 잠재적 위험을 보여준다. 조직 염증과 클론 진화는 장기적인 지속성이 항상 유익하다는 가정에 의문을 제기한다."
+    },
+    {
+      "title_en": "쓸모없어도 재밌으면 배워 (릭 루빈)",
+      "url": "https://www.youtube.com/shorts/_T1CkXF_BAk",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-05",
+      "image_url": "https://i4.ytimg.com/vi/_T1CkXF_BAk/hqhqdefault.jpg",
+      "title": "쓸모없어도 재미있으면 배워야 하는 이유: 전설적인 프로듀서 릭 루빈의 창작 철학",
+      "summary_kr": "세계적인 음악 프로듀서 릭 루빈은 배움과 창작에 대한 자신만의 독특한 철학을 공유합니다. 그는 무언가를 배울 때 실질적으로 활용하거나 써먹으려는 목적을 염두에 두는 법이 거의 없다고 밝힙니다. 대신 단순히 자신이 순수하게 흥미를 느끼고 호기심이 생기는 주제에 집중하여 지식을 탐구합니다. 어떤 재미있는 이야기를 듣거나 관심사가 생기면 그저 더 알고 싶다는 생각 하나로 깊이 파고듭니다. 그에게는 자신이 재미있고 궁금하다는 사실 자체만으로도 배울 이유가 충분합니다. 실용성을 따져가며 계산적으로 무언가를 습득하려 하지 않고 순수한 탐구욕에 충실합니다. 놀랍게도 그렇게 재미로만 배운 것들이 시간이 흐르면 진행 중인 다른 프로젝트에 자연스럽게 스며들어 활용되곤 합니다. 그는 세상과 우주가 종종 이러한 방식으로 연결되어 작용하는 것처럼 보인다고 설명합니다. 목적에만 얽매이지 않고 호기심을 따라 축적한 경험과 지식은 결국 예상치 못한 순간에 빛을 발하게 됩니다. 따라서 당장 쓸모가 없어 보일지라도 흥미를 느끼는 대상을 적극적으로 배우고 탐구하는 태도가 창작에 있어 매우 중요합니다."
+    },
+    {
+      "title_en": "오픈AI가 생긴 진짜 이유 (일론 머스크)",
+      "url": "https://www.youtube.com/shorts/M1aZeIexuxY",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-05",
+      "image_url": "https://i2.ytimg.com/vi/M1aZeIexuxY/hqhqdefault.jpg",
+      "title": "일론 머스크가 밝히는 오픈AI 탄생의 진짜 이유",
+      "summary_kr": "일론 머스크는 과거 구글의 공동 창업자인 래리 페이지의 집을 정기적으로 방문하며 깊은 대화를 나눴다고 회상합니다. 당시 머스크는 인공지능이 발전하더라도 인류가 미래에 반드시 존속해야 한다는 점을 강조했습니다. 그는 단순한 기계적 의식뿐만 아니라 인간의 의식 역시 보호받고 중요하게 다뤄져야 한다고 주장했습니다. 그러나 래리 페이지는 인류의 편만을 든다는 이유로 머스크를 '종차별주의자(speciesist)'라고 불렀습니다. 이러한 래리 페이지의 반응은 머스크에게 커다란 충격과 함께 결정적인 계기로 작용했습니다. 당시 구글은 인공지능 분야의 핵심 인재와 컴퓨터 자원, 막대한 자금을 사실상 독점하고 있었습니다. 머스크는 강력한 영향력을 지닌 구글을 견제할 수 있는 균형추 역할을 할 조직이 절실하다고 판단했습니다. 인공지능 개발을 주도하는 리더가 인류의 생존에 대해 무관심해 보인다는 점은 머스크에게 심각한 위협으로 다가왔습니다. 이에 따라 머스크는 기계가 아닌 인간의 가치와 생존을 중심에 두는 조직의 필요성을 절감했습니다. 이러한 배경과 철학적 대립이 계기가 되어 인류의 미래를 지키기 위한 오픈AI(OpenAI)의 설립으로 이어졌습니다."
     },
     {
       "title_en": "Rethinking governance for AI at scale",
