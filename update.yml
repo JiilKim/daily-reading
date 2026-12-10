@@ -1,0 +1,153 @@
+name: Update Articles Daily
+
+on:
+  schedule:
+    - cron: '17 18 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch: # 수동 실행 버튼 유지
+
+# 자동 커밋과 GitHub Pages 배포에 필요한 권한
+permissions:
+  actions: read
+  contents: write
+  pages: write
+  id-token: write
+
+# 이전 실행이 끝나기 전에 다음 실행이 시작되는 것을 방지
+concurrency:
+  group: update-articles
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Record job start time
+        run: echo "JOB_STARTED_AT=$(date +%s)" >> "$GITHUB_ENV"
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Check API Key
+        env:
+          THE_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$THE_KEY" ]; then
+            echo "CRITICAL ERROR: GEMINI_API_KEY not found in Secrets!"
+            exit 1
+          else
+            echo "API Key found. Length: ${#THE_KEY}"
+          fi
+
+      - name: Run scraper
+        id: scraper
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python -u scraper.py
+
+      # Git push에 실패하더라도 결과 파일을 Actions 화면에서 받을 수 있도록 보관
+      - name: Upload crawled data as artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crawled-data
+          path: |
+            articles.json
+            logs.json
+
+      - name: Commit and push if changed
+        if: ${{ !cancelled() && steps.scraper.outcome != 'skipped' && steps.scraper.outcome != '' }}
+        run: |
+          git config --global user.name 'GitHub Actions Bot'
+          git config --global user.email 'actions-bot@github.com'
+          git add articles.json logs.json
+
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "📰 자동 업데이트: 기사 목록 갱신"
+            git pull --rebase origin main
+            git push
+          fi
+
+      # GITHUB_TOKEN으로 만든 커밋은 Pages 빌드를 자동으로 시작하지 않으므로
+      # 같은 workflow 안에서 사이트 파일을 직접 배포한다.
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        id: pages_upload
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Wait for Pages artifact visibility
+        uses: actions/github-script@v7
+        env:
+          EXPECTED_ARTIFACT_ID: ${{ steps.pages_upload.outputs.artifact_id }}
+        with:
+          script: |
+            const expected = process.env.EXPECTED_ARTIFACT_ID;
+            if (!expected) {
+              core.setFailed('Pages upload did not return an artifact ID.');
+              return;
+            }
+            const deadline = Date.now() + 120000;
+            for (let attempt = 1; Date.now() < deadline; attempt++) {
+              try {
+                const artifacts = await github.paginate(
+                  github.rest.actions.listWorkflowRunArtifacts,
+                  {
+                    ...context.repo,
+                    run_id: context.runId,
+                    per_page: 100,
+                    request: { timeout: 10000 }
+                  }
+                );
+                const found = artifacts.find(a =>
+                  String(a.id) === expected &&
+                  a.name === 'github-pages' && !a.expired
+                );
+                if (found) {
+                  core.info('Confirmed github-pages artifact ID: ' + expected);
+                  return;
+                }
+                core.info('Attempt ' + attempt + ': artifact not visible yet.');
+              } catch (error) {
+                if ([401, 403].includes(error.status)) {
+                  core.setFailed('Artifact lookup permission denied: ' + error.message);
+                  return;
+                }
+                core.warning('Artifact lookup failed: ' + error.message);
+              }
+              const remaining = deadline - Date.now();
+              if (remaining > 0) {
+                await new Promise(resolve => setTimeout(resolve, Math.min(10000, remaining)));
+              }
+            }
+            core.setFailed('Uploaded artifact ' + expected +
+              ' was not visible within 2 minutes. Use Deploy Pages Only to retry.');
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Report scraper failure after preserving results
+        if: ${{ !cancelled() && steps.scraper.outcome == 'failure' }}
+        run: exit 1

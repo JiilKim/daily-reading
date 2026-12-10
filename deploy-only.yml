@@ -1,0 +1,86 @@
+name: Deploy Pages Only
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-articles
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        id: pages_upload
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Wait for Pages artifact visibility
+        uses: actions/github-script@v7
+        env:
+          EXPECTED_ARTIFACT_ID: ${{ steps.pages_upload.outputs.artifact_id }}
+        with:
+          script: |
+            const expected = process.env.EXPECTED_ARTIFACT_ID;
+            if (!expected) {
+              core.setFailed('Pages upload did not return an artifact ID.');
+              return;
+            }
+            const deadline = Date.now() + 120000;
+            for (let attempt = 1; Date.now() < deadline; attempt++) {
+              try {
+                const artifacts = await github.paginate(
+                  github.rest.actions.listWorkflowRunArtifacts,
+                  {
+                    ...context.repo,
+                    run_id: context.runId,
+                    per_page: 100,
+                    request: { timeout: 10000 }
+                  }
+                );
+                const found = artifacts.find(a =>
+                  String(a.id) === expected &&
+                  a.name === 'github-pages' && !a.expired
+                );
+                if (found) {
+                  core.info('Confirmed github-pages artifact ID: ' + expected);
+                  return;
+                }
+                core.info('Attempt ' + attempt + ': artifact not visible yet.');
+              } catch (error) {
+                if ([401, 403].includes(error.status)) {
+                  core.setFailed('Artifact lookup permission denied: ' + error.message);
+                  return;
+                }
+                core.warning('Artifact lookup failed: ' + error.message);
+              }
+              const remaining = deadline - Date.now();
+              if (remaining > 0) {
+                await new Promise(resolve => setTimeout(resolve, Math.min(10000, remaining)));
+              }
+            }
+            core.setFailed('Uploaded artifact ' + expected +
+              ' was not visible within 2 minutes. Use Deploy Pages Only to retry.');
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
