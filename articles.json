@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 11:01:04",
+  "last_updated": "2026-12-12 02:24:30",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,166 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "소프트웨어 공장 조명을 어둡게 해야 하는 이유",
+      "summary_kr": "1980년대 자동차 제조업체들은 부품이 잘 맞지 않더라도 대량 생산에 집중한 뒤 마지막에 수정하는 방식을 취했다. 그러다 1992년 토요타의 고급 브랜드인 렉서스가 공정의 품질을 강조하는 광고를 방영하면서 변화가 시작되었다."
+    },
+    {
+      "title_en": "US lawmakers block controversial White House science overhaul",
+      "url": "https://www.nature.com/articles/d41586-026-04068-x",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "미국 의회, 논란이 된 백악관 과학 정책 개편안 제동",
+      "summary_kr": "정부의 셧다운을 막기 위한 예산안이 통과되면서 연구자들의 안도 속에 백악관의 광범위한 과학 정책 개편안에 대한 유예 조치가 3월까지 연장되었다."
+    },
+    {
+      "title_en": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "url": "https://www.nature.com/articles/s41586-026-11528-x",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "저자 정정: 실리콘 carbide 상의 초고이동도 반도체성 에피택셜 그래핀",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "How Tweaking Enzyme Loops Rewires Cell Signaling",
+      "url": "https://www.the-scientist.com/how-tweaking-enzyme-loops-rewires-cell-signaling-75386",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57607/enzyme-loops-800-x-560-t.jpg",
+      "title": "효소 루프 조작을 통한 세포 신호전달 재조선",
+      "summary_kr": "효소의 작은 단백질 루프를 편집하여 세포 내 역할을 변경함으로써 효소 기능을 조절하고 암 및 기타 질병을 치료하는 새로운 방법을 제시했습니다."
+    },
+    {
+      "title_en": "A Deadly Cellular Loop",
+      "url": "https://www.the-scientist.com/a-deadly-cellular-loop-75392",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57623/icon-questionmark-800x560-1-t.jpg",
+      "title": "치명적인 세포 고리",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+      "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "도널드 트럼프 전 대통령 재임 시기에도 미국 대학의 연방 연구비 지출이 증가했으나, 올해는 감소할 가능성이 제기됨",
+      "summary_kr": "지난해 트럼프 행정부 시기임에도 불구하고 미국 대학들의 연방 연구비 지출이 증가한 것으로 나타났다. 그러나 정부 기관들이 신규 연구 지원(grants)을 줄이면서 올해 연구비 지출은 감소할 수 있다는 전망이 제기된다."
+    },
+    {
+      "title_en": "The early evolution of flight took a twisty path",
+      "url": "https://www.science.org/content/article/early-evolution-flight-took-twisty-path",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "초기 비행의 진화 과정은 복잡한 경로를 거쳤다",
+      "summary_kr": "더 짙어진 공기와 특화된 해부학적 구조가 일부 초기 비행 동물의 비행을 도왔을 수 있다."
+    },
+    {
+      "title_en": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "남극해, 껍데기 용해 임계점에 임박하다",
+      "summary_kr": "로봇 플로트 관측 결과, 남극 해역이 산성화 티핑 포인트(tipping point)에 몇 년 남지 않은 것으로 나타났다."
+    },
+    {
+      "title_en": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "석순에 숨겨진 DNA, 고대 유전물질 연대 측정의 새로운 길 열까",
+      "summary_kr": "자연적으로 층을 이루는 암석에서 발견된 이례적인 발견을 통해 연구자들은 고대 DNA의 연대를 추정할 수 있는 분해 기반 타이머를 확보할 수 있을 것으로 보인다."
+    },
+    {
+      "title_en": "Watch the world’s fastest swimming bacterium in action",
+      "url": "https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "세계에서 가장 빠른 유영 속도를 기록한 박테리아의 움직임",
+      "summary_kr": "해양 미생물이 이전의 속도 기록을 두 배 경신하며 물고기 떼처럼 이동하는 모습이 포착되었다."
+    },
+    {
+      "title_en": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2287072178-645x645.jpg",
+      "title": "미 의회, 축소된 보건 패키지가 포함된 임시 예산안 통과",
+      "summary_kr": "미국 상원이 대규모 초당파 보건 패키지를 제외하고 3개월 동안 만료 예정인 메디케어(Medicare) 프로그램과 의사 보수를 연장하는 단기 정부 예산안을 통과시켰습니다."
+    },
+    {
+      "title_en": "CDC measles death tally now matches what’s been reported by states",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-645x645.jpg",
+      "title": "질병통제예방센터(CDC), 주별 홍역 사망자 집계 결과 반영",
+      "summary_kr": "질병통제예방센터(CDC)는 전문가들이 사망자 수를 축소한다고 지적했던 논란의 여지가 있는 정책을 폐지하고, 주 보건국들이 보고한 모든 홍역 관련 사망자 수를 금요일에 공식 인정했습니다."
+    },
+    {
+      "title_en": "STAT+: NIH to study Ozempic as long Covid treatment",
+      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2023/05/GettyImages-1247409640-645x645.jpg",
+      "title": "미국 국립보건원(NIH), 롱 코비드 치료제로 오젬픽 연구 착수",
+      "summary_kr": "미국 국립보건원(NIH)은 롱 코비드(long Covid)의 염증을 치료하기 위한 요법으로 노보 노디스크(Novo Nordisk)의 GLP-1 계열 약물인 세마글루티드(semaglutide)를 연구할 예정입니다."
+    },
+    {
+      "title_en": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+      "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": "https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/master/pass/1085291334",
+      "title": "이번 주말 안드로메다은하 관측 방법",
+      "summary_kr": "이번 시기는 은하 이웃인 안드로메다은하를 관측하기에 이상적인 조건을 제공한다. 이번 주말과 같이 어두운 밤에는 밤하늘에서 보름달만큼 크게 보일 수 있다."
+    },
+    {
+      "title_en": "Takeda outlines ambitions to maintain leadership in orexin space",
+      "url": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "다케다, 오렉신 계열 치료제 시장 리더십 유지 전략 발표",
+      "summary_kr": "다케다는 기면증(narcolepsy) 치료제인 오제이풀(Orzeyful)에 대한 초기 수요가 강세를 보이고 있다고 밝혔으며, 경쟁이 치열해지는 해당 분야에서 선두 자리를 유지하기 위한 계획을 제시했다. 다케다는 2024년부터 관련 시장에서 입지를 다지기 위한 노력을 지속해 오고 있다."
+    },
+    {
+      "title_en": "EU committee recommends against authorization for Merck KGaA drug",
+      "url": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-12",
+      "image_url": null,
+      "title": "유럽 의약품 규제 당국, 머크 KGaA의 희귀 관절 종양 치료제 피미코티닙 승인 거부 권고",
+      "summary_kr": "유럽의약품청(EMA) 산하 위원회가 금요일 희귀 비암성 관절 종양 치료제인 머크 KGaA(Merck KGaA)의 피미코티닙(pimicotinib)에 대해 승인을 거부할 것을 권고했다. 이번 의견은 희귀 질환 제품에 투자해 온 독일 기반의 제약사 머크 KGaA에게 실망스러운 결과이다."
+    },
     {
       "title_en": "US government loosens block on wind power approvals",
       "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
