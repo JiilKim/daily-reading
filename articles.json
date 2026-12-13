@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 02:24:30",
+  "last_updated": "2026-12-13 02:13:51",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,206 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "Elsevier Journal Retracts Over 130 Papers After Integrity Review",
+      "url": "https://www.the-scientist.com/elsevier-journal-retracts-over-130-papers-after-integrity-review-75387",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57609/biomedicine-pharmacotherapy-retractions-chart-t.png",
+      "title": "엘스비어 학술지, 연구 부정행위 조사 후 130편 이상의 논문 철회",
+      "summary_kr": "바이오메디슨 앤드 파마코테라피(Biomedicine and Pharmacotherapy)는 이미지 조작, 허위 참고문헌, 저자 변경 등의 증거가 드러난 감사를 거쳐 136편의 연구 논문을 철회했습니다."
+    },
+    {
+      "title_en": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+      "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/afnohouses12.12.26-645x645.jpg",
+      "title": "ASH 학회에서 주목받은 빔의 겸상 적혈구 치료제 후보물질과 다발성 골수종 치료 진전",
+      "summary_kr": "미국혈액학회(ASH) 연례회의가 빔(Beam)의 겸상 적혈구 치료제에 대한 유망한 데이터와 다발성 골수종의 완치 가능성에 대한 논의를 시작으로 막을 올렸습니다."
+    },
+    {
+      "title_en": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/M1080243-Coloured_LM_of_blood_in_sickle_cell_anaemia-645x645.jpg",
+      "title": "빔 테라퓨틱스의 겸상 적혈구 빈혈 치료제, 주요 임상에서 긍정적 결과 도출",
+      "summary_kr": "빔 테라퓨틱스(Beam Therapeutics)의 1회 투여 크리스퍼(CRISPR) 유전자 편집 치료제가 주요 연구에서 겸상 적혈구 빈혈(sickle cell disease) 환자의 극심한 통증 발작을 완전히 없애는 효과를 보였다."
+    },
+    {
+      "title_en": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/image2-1-645x645.jpeg",
+      "title": "다발골수종 연구자들, 이제는 불가능해 보이던 '완치'라는 단어를 논하다",
+      "summary_kr": "다발골수종 전문가들에 따르면 '완치'에 대한 새로운 정의는 오랫동안 바라고 꿈꿔왔던 목표였다."
+    },
+    {
+      "title_en": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": "https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/master/pass/trappist.jpg",
+      "title": "생명체 존재의 증거로 보이는 '좀비 행성'의 대기 신호, 착시일 수 있어",
+      "summary_kr": "외계 생명체를 탐색할 때 생물학적 활동의 신호로 간주되는 가스들이 핵심 도구로 활용된다. 그러나 새로운 연구에 따르면 행성의 대기를 측정한 결과가 기만적일 수 있음을 시사한다."
+    },
+    {
+      "title_en": "The Arctic Gets a Failing Report Card for 2026",
+      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": "https://media.wired.com/photos/6b1a63147618cd7046ba42b2/master/pass/GettyImages-1288858789.jpg",
+      "title": "2026년 북극 환경 평가에서 낙제점 기록",
+      "summary_kr": "연구자들은 연방 정부의 모니터링 프로젝트 지원이 중단되었음에도 불구하고 전례 없는 녹화 현상과 악화되는 해양 산성화 현상을 기록했다. 여기에는 최초로 광범위하게 부식성이 나타난 해양 분지가 포함된다."
+    },
+    {
+      "title_en": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
+      "url": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "존슨앤드존슨, 초기 다발성 골수종 환자 대상 탈베이·테크베이리 병용 요법 임상 데이터 공개",
+      "summary_kr": "존슨앤드존슨(Johnson & Johnson)은 이중특이적 T세포 관여제(bispecific T cell engager)인 탈베이(Talvey)와 테크베이리(Tecvayli)의 병용 요법이 초기 다발성 골수종(multiple myeloma) 환자 두 그룹에게 강력한 치료 옵션이 된다고 밝혔다. 이번 발표는 해당 분야에서 회사의 지속적인 연구 성과를 이어가는 것이다."
+    },
+    {
+      "title_en": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+      "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "비원 메디신스, 외투세포림프종 대상 브루킨사 병용 요법 임상 3상 성공 결과 공개",
+      "summary_kr": "비원 메디신스(BeOne Medicines)는 토요일 새로운 브루킨사(Brukinsa) 병용 요법의 임상 3상 성공 결과를 상세히 공개했다. 회사는 조혈모세포 이식(stem cell transplant) 부적격 환자를 대상으로 한 추가적인 승인을 준비하고 있다."
+    },
+    {
+      "title_en": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
+      "url": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "사노피의 조직 개편과 릴리의 특허 만료 대응 전략 등 주요 바이오 소식",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "ASH 2026: Chemo-free regimens advance in lymphoma and CLL, but key trade-offs emerge",
+      "url": "https://www.clinicaltrialsarena.com/news/ash-2026-chemo-free-regimens-advance-in-lymphoma-and-cll-but-key-trade-offs-emerge-3/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "ASH 2026: 림프종 및 만성 림프성 백혈병에서 무항암제 요법의 발전과 과제",
+      "summary_kr": "2026년 미국혈액학회(ASH 2026)에서 무항암제 요법(chemo-free regimen)이 림프종 및 만성 림프성 백혈병(CLL) 치료에서 우수한 질병 조절 효과를 입증했습니다. 그러나 치명적인 감염 위험과 다년간 지속되는 투여 부담으로 인해 실제 임상 현장 도입이 복잡해지는 주요 상충 관계가 나타났습니다."
+    },
+    {
+      "title_en": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+      "url": "https://www.nature.com/articles/s41591-026-04848-y",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "저자 정정: 환자 진료 업무에서 의사 능력 향상을 위한 GPT-4 지원: 무작위 대조 시험",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+      "url": "https://www.nature.com/articles/s41591-026-04847-z",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "저자 정정: 간 전이가 대식세포를 통한 T세포 소실을 유발하여 면역항암제 효능을 억제함",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606549?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "겸상적혈구병 고위험 성인을 위한 장기 적혈구 교환 수혈",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "재발성 또는 불응성 다발골수종 환자를 위한 애니토캅타진 오토류셀(Anitocabtagene Autoleucel)",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610754?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "이전 치료력이 없는 맨틀세포림프종 환자를 위한 자누브루티닙과 리툭시맙 병용요법",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Metoclopramide-Induced Parkinsonism",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMicm2607939?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "메토클로프라미드로 인해 유발된 파킨슨증",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "What Attention Denies",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2607683?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "주의가 거부하는 것",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "초기 임상시험 가속화: 미국 규제 개혁을 위한 호주의 교훈",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "MASLD at a Crossroads — Rethinking the Boundaries of Specialty Care",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2612437?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "MASLD의 갈림길: 전문 치료의 경계를 다시 생각하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2613982?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-13",
+      "image_url": null,
+      "title": "메디케이드 근로 요건: 암 환자들에게 딜레마가 되는 이유",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
     {
       "title_en": "Why dim software factories are the way forward",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
