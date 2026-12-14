@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 02:13:51",
+  "last_updated": "2026-12-14 02:20:30",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,116 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "AI-Designed Biology Needs a Recall System",
+      "url": "https://www.the-scientist.com/ai-designed-biology-needs-a-recall-system-75388",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57612/ai-recall-system-800-x-560-t.jpg",
+      "title": "인공지능 설계 생물학에 안전 리콜 시스템 필요",
+      "summary_kr": "인공지능(AI) 기반 생물학적 설계의 발전으로 새로운 안전 우려가 제기될 때 물질을 식별하고 회수하며 안전하게 폐기할 수 있는 체계적인 메커니즘의 필요성이 대두되고 있습니다."
+    },
+    {
+      "title_en": "Neurons Track Reward Outcomes in Complex Decision Making",
+      "url": "https://www.the-scientist.com/neurons-track-reward-outcomes-in-complex-decision-making-75393",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57625/real-time-decision-making-thumbnail-t.jpg",
+      "title": "뉴런, 복잡한 의사결정 과정에서 보상 결과 추적",
+      "summary_kr": "비인간 영장류를 대상으로 한 안구 추적과 자기공명영상(MRI) 측정 결과, 영장류가 복잡한 문제를 실시간으로 해결하기 위해 다양한 추론 전략을 활용하는 방식이 밝혀졌습니다."
+    },
+    {
+      "title_en": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+      "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-645x645.jpg",
+      "title": "ASH 학술대회 주요 내용: 인사이트의 '989 유망성, 대변 이식의 효과, 프랜시스 콜린스의 발언",
+      "summary_kr": "최근 열린 혈액학 학술대회에서 인사이트(Incyte)의 골섬유증 치료 후보물질 '989가 유망한 데이터를 보였으며 대변 이식의 임상적 이점과 연구 자금 지원에 대한 우려가 주요 화두로 다뤄졌다."
+    },
+    {
+      "title_en": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+      "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_616932565-645x645.jpeg",
+      "title": "대변 미생물 캡슐, 혈액암 치료 시 합병증 위험 감소 가능성",
+      "summary_kr": "미국혈액학회(ASH)에서 발표된 데이터에 따르면, 일주일 동안 대변 미생물 캡슐(fecal microbiota capsules)을 복용한 혈액세포 이식 환자들에게서 중증 이식편대숙주병(graft-versus-host disease) 발생 사례가 더 적게 나타났다."
+    },
+    {
+      "title_en": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg",
+      "title": "엘니뇨가 유발하는 감염병 확산, 조기 경보 모델로 예측할 수 있을까?",
+      "summary_kr": "초강력 엘니뇨(Super El Niño)가 기록을 경신하는 가운데, 조기 경보 모델이 감염병을 탐지하는 데 도움을 줄 수 있다."
+    },
+    {
+      "title_en": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/master/pass/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
+      "title": "생명의 기원 논쟁, 과학자들은 잘못된 질문을 던졌을 수도 있다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+      "url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": null,
+      "title": "화이자, 임상 3상 성공 바탕으로 조기 다발골수종 치료제 엘렉스피오 적응증 확대 추진",
+      "summary_kr": "미국 뉴올리언스에서 열린 학회에서 화이자는 임상 3상 연구 성공을 바탕으로 다발골수종(multiple myeloma) 치료제인 엘렉스피오(Elrexfio)를 더 이른 단계의 치료선에 적용하기 위한 기반을 다지고 있다고 밝혔다. 다만 동일한 작용 기전을 가진 존슨앤드존슨의 테크베일리(Tecvayli)가 간접 비교에서 효능 우위에 있는 것으로 나타났다."
+    },
+    {
+      "title_en": "ASH 2026: Myeloma trial diversity gap clouds major PFS gains",
+      "url": "https://www.clinicaltrialsarena.com/news/ash-2026-myeloma-trial-diversity-gap-clouds-major-pfs-gains/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-14",
+      "image_url": null,
+      "title": "ASH 2026: 다발성 골수종 임상시험의 인종 다양성 부족으로 주요 무진행 생존(PFS) 개선 효과에 의문 제기",
+      "summary_kr": "세 건의 3상 임상시험에서 상당한 무진행 생존(PFS) 개선 효과가 보고되었으나, 흑인 환자 등록 비율이 2%에서 5%에 불과하여 안전성, 용량 설정, 실제 임상 현장에서의 적용성에 대한 의문이 제기되었다."
+    },
+    {
+      "title_en": "NIH floats policy that would require reporting rodent numbers",
+      "url": "https://www.thetransmitter.org/policy/nih-floats-policy-that-would-require-reporting-rodent-numbers/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-14",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525_msb-936668mod-SELECT-cc.png",
+      "title": "미국 국립보건원, 실험용 설치류 마릿수 보고 의무화 정책 검토",
+      "summary_kr": "미국 국립보건원(NIH)은 연구에 사용되는 설치류(rodent)의 마릿수 보고를 의무화하는 정책의 실현 가능성을 평가하기 위해 연구계의 의견을 수렴하는 요청서를 지난 9월 발표했습니다. 이번 의견 수렴은 12월 21일까지 진행됩니다."
+    },
+    {
+      "title_en": "Is our optimism about the fly connectome warranted?",
+      "url": "https://www.thetransmitter.org/connectomics/is-our-optimism-about-the-fly-connectome-warranted/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-14",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-DeBivortConnectome-525.png",
+      "title": "초파리 커넥톰에 대한 우리의 낙관론은 타당한가?",
+      "summary_kr": "과학자들은 뉴런 구성 목록으로서 커넥톰(connectome)의 가치를 인정하지만, 뇌 동역학을 이해하는 데 커넥톰이 얼마나 필수적인지는 여전히 지켜봐야 할 문제이다."
+    },
+    {
+      "title_en": "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612594?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-14",
+      "image_url": null,
+      "title": "IDH1 변이 급성 골수성 백혈병에서 이보시데니브와 집중 항암화학요법",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
     {
       "title_en": "Elsevier Journal Retracts Over 130 Papers After Integrity Review",
       "url": "https://www.the-scientist.com/elsevier-journal-retracts-over-130-papers-after-integrity-review-75387",
