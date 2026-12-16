@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 02:48:05",
+  "last_updated": "2026-12-16 02:33:31",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -20,133 +20,948 @@
       "image_url": "https://i4.ytimg.com/vi/WZOrwyK5Nmc/hqhqdefault.jpg"
     },
     {
-      "title_en": "#ASH26: Relay touts plan for accelerated approval of vascular anomalies drug",
-      "description_en": "NEW ORLEANS — Relay Therapeutics said Monday it has reached an agreement with the FDA on an expedited path to approval for its rare disease drug zovegalisib, allowing it to convert an ongoing mid-stage trial into ...",
-      "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
-      "source": "Endpoints News",
+      "title_en": "ASI concludes enrolment in Phase III cardiac contrast agent trial",
+      "description_en": "ASI has completed patient enrolment in its Phase III ENHANCE clinical trial evaluating its right heart contrast agent.The postASI concludes enrolment in Phase III cardiac contrast agent trialappeared first onClinical Trials Arena.",
+      "url": "https://www.clinicaltrialsarena.com/news/asi-concludes-enrolment-phase-iii-trial/",
+      "source": "Clinical Trials Arena",
       "category": "News",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "image_url": null
     },
     {
-      "title_en": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
-      "description_en": "For decades, cardiovascular medicine has been a mainstay for Bristol Myers Squibb. Its best-selling drug, the blood thinner Eliquis, accounted for nearly a third of its revenues last year. Before that, the antiplatelet pill Plavix ...",
-      "url": "https://endpoints.news/bristol-myers-latest-setback-puts-its-future-in-cardiovascular-medicine-in-question/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
+      "title_en": "Building the tools to capture the brain’s complexity across scales",
+      "description_en": "Mengsen Zhang wants to know if your brain and her brain are the same dynamic “shape.”",
+      "url": "https://www.thetransmitter.org/brain-inspired/building-the-tools-to-capture-the-brains-complexity-across-scales/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-16",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-BI-Zhang.png"
+    },
+    {
+      "title_en": "Remembering Brian Smith, skydiving neuroethologist who revealed individuality in honeybees",
+      "description_en": "Smith, who died 6 November, used the honeybee olfactory system to study fundamental properties of learning and memory the insects share with humans.",
+      "url": "https://www.thetransmitter.org/behavioral-neuroscience/remembering-brian-smith-skydiving-neuroethologist-who-revealed-individuality-in-honeybees/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-16",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-lede_525_ASU_Smith-cc.png"
+    },
+    {
+      "title_en": "A cortical functional network mediating naturalistic navigation in humans",
+      "description_en": "Nature Neuroscience, Published online: 15 December 2026;doi:10.1038/s41593-026-02528-1Zhang et al. used fMRI and encoding models to map 11 functional regions in the human cerebral cortex that mediate naturalistic spatial navigation. Tuning in these regions is high dimensional and varies along broad gradients that span the cortex.",
+      "url": "https://www.nature.com/articles/s41593-026-02528-1",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-16",
       "image_url": null
     },
     {
-      "title_en": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
-      "description_en": "It took Sanofi just six weeks to lock up biopharma’s biggest deal in more than three years.\n\n Financial documents filed on Monday show how Sanofi’s new CEO Belén Garijo went from a dinner in Paris ...",
-      "url": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
+      "title_en": "Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy",
+      "description_en": "Nature Reviews Drug Discovery, Published online: 15 December 2026;doi:10.1038/s41573-026-01610-4Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy",
+      "url": "https://www.nature.com/articles/s41573-026-01610-4",
+      "source": "Nature Drug Discovery",
+      "category": "Paper",
+      "date": "2026-12-16",
       "image_url": null
     },
     {
-      "title_en": "Cabaletta halts its autoimmune CAR-T program following patient death",
-      "description_en": "Cabaletta Bio is pausing clinical trials for its autoimmune CAR-T therapy resecabtagene autoleucel, also known as rese-cel, following a patient’s death in a myositis study.\n\n The adult patient developed grade 1 cytokine release syndrome nine ...",
-      "url": "https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
+      "title_en": "Author Correction: Approvals by the China NMPA in 2025",
+      "description_en": "Nature Reviews Drug Discovery, Published online: 15 December 2026;doi:10.1038/s41573-026-01611-3Author Correction: Approvals by the China NMPA in 2025",
+      "url": "https://www.nature.com/articles/s41573-026-01611-3",
+      "source": "Nature Drug Discovery",
+      "category": "Paper",
+      "date": "2026-12-16",
       "image_url": null
     },
     {
-      "title_en": "Sarepta's muscular dystrophy win and loss; Vanda's CRL drives down stock",
-      "description_en": "Plus, news about Saol Therapeutics, Arrowhead Pharmaceuticals and Eli Lilly.\n\n Split results for Sarepta: Sarepta Therapeutics released Phase 1/2 results Monday for two experimental muscular dystrophy therapies. The first program, SRP-1001, targets facioscapulohumeral muscular dystrophy ...",
-      "url": "https://endpoints.news/sareptas-muscular-dystrophy-win-and-loss-vandas-crl-drives-down-stock/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
+      "title_en": "Volumetric imaging",
+      "description_en": "Nature Biotechnology, Published online: 15 December 2026;doi:10.1038/s41587-026-03380-1Volumetric imaging enables the observation of biological structures and processes in three dimensions. Advances in microscopy, labeling and computational methods have made it possible to reconstruct and interrogate large and complex volumes with high spatial and temporal resolution. As these technologies evolve, the field is moving from simple generation of 3D images towards extracting quantitative, dynamic and comprehensive views of biology. We asked four experts about the main achievements and major challenges in the field, and what they are most excited to see in the future.",
+      "url": "https://www.nature.com/articles/s41587-026-03380-1",
+      "source": "Nature Biotechnology",
+      "category": "Paper",
+      "date": "2026-12-16",
       "image_url": null
     },
     {
-      "title_en": "#ASH26: Gilead's CAR-T, T cell engagers, Incyte and Merck jostle for the spotlight",
-      "description_en": "About 32,000 delegates were registered to hear the latest data in person or virtually at this year’s American Society of Hematology’s annual meeting in New Orleans.\n\n Many tuned in to the brewing race between",
-      "url": "https://endpoints.news/ash26-gileads-car-t-t-cell-engagers-incyte-and-merck-jostle-for-the-spotlight/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
+      "title_en": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+      "description_en": "New England Journal of Medicine, Ahead of Print.",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-16",
       "image_url": null
     },
     {
-      "title_en": "Capricor’s CEO resigns, layoffs coming after latest rejection",
-      "description_en": "Capricor Therapeutics will have new leadership as the fight continues with the FDA over a Duchenne muscular dystrophy cell therapy that was rejected for the second time.\n\n Longtime CEO Linda Marbán has resigned, the company ...",
-      "url": "https://endpoints.news/capricors-ceo-resigns-layoffs-coming-after-latest-rejection/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial",
-      "description_en": "Oruka Therapeutics released a small but promising long-term dataset on Monday suggesting its experimental psoriasis drug could challenge the dominance of AbbVie’s Skyrizi.\n\n The biotech said 89% (25 of 28) of ...",
-      "url": "https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "Updated: Bristol Myers and J&J’s blood thinner misses in another trial",
-      "description_en": "A second late-stage trial of Bristol Myers Squibb and Johnson & Johnson’s anticoagulant milvexian has been disclosed as a failure.\n\n The miss is bad for J&J — but disastrous for Bristol Myers ...",
-      "url": "https://endpoints.news/bristol-myers-squibb-and-johnson-johnsons-blood-thinner-misses-in-another-trial/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "Frontier Medicines teams with Chugai on drug R&D",
-      "description_en": "Frontier Medicines, a 7-year-old startup working on covalent drug discovery, will form an alliance with Roche-affiliated Chugai to create new small molecules for cancer.\n\n The deal comes with $20 million to start, and Chugai will ...",
-      "url": "https://endpoints.news/exclusive-frontier-medicines-teams-with-chugai-on-drug-rd/",
-      "source": "Endpoints News",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
-      "description_en": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion.",
-      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "source": "BioPharmaDive",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "Cabaletta halts testing of autoimmune cell therapy after patient death",
-      "description_en": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns.",
-      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-      "source": "BioPharmaDive",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
-      "description_en": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting.",
-      "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
-      "source": "BioPharmaDive",
-      "category": "News",
-      "date": "2026-12-15",
-      "image_url": null
-    },
-    {
-      "title_en": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
-      "description_en": "Some analysts came away from ASH skeptical a Gilead drug can compete with the leading multiple myeloma cell therapy. Meanwhile, a few emerging medicines could change how myelofibrosis is treated.",
-      "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
-      "source": "BioPharmaDive",
-      "category": "News",
-      "date": "2026-12-15",
+      "title_en": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
+      "description_en": "New England Journal of Medicine, Ahead of Print.",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613896?af=R&rss=currentIssue",
+      "source": "NEJM",
+      "category": "Paper",
+      "date": "2026-12-16",
       "image_url": null
     }
   ],
   "articles": [
+    {
+      "title_en": "#ASH26: Relay confirms plan for accelerated approval of vascular anomalies drug",
+      "url": "https://endpoints.news/ash26-relay-touts-plan-for-accelerated-approval-of-vascular-anomalies-drug/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "릴레이, 희귀질환 치료제 조베갈리십의 신속 승인 절차 합의",
+      "summary_kr": "릴레이 테라퓨틱스(Relay Therapeutics)는 월요일 미국 식품의약국(FDA)과 희귀질환 치료제인 조베갈리십(zovegalisib)의 신속 승인(accelerated approval)을 위한 가속화 경로에 합의했다고 밝혔다. 이번 합의로 진행 중인 중기 임상시험을 전환할 수 있게 되었다."
+    },
+    {
+      "title_en": "Bristol Myers’ latest setback puts its future in cardiovascular medicine in question",
+      "url": "https://endpoints.news/bristol-myers-latest-setback-puts-its-future-in-cardiovascular-medicine-in-question/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "브리스톨마이어스 스큅, 심혈관 치료제 부문의 미래에 대한 우려 직면",
+      "summary_kr": "심혈관 치료제는 수십 년 동안 브리스톨마이어스 스큅(Bristol Myers Squibb)의 주력 분야였으며, 블록버스터 혈전 응고 억제제인 엘리퀴스(Eliquis)가 작년 매출의 거의 3분의 1을 차지했다. 그 이전에는 항혈소판제 플라빅스(Plavix) 등이 주요 매출원이었으나 최근의 차질로 인해 향후 전망이 불투명해졌다."
+    },
+    {
+      "title_en": "How Sanofi and Insmed negotiated their lightning-fast $41B deal",
+      "url": "https://endpoints.news/how-sanofi-and-insmed-negotiated-their-lightning-fast-41-billion-deal/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "사노피와 인스메드의 410억 달러 초대형 계약 체결 과정 공개",
+      "summary_kr": "사노피(Sanofi)가 바이오파마 업계에서 3년 이상 만에 가장 큰 규모의 계약을 체결하는 데 단 6주가 소요되었다. 월요일에 제출된 재무 서류에 따르면, 사노피의 신임 CEO 벨렌 가리호(Belén Garijo)가 파리에서의 만찬을 시작으로 어떻게 이 거래를 성사시켰는지가 드러났다."
+    },
+    {
+      "title_en": "Cabaletta halts its autoimmune CAR-T program following patient death",
+      "url": "https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "카발레타 바이오, 환자 사망으로 자가면역 CAR-T 임상 중단",
+      "summary_kr": "카발레타 바이오(Cabaletta Bio)는 근염 임상시험에서 환자가 사망함에 따라 자가면역 CAR-T 치료제 레세캅타젠 아툴류셀(resecabtagene autoleucel, 또는 rese-cel)의 임상시험을 일시 중단한다고 밝혔다. 해당 성인 환자는 1단계 사이토카인 방출 증후군(cytokine release syndrome)을 겪었다."
+    },
+    {
+      "title_en": "Sarepta's muscular dystrophy win and loss; Vanda's CRL drives down stock",
+      "url": "https://endpoints.news/sareptas-muscular-dystrophy-win-and-loss-vandas-crl-drives-down-stock/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "사레프타 근이영양증 치료제 임상 결과 엇갈려... 반다 주가는 하락",
+      "summary_kr": "사레프타 테라퓨틱스(Sarepta Therapeutics)는 월요일 두 가지 실험적 근이영양증 치료제에 대한 임상 1/2상 결과를 발표하며 엇갈린 결과를 보였다. 첫 번째 프로그램인 SRP-1001은 안면견갑상완형 근이영양증(facioscapulohumeral muscular dystrophy)을 표적으로 한다."
+    },
+    {
+      "title_en": "#ASH26: Gilead's CAR-T, T cell engagers, Incyte and Merck jostle for the spotlight",
+      "url": "https://endpoints.news/ash26-gileads-car-t-t-cell-engagers-incyte-and-merck-jostle-for-the-spotlight/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국혈액학회 연례회의 개막 속 길리어드·인사이트·머크 등 경쟁 치열",
+      "summary_kr": "뉴올리언스에서 열린 올해 미국혈액학회(American Society of Hematology) 연례회의에는 약 3만 2천 명의 대표단이 온·오프라인으로 등록하여 최신 데이터를 경청했다. 많은 참석자들이 길리어드의 CAR-T 및 T세포 교차 연결제와 인사이츠, 머크 간의 치열한 경쟁에 주목했다."
+    },
+    {
+      "title_en": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "오루카, 건선 치료제 연 1회 투여 가능성 입증하며 기업가치 급등",
+      "summary_kr": "오루카(Oruka)의 건선(psoriasis) 치료제 신규 임상 연구 결과가 월스트리트의 기대치와 애브비(AbbVie)의 블록버스터 생물학적 제제 스카이리지(Skyrizi)의 기준선을 모두 뛰어넘었습니다. 이번 결과는 연 1회 투여 가능성을 보여주며 오루카의 시장 가치를 70억 달러 이상으로 끌어올렸습니다."
+    },
+    {
+      "title_en": "Cabaletta halts testing of autoimmune cell therapy after patient death",
+      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "카발레타, 환자 사망 발생으로 자가면역 세포치료제 임상 중단",
+      "summary_kr": "카발레타(Cabaletta)가 환자 사망으로 인해 자가면역 세포치료제(autoimmune cell therapy) 시험을 중단했습니다. 이번 소식은 최근 심각한 안전성 문제로 여러 연구 프로그램이 속도를 내지 못하고 있는 해당 분야에서 또 한 번의 큰 타격으로 나타났습니다."
+    },
+    {
+      "title_en": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
+      "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "브리스톨 마이어스·J&J, 뇌졸중 임상에서 항응고제 밀베시안 실패",
+      "summary_kr": "브리스톨 마이어스(Bristol Myers)와 존슨앤드존슨(J&J)의 항응고제(blood thinner) 밀베시안(Milvexian)이 대규모 뇌졸중 임상시험에서 두 번째로 실패를 겪었습니다. 최근 미국 규제당국의 승인을 받은 바이엘(Bayer)의 경쟁 약물이 유사한 조건에서 성공한 가운데, 이번 결과는 주가 하락을 촉발하며 일부 애널리스트들을 놀라게 했습니다."
+    },
+    {
+      "title_en": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor",
+      "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "ASH '26: 카빅티의 우위와 골수섬유증 치료 변화 가능성",
+      "summary_kr": "ASH '26 학회에서 길리어드(Gilead) 약물이 선두 다발성 골수종 세포치료제와 경쟁할 수 있을지에 대해 일부 애널리스트들이 회의적인 반응을 보였습니다. 이와 함께 몇 가지 신흥 약물이 골수섬유증(myelofibrosis) 치료 방식을 바꿀 수 있다는 전망이 제기되었습니다."
+    },
+    {
+      "title_en": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "로봇의 이동 학습과 AI 클론 경제를 다룬 다운로드 뉴스",
+      "summary_kr": "본 기사는 기술 분야의 최신 동향을 전하는 뉴스레터의 일일 에디션입니다. MIT CSAIL의 임프로버블 AI 랩(Improbable AI Lab) 디렉터이자 에카 로보틱스(Eka Robotics)의 공동 창업자인 풀킷 아그라왈(Pulkit Agrawal)은 AI가 로봇에게 사고하는 법을 가르친 데 이어 이제는 이동하는 법을 배워야 한다고 언급했습니다."
+    },
+    {
+      "title_en": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "초기 경력 연구자의 연구 자율성을 위한 조직화 촉구",
+      "summary_kr": "네이처(Nature)에 게재된 논평 및 기사에서 초기 경력 연구자들은 더 큰 연구 자율성을 확보하기 위해 조직화에 나서야 한다고 강조했습니다."
+    },
+    {
+      "title_en": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "질병 유행 시 최첨단 AI에 대한 신뢰할 수 있는 접근 권한은 누구에게 주어져야 하는가",
+      "summary_kr": "네이처(Nature) 온라인판에 게재된 기사로, 질병 유행 상황에서 최첨단 AI 기술에 대한 안전하고 신뢰할 수 있는 접근 권한을 누구에게 부여할 것인가에 대한 논점을 다루고 있습니다."
+    },
+    {
+      "title_en": "Pay reviewers for quality, not just speed",
+      "url": "https://www.nature.com/articles/d41586-026-04089-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "속도가 아닌 품질에 기반한 동료 심사자 보상 체계 제안",
+      "summary_kr": "네이처(Nature) 온라인판에 게재된 글에서 학술 논문 동료 심사(peer review) 과정의 개선을 위해 단순한 속도가 아닌 심사의 품질에 따라 검토자들에게 보상을 지급해야 한다는 주장이 제기되었습니다."
+    },
+    {
+      "title_en": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "전자 발견한 물리학자 J. J. 톰슨의 업적과 페니실린 발견 재조명",
+      "summary_kr": "네이처(Nature) 아카이브 주간 선정 코너를 통해 전자의 발견을 이끈 선구적인 물리학자 J. J. 톰슨의 생일 축하와 함께 페니실린 발견의 역사가 재조명되었습니다."
+    },
+    {
+      "title_en": "AI data centres must account for seasonal water stress",
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "AI 데이터 센터의 계절별 수자원 스트레스 고려 필요성",
+      "summary_kr": "네이처(Nature) 온라인판에 게재된 내용으로, 인공지능(AI) 데이터 센터가 운영 과정에서 계절에 따른 수자원 스트레스 요인을 반드시 고려해야 한다는 점을 다루고 있습니다."
+    },
+    {
+      "title_en": "Retraction Note: In vivo base editing of <i>Chd3</i> rescues behavioural abnormalities in mice",
+      "url": "https://www.nature.com/articles/s41586-026-11525-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "Chd3 유전자 생체 내 염기 교정이 생쥐의 행동 이상을 교정한다는 연구 논문 철회",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+      "url": "https://www.nature.com/articles/s41586-026-11514-3",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "Ostα/β 구조가 밝힌 독특한 폴딩과 담즙산 수송 기전에 관한 저자 정정",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "2027년 인공지능 전망: 모델 붕괴, 사이버 보안 해킹, 물리학 혁명",
+      "summary_kr": "세계 최대 규모의 인공지능 연구 학회에 참석한 과학자들에게 다가올 전망에 대해 질문했다."
+    },
+    {
+      "title_en": "How I’m using AI to help biologists reinvent discovery",
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "생물학자의 새로운 발견을 돕기 위해 인공지능을 활용하는 방법",
+      "summary_kr": "일관된 인공지능 도구 세트를 통해 연구자들은 연구 돌파구를 발견하고 가설을 세우며 하위 학문 분야 간의 협업을 수행할 수 있다."
+    },
+    {
+      "title_en": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "의학을 바꿀 것으로 기대되었던 크리스퍼(CRISPR), 그 성장을 가로막는 장애물은 무엇인가",
+      "summary_kr": "연구자들은 새로운 유전자 편집 치료 시대가 임박했다고 확신하고 있으나 여러 난관이 가로막고 있다."
+    },
+    {
+      "title_en": "Is biology AI’s biggest challenge?",
+      "url": "https://www.nature.com/articles/d41586-026-03979-z",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "생물학은 인공지능의 가장 큰 도전 과제인가",
+      "summary_kr": "생명의학 과학자들이 인공지능을 적극적으로 수용하고 있는 가운데, 도구가 가장 큰 가치를 더하는 영역을 파악하고 훌륭한 과학자를 양성하는 추론과 지식을 보존하는 방법을 결정해야 한다."
+    },
+    {
+      "title_en": "Daily briefing: What we learnt at the biggest AI conference in the world",
+      "url": "https://www.nature.com/articles/d41586-026-04108-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "일일 브리핑: 세계 최대 인공지능 학회에서 얻은 교훈",
+      "summary_kr": "네이처 기자 리지 기브니가 현재 가장 영향력 있는 과학 분야인 인공지능 분야의 최대 학회인 뉴립스(NeurIPS)의 현장 뒷이야기를 전한다."
+    },
+    {
+      "title_en": "Daily briefing: How immortal jellyfish wind back the clock",
+      "url": "https://www.nature.com/articles/d41586-026-04081-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "일일 브리핑: 불멸의 해파리가 시간을 되돌리는 방법",
+      "summary_kr": "불멸의 해파리를 젊게 유지하는 분자적 변화가 다른 동물의 세포를 회춘시킬 수 있으며, 종양 돌연변이가 심혈관 증상으로 이어지는 과정과 코끼리 도살에 대한 초기 증거가 함께 다뤄졌다."
+    },
+    {
+      "title_en": "Daily briefing: A map of the Milky Way’s ‘superbubbles’",
+      "url": "https://www.nature.com/articles/d41586-026-04067-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "일일 브리핑: 우리 은하의 슈퍼거품 지도",
+      "summary_kr": "새로운 지도가 은하계 내 가스와 먼지가 복잡한 필라멘트로 조각나는 이유를 설명하는 데 도움을 주며, 편향된 생물학적 유산을 설명할 수 있는 효소와 집 주변에서 가장 흔히 발견되는 생물들이 소개되었다."
+    },
+    {
+      "title_en": "Postdoc Portrait: Debajit Dey Studies Gut Mucin Sulfatases",
+      "url": "https://www.the-scientist.com/postdoc-portrait-debajit-dey-studies-gut-mucin-sulfatases-75394",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57627/debajit-dey-800-x-560-t.jpg",
+      "title": "박사후연구원 포트레이트: 장 점액 설파타제를 연구하는 데바지트 데이",
+      "summary_kr": "이 박사후연구원은 장내 세균이 대장의 보호 점막을 대사할 수 있게 하는 구조적 및 생화학적 기전을 탐구한다."
+    },
+    {
+      "title_en": "Krystal Tsosie Champions Indigenous Data Sovereignty in Genomics",
+      "url": "https://www.the-scientist.com/krystal-tsosie-champions-indigenous-data-sovereignty-in-genomics-75405",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57692/krystal-tsosie-herbarium-t.jpg",
+      "title": "크리스털 소시, 유전체학에서 원주민 데이터 주권 옹호",
+      "summary_kr": "디네(Diné)/나바호(Navajo) 연구원인 크리스털 소시(Krystal Tsosie)는 유전체학과 인류학을 더욱 윤리적으로 만들고 원주민 공동체의 건강 결과를 개선하기 위해 노력하고 있습니다."
+    },
+    {
+      "title_en": "The Evolution of Gene Therapy: From Lab Vectors to Lifesavers",
+      "url": "https://www.the-scientist.com/the-evolution-of-gene-therapy-from-lab-vectors-to-lifesavers-75406",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57695/genetherapy-ts-40-800-x-560-t.jpg",
+      "title": "유전자 치료의 진화: 실험실 벡터에서 생명을 구하는 기술로",
+      "summary_kr": "초기 바이러스 벡터의 좌절부터 출생 전 임상시험에 이르기까지, 연구진이 유전자 치료를 혁신적인 의학적 현실로 변화시킨 과정을 추적합니다."
+    },
+    {
+      "title_en": "Host Plants Silence Parasites&rsquo; Genes with Small RNA",
+      "url": "https://www.the-scientist.com/host-plants-silence-parasites-genes-with-small-rna-75398",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57651/img-6627-t.jpg",
+      "title": "숙주 식물, 소형 RNA로 기생충의 유전자 침묵시켜",
+      "summary_kr": "기생식물은 분자 신호로 숙주의 방어력을 약화시키지만, 새로운 연구에 따르면 숙주도 동일한 전략을 사용하여 반격할 수 있는 것으로 나타났습니다."
+    },
+    {
+      "title_en": "In China, a neuroscientist is on a quest to spot dyslexia early",
+      "url": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "중국의 한 신경과학자, 난독증 조기 진단 연구에 매진",
+      "summary_kr": "리하이탄(Li Hai Tan)은 독서 장애가 중국어에서 어떻게 다르게 나타나는지, 그리고 영향을 받는 아동을 어떻게 도울 수 있는지 연구합니다."
+    },
+    {
+      "title_en": "Neural mechanism for hot flashes pinned down in mouse study",
+      "url": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "생쥐 연구를 통해 안면홍조의 신경학적 메커니즘 규명",
+      "summary_kr": "연구자들은 혈관을 조절하는 뇌 시스템 간의 예상치 못한 힘겨루기를 발견했습니다."
+    },
+    {
+      "title_en": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "AI 반발 이후 영국 연구 자금 지원 기관, 인간 심사위원으로 복귀해 전혀 다른 결과 얻어",
+      "summary_kr": "AI 사전 심사에서 탈락했던 프로젝트의 대부분이 자금 지원 대상으로 추천되었으나, 해당 조직은 자사의 방식을 옹호하고 있습니다."
+    },
+    {
+      "title_en": "Evidence that we age in ‘bursts’ may be a statistical illusion",
+      "url": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "우리가 돌발적으로 노화한다는 증거는 통계적 착시일 수 있어",
+      "summary_kr": "비평가들은 혈액 속 노화 관련 변화를 근거로 한 저명한 연구 결과들의 주장에 의문을 제기하고 있습니다."
+    },
+    {
+      "title_en": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "지구의 고대 자기장, 오늘날과 거의 비슷할 정도로 강했다",
+      "summary_kr": "새로운 기법으로 인해 과거의 고대 자기장 강도 측정 결과에 의문이 제기되고 있습니다."
+    },
+    {
+      "title_en": "AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators",
+      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "AI, 난수 생성기로 조작된 데이터가 포함된 수백 편의 논문 포착해",
+      "summary_kr": "수백만 건의 논문을 조사한 결과 노벨상 수상자를 포함하여 저명한 학술지와 저자들의 논문이 포착되었습니다."
+    },
+    {
+      "title_en": "<cite>Nature</cite> retracts Chinese gene-editing paper linked to girl’s death",
+      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "네이처, 소녀 사망과 연관된 중국 유전자 편집 논문 철회",
+      "summary_kr": "학술지는 데이터 불일치와 논란이 된 임상시험으로 이어진 동물 실험에 대한 우려를 철회 이유로 언급했습니다."
+    },
+    {
+      "title_en": "Naked mole rats can breathe through their skin",
+      "url": "https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "벌거숭이두더지쥐, 피부로 숨 쉴 수 있어",
+      "summary_kr": "실험실 실험에서 특이한 설치류가 양서류와 보통 연관되는 능력을 발휘하는 것으로 나타났다."
+    },
+    {
+      "title_en": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
+      "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5667-645x645.jpg",
+      "title": "ASH 학술대회 하이라이트: 아스트라제네카의 CAR-T 잠재력 지원 및 노보의 겸상 적혈구 치료제 가능성 주목",
+      "summary_kr": "올해 가장 큰 혈액학 학술대회에서 다뤄진 주요 내용들을 소개한다."
+    },
+    {
+      "title_en": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+      "url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AP26322611398808-645x645.jpg",
+      "title": "버니 샌더스, FDA 예산안 활용해 약가 인하 및 기관 개혁 추진 계획",
+      "summary_kr": "버니 샌더스 의원이 FDA 개혁과 의약품 가격 인하를 추진할 계획이다."
+    },
+    {
+      "title_en": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+      "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/09/AP6802385202387510-645x645.jpg",
+      "title": "미 FDA, 그레일의 다중 암 조기 진단 혈액 검사 광범위 승인",
+      "summary_kr": "미국 식품의약국(FDA)이 그레일(Grail)이 개발한 갤러리(Galleri) 검사를 승인하며, 여러 종류의 암을 선별하기 위한 검사를 처음으로 허가했다."
+    },
+    {
+      "title_en": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2024/12/AP24064782244117-645x645.jpg",
+      "title": "메디케어 비만 치료제 시범사업, 5개월간 약 9억 달러 소요 및 110만 명 참여",
+      "summary_kr": "정부가 메디케어 시범 프로그램을 통해 체중 감량 약물을 제공하는 데 수십억 달러를 지출할 것으로 예상된다."
+    },
+    {
+      "title_en": "STAT+: Novartis drug cleared for severe autoimmune disease",
+      "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2024/11/DSC09964-645x645.jpg",
+      "title": "노바티스 치료제, 중증 자가면역질환 치료 목적으로 승인 획득",
+      "summary_kr": "노바티스의 약물 콘다야(Khondaya)가 쇼그렌 증후군 치료제로 FDA 승인을 받으며 해당 자가면역 질환을 위한 최초의 표적 치료제가 되었다."
+    },
+    {
+      "title_en": "Congress bans disability discrimination in organ transplants",
+      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/OrganDonorPaperwork_AP-645x645.jpg",
+      "title": "미 의회, 장기 이식 분야의 장애 차별 금지 법안 통과",
+      "summary_kr": "의회가 샬롯 우드워드 장기 이식 차별 방지법을 통과시켰으며, 이에 따라 연방 자금을 지원받는 장기 이식 서비스 제공 기관이 이식 접근을 거부하는 행위가 금지된다."
+    },
+    {
+      "title_en": "STAT+: Major health package is in Senate’s hands",
+      "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2303016623-645x645.jpg",
+      "title": "상원으로 넘어간 주요 보건 패키지 법안",
+      "summary_kr": "하원이 주요 보건 패키지 법안을 통과시켰으며, 상원은 SNAP 삭감 연기 표결을 준비하고 있다."
+    },
+    {
+      "title_en": "STAT+: The top earning health tech CEOs",
+      "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2025/02/AdobeStock_821132728_Editorial_Use_Only-645x645.jpeg",
+      "title": "최고 연봉을 받는 헬스케어 기술 기업 CEO 명단 공개",
+      "summary_kr": "이번 헬스 테크 에디션에서는 최고 헬스 테크 CEO의 보수 수준과 함께 노벨상 수상자 데이비드 베이커의 데이터 조작 의혹 등이 다뤄졌다."
+    },
+    {
+      "title_en": "STAT+: Pharmalittle: We’re reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/15/astrazeneca-buying-rhythm-bristol-myers-blood-thinner-milvexian-setback/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-645x645.jpg",
+      "title": "아스트라제네카, 리듬 파마슈티컬스 101억 달러에 인수 합의",
+      "summary_kr": "아스트라제네카가 희귀 비만 치료제를 제조하는 리듬 파마슈티컬스를 101억 달러에 인수하기로 합의했다."
+    },
+    {
+      "title_en": "Opinion: Medical school should split into physician and surgery tracks",
+      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_517674661-645x645.jpeg",
+      "title": "기고: 의과대학은 내과와 외과 트랙으로 분리되어야 하는가",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/10/AP24270643540615-645x645.jpg",
+      "title": "기고: 메디케어는 2027년 이후 비만 치료제 보장을 종료할 예정이며 새로운 계획이 필요하다",
+      "summary_kr": "트럼프 행정부는 비만 치료제(obesity drugs)에 대한 메디케어(Medicare)의 접근 방식을 수정해야 한다고 정책 전문가는 지적했다."
+    },
+    {
+      "title_en": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
+      "url": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/Kevin_Sabet__14-645x645.jpg",
+      "title": "미국 내 최고 마약 반대 운동가의 장기전 전략",
+      "summary_kr": "합법화된 마주아나(marijuana)에 대한 가장 저명한 비판론자는 당장 마약 없는 미국이 만들어지지 않을 것임을 알면서도 장기적인 관점에서 활동을 이어가고 있다."
+    },
+    {
+      "title_en": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+      "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/2026_STAT_DUPIXENT_FINAL_0003-645x645.jpg",
+      "title": "블록버스터 의약품 듀피센트, 일부 사용자에게는 위험할 수 있는가",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2025/03/GettyImages-2187619311-645x645.jpg",
+      "title": "유나이티드헬스, 메디케어 어드밴티지 사기 소송 기각 승소",
+      "summary_kr": "법원이 유나이티드헬스 그룹(UnitedHealth Group)을 상대로 제기된 메디케어 어드밴티지(Medicare Advantage) 지급 관련 연방 소송을 기각했으며, 이는 해당 보험사에 큰 승리가 되었다."
+    },
+    {
+      "title_en": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+      "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2024/03/GettyImages-1213413730-645x645.jpg",
+      "title": "아스트라제네카, 101억 달러 규모로 리듬 파마슈티컬스 인수",
+      "summary_kr": "아스트라제네카(AstraZeneca)가 희귀 비만 치료제 제조사인 리듬 파마슈티컬스(Rhythm Pharmaceuticals)를 101억 달러의 선지금액으로 인수하며 희귀 질환 포트폴리오를 확대한다."
+    },
+    {
+      "title_en": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2188693605-645x645.jpg",
+      "title": "AI를 활용한 100만 건의 논문 분석으로 노벨상 수상자 연구 결과에 의문 제기",
+      "summary_kr": "난수 생성기로 만들어진 데이터를 실제 실험 결과로 제시한 수백 편의 동료 심사 논문들이 의혹을 받고 있다."
+    },
+    {
+      "title_en": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-500x500-1797348615.jpg",
+      "title": "네안데르탈인, 마지막 빙하기 동안 순록 가죽 가공에 황토 사용",
+      "summary_kr": "네안데르탈인 사냥꾼들은 고기뿐만 아니라 따뜻한 가죽을 얻기 위해서도 순록을 원했다."
+    },
+    {
+      "title_en": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-500x500.jpg",
+      "title": "2026년 북극의 기록적인 녹지화와 심화되는 해양 산성화",
+      "summary_kr": "북극의 태평양 분지는 광범위한 부식성 조건을 나타내는 최초의 해양 분지가 되었다."
+    },
+    {
+      "title_en": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/master/pass/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif",
+      "title": "사이언스 코프, 살아있는 뇌 세포 기반 뇌 임플란트 개발 중",
+      "summary_kr": "사이언스 코프(Science Corp.)는 살아있는 뇌 세포와 전자 부품을 결합한 장치를 활용해 파킨슨병(Parkinson’s disease)을 치료하는 연구를 진행하고 있다."
+    },
+    {
+      "title_en": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+      "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": "https://media.wired.com/photos/6b2061f6117e5bddd03ec5ab/master/pass/Science_How%20Much%20Energy%20It%20Would%20Take%20to%20Make%20Elon%E2%80%99s%20Space%20Data%20Center%20Dream%20a%20Reality_v1.jpg",
+      "title": "일론 머스크의 우주 데이터센터 구상에 필요한 막대한 에너지 비용",
+      "summary_kr": "우주 데이터센터는 풍부한 태양에너지 덕분에 운영 비용이 들지 않을 수 있지만, 이를 우주로 발사하는 데는 막대한 에너지와 높은 비용이 소요된다."
+    },
+    {
+      "title_en": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
+      "url": "https://endpoints.news/bayer-ramps-up-cardio-rd-striking-multiprogram-sirna-deal-with-ribo/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "바이엘, 심혈관 질환 파이프라인 강화를 위해 리보와 다중 프로그램 siRNA 계약 체결",
+      "summary_kr": "독일의 다국적 기업 바이엘(Bayer)이 심혈관 질환 분야의 파이프라인을 구축하기 위해 두 달 만에 두 번째 중국 협력으로 리보와 전임상 연구개발 협약을 체결하며 추가적인 연구개발 역량을 확보했다."
+    },
+    {
+      "title_en": "How a top FDA official talks about CDER's new trials modernization office",
+      "url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국 FDA 고위 관리가 밝힌 임상시험 현대화 사무소의 운영 방안",
+      "summary_kr": "미국 식품의약국(FDA)의 고위 관리가 임상시험 가속화를 위한 광범위한 개혁 추진의 일환으로 신설된 임상시험 현대화 사무소의 운영 방식과 성공 기준에 대한 초기 청사진을 제시했다."
+    },
+    {
+      "title_en": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
+      "url": "https://endpoints.news/fda-rejects-praxis-rare-epilepsy-drug-company-says-agency-inaccurate-in-reasoning/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국 FDA, 프락시스의 희귀 간질 치료제 승인 거부… 회사 측은 결정의 근거가 부정확하다고 반발",
+      "summary_kr": "미국 식품의약국(FDA)이 신경질환 전문 기업 프락시스 프리시전 메디슨스(Praxis Precision Medicines)의 희귀 간질 치료제 허가 신청을 예상치 못하게 거부했다. 프락시스 측은 보도자료를 통해 FDA가 EMBOLD라 불린 자사의 임상시험 연구에 대해 문제를 제기한 것은 부정확하다고 밝혔다."
+    },
+    {
+      "title_en": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+      "url": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국 FDA, 노바티스의 표적형 쇼그렌증후군 치료제 승인",
+      "summary_kr": "미국 식품의약국(FDA)이 자가면역질환인 쇼그렌증후군(Sjögren’s disease)을 겨냥한 최초의 표적 치료제로서 노바티스의 약물을 승인했다. 콘다야(Khondaya)라는 상표명으로 출시되는 이아날루맙(ianalumab)은 자가면역 반응을 일으키는 B 세포를 표적 삼는 월 1회 투여 주사제이다."
+    },
+    {
+      "title_en": "More than 1M Medicare users got GLP-1s under US weight-loss access program",
+      "url": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국 메디케어 체중감량 지원 프로그램을 통해 100만 명 이상이 GLP-1 처방받아",
+      "summary_kr": "연방 데이터에 따르면 미국의 새로운 메디케어 브리지 프로그램 시행 후 첫 5개월 동안 약 110만 명이 체중 감량을 위해 일릴리(Eli Lilly) 또는 노보 노디스크(Novo Nordisk)의 GLP-1 계열 약물 처방을 받았다."
+    },
+    {
+      "title_en": "AI audit raises concerns over research from Nobel laureate David Baker's lab",
+      "url": "https://endpoints.news/ai-audit-raises-concerns-over-research-from-nobel-laureate-david-bakers-lab/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "노벨상 수상자 데이비드 베이커 연구실의 연구 결과에 대한 인공지능 감사로 우려 제기",
+      "summary_kr": "인공지능을 이용해 단백질을 생성한 공로로 2024년 노벨상을 수상한 데이비드 베이커(David Baker)의 연구실이 최근 발표한 논문에서 조작된 수치를 생성했을 가능성이 제기되면서 논란에 휩싸였다."
+    },
+    {
+      "title_en": "Shine raises $310M to bet on fusion tech for isotope manufacturing",
+      "url": "https://endpoints.news/shine-raises-310-million-to-bet-on-fusion-tech-for-isotope-manufacturing/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "샤인 테크놀로지스, 동위원소 생산을 위한 핵융합 기술 상용화에 3억 1천만 달러 유치",
+      "summary_kr": "샤인 테크놀로지스(Shine Technologies)가 방사성동위원소 생산용 핵융합 기술의 상용화를 추진하기 위해 3억 1천만 달러의 자금을 조달했다. 이번 자금 조달은 약 1억 8천만 달러 규모의 시리즈 F 투자 라운드와 1억 3천만 달러의 신용 한도로 구성되었다."
+    },
+    {
+      "title_en": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
+      "url": "https://endpoints.news/pfizers-patent-cliff-gets-steeper-with-12-5b-hit-through-2028/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "화이자, 2028년까지 약물 독점권 상실로 125억 달러 매출 타격 예상",
+      "summary_kr": "화이자는 향후 2년간 의약품 독점권 상실로 인해 125억 달러 규모의 매출 타격을 입을 것으로 예상하고 있으며, 이는 회사가 실적 반등을 이루기 전 직면한 재정적 어려움의 규모를 보여줍니다."
+    },
+    {
+      "title_en": "FDA approves Grail's multi-cancer test",
+      "url": "https://endpoints.news/fda-approves-grails-multi-cancer-test/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국 FDA, 그레일의 다중 암 조기 진단 검사 승인",
+      "summary_kr": "그레일(Grail)의 다중 암 진단 검사가 화요일 FDA 승인을 받으며 메디케어 적용과 광범위한 도입의 길을 열었습니다. 이는 FDA가 여러 암을 동시에 스크리닝할 수 있는 검사를 승인한 최초의 사례입니다."
+    },
+    {
+      "title_en": "Absci shares surge, then fall off a cliff, after early look at baldness results",
+      "url": "https://endpoints.news/absci-shares-surge-then-fall-off-a-cliff-after-early-look-at-baldness-results/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "앱시, 탈모 치료 초기 결과 공개 후 주가 급등락 겪어",
+      "summary_kr": "앱시(Absci)는 화요일 바이오텍 분야에서 큰 관심을 받는 탈모와 인공지능을 결합한 임상 시험 결과를 발표했습니다. 그러나 데이터 공개 후 몇 시간 만에 주가는 큰 폭으로 하락하며 타격을 입었습니다."
+    },
+    {
+      "title_en": "Kodiak gets another late-stage eye disease win, but the low dose beats the high",
+      "url": "https://endpoints.news/kodiak-gets-another-late-stage-eye-disease-win-but-the-low-dose-beats-the-high/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "코디액, 후기 안과 질환 임상서 성공 거뒀으나 저용량이 고용량보다 우수",
+      "summary_kr": "코디액 사이언스(Kodiak Sciences)의 IL-6xVEGF 이중특이성 약물은 후기 임상 시험에서 환자의 시력을 개선하며 초기 성공을 거두었습니다. 하지만 흥미롭게도 저용량이 고용량보다 더 뛰어난 효과를 내는 용량 반응 관계의 부재가 나타났습니다."
+    },
+    {
+      "title_en": "'Wegovy Plus'? Novo may lean into branding for CagriSema launch",
+      "url": "https://endpoints.news/wegovy-plus-novo-may-lean-into-branding-for-cagrisema-launch/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "노보 노디스크, 카그리세마 출시 앞두고 브랜딩 전략 검토",
+      "summary_kr": "실망스러운 임상 3상 결과로 시가총액 약 100억 달러가 증발했던 비만 치료제 카그리세마(CagriSema)에 대한 FDA의 승인 결정이 곧 내려질 예정입니다."
+    },
+    {
+      "title_en": "AMA chimes in on AI sandboxes",
+      "url": "https://endpoints.news/ama-chimes-in-on-ai-sandboxes/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "미국 의학협회, 임상 AI 규제 샌드박스에 대한 입장 밝혀",
+      "summary_kr": "임상 인공지능(AI) 도구의 효과성에 대한 의문이 이어지는 가운데, 주 정부의 규제 샌드박스가 이를 검증할 메커니즘으로 자리 잡고 있으며 특히 유타주에서는 관련 법령을 면제한 바 있습니다."
+    },
+    {
+      "title_en": "Merck's anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial",
+      "url": "https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "머크, 항 TL1A 약물 궤양성 대장염 3상 성공·관절염 중기 임상 실패",
+      "summary_kr": "머크가 108억 달러에 인수한 프로메테우스의 핵심 약물이 주요 염증성 장질환(IBD) 임상 시험에서는 성공했으나, 류마티스 관절염 중기 임상 시험에서는 실패했다고 화요일 오전 밝혔습니다. 궤양성 대장염 환자들은 해당 치료제에 반응을 보였습니다."
+    },
+    {
+      "title_en": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
+      "url": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "존슨앤드존슨, 돌연변이 CALR 표적 신약 초기 임상 데이터 공개",
+      "summary_kr": "존슨앤드존슨(J&J)은 혈소판증가증 환자를 대상으로 돌연변이 CALR과 CD3를 표적 하는 T세포 인게이저의 임상 1상 초기 결과를 ASH에서 발표했습니다."
+    },
+    {
+      "title_en": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+      "url": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "아룰 헬스, 만성질환자용 개인 맞춤형 AI 어시스턴트 개발 위해 200만 달러 투자 유치",
+      "summary_kr": "개인용 인공지능 에이전트가 일상 업무를 돕는 도구로 부상한 가운데, 만성질환자를 위한 AI를 개발하는 스타트업 아룰 헬스가 210만 달러의 투자를 유치한 것으로 확인되었습니다."
+    },
+    {
+      "title_en": "Erasca licenses PRMT5 drug from China, raises $400M",
+      "url": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "에라스카, 중국서 PRMT5 저해제 도입 및 4억 달러 조달",
+      "summary_kr": "샌디에이고 소재의 에라스카(Erasca)가 레볼루션 메디신스의 항암제 라손큐를 뒤쫓기 위해 중국 바이오기업 에이페이론 테라퓨틱스(Apeiron Therapeutics)로부터 PRMT5 저해제(PRMT5 inhibitor)에 대한 전 세계 판권을 매입했다. 아울러 에라스카는 이번 계약과 함께 4억 달러 규모의 자금을 조달했다."
+    },
+    {
+      "title_en": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
+      "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "아스트라제네카, 100억 달러 규모 리듬 인수하며 희귀질환 사업 강화",
+      "summary_kr": "아스트라제네카(AstraZeneca)가 리듬(Rhythm)을 100억 달러에 인수하며 희귀질환 분야 투자를 확대했다. 경영진은 콘퍼런스 콜에서 이번 인수가 2020년 알렉시온 인수를 기반으로 구축된 약물 프랜차이즈를 확보하게 해주며, 연간 50억 달러 이상의 매출을 창출할 수 있다고 밝혔다."
+    },
+    {
+      "title_en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+      "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "머크 차세대 면역 치료제, 궤양성 대장염 임상서 기대 밑돌아",
+      "summary_kr": "툴리소키바트(tulisokibart)가 3상 임상시험에는 성공했으나, 분석가들은 이 약물의 효과 크기뿐만 아니라 새롭게 등장하거나 이미 시판 중인 염증성 장질환 치료제들과 경쟁할 수 있는 역량에 대해 의문을 제기했다."
+    },
+    {
+      "title_en": "The Changing Face of Pharmaceutical Delivery: Is Packaging Keeping Pace?",
+      "url": "https://www.clinicaltrialsarena.com/sponsored/the-changing-face-of-pharmaceutical-delivery-is-packaging-keeping-pace-2/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "의약품 전달의 변화: 포장 기술은 보조를 맞추고 있는가?",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Cabaletta’s stock crashes on CAR-T trial death",
+      "url": "https://www.clinicaltrialsarena.com/news/cabalettas-stock-crashes-on-car-t-trial-death/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "카발레타, CAR-T 임상 환자 사망 여파로 주가 폭락",
+      "summary_kr": "카발레타(Cabaletta)가 환자 사망 발생에 따라 CAR-T 치료제 기반의 5개 임상시험을 일시 중단했다."
+    },
+    {
+      "title_en": "ASH 2026: Brukinsa plus rituximab challenges chemotherapy in frontline mantle cell lymphoma",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/ash-2026-brukinsa-plus-rituximab-challenges-chemotherapy-in-frontline-mantle-cell-lymphoma/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "ASH 2026: 브루킨사·리툭시맙 병용요법, 1차 외투세포림프종 치료서 화학요법과 경쟁",
+      "summary_kr": "베이진의 브루킨사(Brukinsa)가 아스트라제네카의 칼퀜스와 직접 경쟁 구도를 형성하게 됐다. 칼퀜스는 2025년 1월 FDA로부터 해당 적응증 승인을 받은 바 있다."
+    },
+    {
+      "title_en": "ASH 2026: Red cell exchange reduces risk of hospitalisation and death in high-risk SCD",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/ash-2026-red-cell-exchange-reduces-risk-of-hospitalisation-and-death-in-high-risk-scd/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "ASH 2026: 적혈구 교환술, 고위험 겸상적혈구질환 환자 입원 및 사망 위험 감소",
+      "summary_kr": "이번 연구는 겸상적혈구질환(SCD) 성인 환자를 대상으로 정기적인 적혈구 교환술(RBCX)을 평가한 최초의 무작위 임상시험이다."
+    },
+    {
+      "title_en": "ASH 2026: Key data circulating at the conference",
+      "url": "https://www.clinicaltrialsarena.com/news/ash-2026-key-data-readouts-hematology/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "ASH 2026: 주요 학회서 발표된 핵심 임상 데이터",
+      "summary_kr": "ASH 2026에서 존슨앤드존슨, 노바티스, 길리어드, 아스트라제네카 등은 다발골수종(MM), 급성골수성백혈병(AML), 만성림프성백혈병(CLL), 골수섬유증 등의 적응증에서 주요 데이터를 발표했다."
+    },
+    {
+      "title_en": "ASH 2026: Tibsovo moves IDH1-mutated AML towards new frontline standard",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/ash-2026-tibsovo-moves-idh1-mutated-aml-towards-new-frontline-standard/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-16",
+      "image_url": null,
+      "title": "ASH 2026: 팁소보, IDH1 변이 AML의 새로운 1차 표준치료로 자리매김",
+      "summary_kr": "연구 결과, 팁소보(Tibsovo) 투여군은 위약군 대비 급성골수성백혈병(AML) 환자의 이벤트 발생 위험이 68% 감소한 것으로 관찰됐다."
+    },
+    {
+      "title_en": "수능 굉장히 훌륭한 시험이다 (강지후 피의게임X 우승자)",
+      "url": "https://www.youtube.com/shorts/GWk69ekXvok",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-16",
+      "image_url": "https://i4.ytimg.com/vi/GWk69ekXvok/hqhqdefault.jpg",
+      "title": "수능은 굉장히 훌륭한 시험이다",
+      "summary_kr": "일반적으로 대한민국 교육과 대학수학능력시험에 문제가 많다는 비판이 자주 제기되지만, 화자는 이에 대해 다른 견해를 제시합니다. 그는 우리나라의 현재 교육 시스템이 전반적으로 훌륭하며, 수능 역시 대단히 완성도 높은 시험이라고 평가합니다. 수능은 객관식 형태를 띠고 있으나 결코 단순 암기나 찍기를 통해 정답을 맞힐 수 있는 구조가 아닙니다. 문제를 해결하기 위해서는 깊이 있는 고도의 사고력과 논리적 문제 해결 능력이 필수적으로 요구됩니다. 따라서 주입식 교육의 결과물만으로는 수능의 고난도 문항들을 온전히 풀어낼 수 없습니다. 인공지능(AI)의 발전 과정을 살펴보더라도, 수능 문제를 원활하게 풀어내기까지 매우 오랜 시간이 걸렸다는 점이 이를 증명합니다. 최신 AI 기술에 이르러서야 비로소 수능 문제를 스스로 해결할 수 있게 되었습니다. 이는 수능 문제가 단순한 기계적 패턴을 넘어 복합적인 사고를 측정하고 있음을 명확히 보여줍니다. 화자는 다른 나라의 교육 시스템과 비교해 보아도 한국 교육의 수준은 매우 높은 편이라고 강조합니다. 결론적으로 부정행위와 같은 변칙적 요소만 철저히 방지한다면, 수능은 학업 역량을 공정하게 평가하는 매우 훌륭한 시험 제도라고 평가합니다."
+    },
+    {
+      "title_en": "SKY간 애들 공통점 (이민서 베인 컨설턴트 출신 인플루언서)",
+      "url": "https://www.youtube.com/shorts/iGzl5WG2egM",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-16",
+      "image_url": "https://i2.ytimg.com/vi/iGzl5WG2egM/hqhqdefault.jpg",
+      "title": "SKY 명문대 출신들이 가진 결정적인 공통점",
+      "summary_kr": "영상에서는 상위권 명문대에 진학해 좋은 학벌을 얻은 사람들의 가장 큰 공통점에 대해 이야기한다. 화자는 공부를 진심으로 좋아해서 명문대에 진학한 사람은 극소수에 불과하다고 말한다. 또한 아무런 노력 없이 타고난 두뇌만으로 높은 학벌을 얻는 경우 역시 매우 드물다고 지적한다. 대부분의 명문대생들은 한국의 주입식 교육을 싫어하면서도 그 과정을 묵묵히 버텨낸 사람들이다. 즉, 이들이 지닌 핵심적인 공통점은 하기 싫은 일을 참고 견디며 해낼 줄 안다는 것이다. 자신이 싫어하거나 귀찮아하는 일이라도 끈기를 가지고 끝까지 완수하는 능력을 갖추고 있다. 따라서 학벌은 단순히 지능의 우수함만을 보여주는 결과물이 아니다. 그것은 힘든 과정을 인내하고 버텨낸 태도와 끈기를 증명하는 징표라고 볼 수 있다. 결국 싫은 것을 참아내는 태도야말로 높은 성취를 이루는 데 결정적인 역할을 한다. 화자는 이러한 인내심과 끈기 있는 태도가 학벌이라는 결과를 통해 여실히 드러난다고 강조한다."
+    },
+    {
+      "title_en": "엄마가 의대 가라는 진짜 이유 (김하경 ZD벤처스 대표)",
+      "url": "https://www.youtube.com/shorts/WLmynJ6N_4w",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-16",
+      "image_url": "https://i4.ytimg.com/vi/WLmynJ6N_4w/hqhqdefault.jpg",
+      "title": "부모님이 자녀에게 창업 대신 의대 진학을 권유하는 진짜 이유",
+      "summary_kr": "영상의 화자는 과거 대학을 휴학하고 창업을 준비하던 시기에 부모님과 주변 어른들로부터 강한 반대에 부딪혔던 경험을 회상한다. 당시 한국의 기성세대들은 대학 졸업부터 먼저 하라거나 나이가 너무 어리다는 이유로 20대 중반의 창업 도전을 만류했다. 반면 미국에서는 15세 안팎의 어린 청소년 창업가들이 수십억 원 규모의 투자를 유치하고 있었다. 이에 화자는 미국의 10대 창업가 여러 명과 화상 통화를 진행하며 어떻게 창업을 시작하게 되었는지 질문했다. 놀랍게도 인터뷰에 응한 청소년 중 대다수는 부모님이 먼저 창업을 추천하고 지지해 주었다고 답했다. 한국의 현실과는 확연히 다른 문화적 차이에 충격을 받은 화자는 그날 저녁 자신의 어머니에게 전화를 걸어 창업을 반대했던 이유를 물었다. 화자의 어머니는 의대에 진학할 경우 아들이 거쳐 갈 진로와 과정이 명확하게 그려져 안심할 수 있었다고 답했다. 반면에 사업은 실패했을 때 어떤 상황에 직면하게 될지 전혀 상상조차 되지 않아 두려웠다고 털어놓았다. 결국 부모가 자녀의 창업을 반대하고 안정적인 전문직을 권유하는 본질적인 이유는 자녀의 삶에 대한 예측 가능성과 실패에 대한 불안감 차이 때문임을 보여준다. 이는 한국과 미국의 창업 및 교육 환경에 존재하는 시각 차이를 명확히 드러내는 대목이다."
+    },
+    {
+      "title_en": "수능 (잘 못봐서) 서울대 갔어요 (이민서 베인 컨설턴트 출신 인플루언서)",
+      "url": "https://www.youtube.com/shorts/kl0r1UBTWLs",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-16",
+      "image_url": "https://i4.ytimg.com/vi/kl0r1UBTWLs/hqhqdefault.jpg",
+      "title": "수능보다 수시 전형이 잘 맞았던 서울대 합격생의 입시 전략",
+      "summary_kr": "영상에 등장한 인물은 자신이 수능 시험을 그리 잘 보지 못했음에도 서울대학교에 합격했다고 고백합니다. 그녀는 정시 전형이 아닌 내신 중심의 수시 전형을 통해 서울대에 진학할 수 있었다고 설명합니다. 본인의 수능 점수만으로는 서울대학교에 진학하기 어려웠을 것이라고 솔직한 심정을 밝힙니다. 그녀는 단 한 번의 시험으로 인생의 많은 부분이 결정되는 수능 제도가 자신의 성향과 잘 맞지 않았다고 회상합니다. 특히 자신이 실전에 강한 유형이 아니었기 때문에 단 한 번의 시험이 주는 압박감이 매우 부담스러웠다고 언급합니다. 반면에 장기간에 걸쳐 꾸준히 결과가 누적되는 수시 전형은 상대적으로 심리적 부담이 덜했다고 설명합니다. 여러 차례의 시험과 다양한 관문을 거치며 단계적으로 평가를 받는 과정이 본인에게 훨씬 적합했다고 느꼈습니다. 일회성 시험에 대한 불안을 극복하기보다는 지속적인 성실함으로 승부하는 방식을 택한 것입니다. 이처럼 자신의 강점과 약점을 파악하여 알맞은 입시 전형을 선택하는 것이 무엇보다 중요함을 보여줍니다. 결과적으로 자신에게 더 적합했던 수시 전형에 전략적으로 집중함으로써 성공적인 입시 결과를 얻을 수 있었습니다."
+    },
     {
       "title_en": "AI taught robots to think. Now they need to learn to move.",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -756,6 +1571,46 @@
       "image_url": null,
       "title": "급성 골수성 백혈병을 위한 백혈병 제한적 FOLR1 CAR T 세포",
       "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Capricor’s CEO resigns, layoffs coming after latest rejection",
+      "url": "https://endpoints.news/capricors-ceo-resigns-layoffs-coming-after-latest-rejection/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-15",
+      "image_url": null,
+      "title": "카프리코어 CEO 사임 및 구조조정 예고... FDA 두 번째 거절 여파",
+      "summary_kr": "카프리코어 테라퓨틱스(Capricor Therapeutics)가 두 번째로 거절당한 뒤 두시엔느 근이영양증(Duchenne muscular dystrophy) 세포 치료제를 둘러싼 FDA와의 갈등 속에서 새로운 리더십을 맞이하게 되었다. 오랜 기간 회사를 이끌어온 린다 마르반(Linda Marbán) CEO가 사임했다."
+    },
+    {
+      "title_en": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial",
+      "url": "https://endpoints.news/oruka-surges-after-it-touts-yearly-data-for-skyrizi-challenger-pushes-up-phase-3-trial/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-15",
+      "image_url": null,
+      "title": "오루카, 스카이리지 대항마 장기 데이터 공개 및 임상 3상 촉진으로 급등",
+      "summary_kr": "오루카 테라퓨틱스(Oruka Therapeutics)는 월요일 자사의 실험적 건선 치료제가 애브비(AbbVie)의 스카이리치 독점에 도전할 수 있음을 시사하는 소규모이지만 유망한 장기 데이터셋을 공개했다. 바이오 기업 측은 28명 중 25명에 해당하는 89%가 긍정적 결과를 보였다고 밝혔다."
+    },
+    {
+      "title_en": "Updated: Bristol Myers and J&J’s blood thinner misses in another trial",
+      "url": "https://endpoints.news/bristol-myers-squibb-and-johnson-johnsons-blood-thinner-misses-in-another-trial/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-15",
+      "image_url": null,
+      "title": "브리스톨마이어스와 J&J의 항응고제, 추가 임상시험서도 실패",
+      "summary_kr": "브리스톨마이어스 스큅과 존슨앤드존슨(J&J)의 항응고제 밀벡시안(milvexian)의 두 번째 후기 임상시험이 실패로 끝났다고 공개됐다. 이번 실패는 J&J에도 타격이지만 브리스톨마이어스에는 치명적인 결과로 평가된다."
+    },
+    {
+      "title_en": "Frontier Medicines teams with Chugai on drug R&D",
+      "url": "https://endpoints.news/exclusive-frontier-medicines-teams-with-chugai-on-drug-rd/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-15",
+      "image_url": null,
+      "title": "프론티어 매디슨츠, 주가이와 암 치료제 연구개발 파트너십 체결",
+      "summary_kr": "공유결합 약물 발굴을 연구해 온 7년 차 스타트업 프론티어 매디슨츠(Frontier Medicines)가 로슈 계열사인 주가이(Chugai)와 제휴를 맺고 암 치료를 위한 새로운 저분자 화합물을 개발하기로 했다. 이번 계약에는 초기 자금 2천만 달러가 포함된다."
     },
     {
       "title_en": "AI-Designed Biology Needs a Recall System",
