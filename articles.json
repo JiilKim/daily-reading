@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 02:24:43",
+  "last_updated": "2026-12-18 02:23:33",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,1196 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "장수 추구에 대한 대중문화 속 시선과 새로운 접근",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인공지능의 2026년 변화와 중국의 희토류 통제",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "세계는 왜 중국의 희토류 통제에 우려하는가",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "2026년 인공지능 분야의 주요 변화를 보여주는 10가지 차트",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Naked mole rats can breathe through their skin",
+      "url": "https://www.nature.com/articles/d41586-026-04132-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "벌거숭이두더지쥐는 피부로 호흡할 수 있다",
+      "summary_kr": "신선한 공기가 부족한 깊은 굴에서 사는 갓 태어난 벌거숭이두더지쥐는 거의 털이 없는 피부를 통해 상당량의 산소를 흡수하는 것으로 나타났다."
+    },
+    {
+      "title_en": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "산소 없이도 민감한 단백질 합성을 단순화하는 연구",
+      "summary_kr": "연구자들은 무산소 환경에 민감한 펩타이드를 포함하도록 세포외 단백질 발현 도구를 확장했다."
+    },
+    {
+      "title_en": "What does Jason Arday’s death mean for sociology?",
+      "url": "https://www.nature.com/articles/d41586-026-03873-8",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "제이슨 아데이의 사망이 사회학계에 던지는 의미",
+      "summary_kr": "사회학자와 교육 연구자들이 비극적인 사건으로부터 교훈을 얻고 학계가 어떻게 대응해야 할지 고심하고 있다."
+    },
+    {
+      "title_en": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "url": "https://www.nature.com/articles/d41586-026-04053-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "독일 극우 정당 승리 이후 과학자들의 학술 자유 수호 다짐",
+      "summary_kr": "독일의 대안당이 대학과 연구를 대상으로 세운 계획이 학술 자유를 위협할 수 있다는 연구자들의 경고가 나온 가운데 실제 어떤 정책이 시행될지는 아직 불투명하다."
+    },
+    {
+      "title_en": "Science in 2027: the discoveries to watch for in the coming year",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "2027년 주목할 만한 과학계 주요 발견과 발전",
+      "summary_kr": "인공지능 발전, 획기적인 신약, 그리고 또 다른 일식이 다가오는 한 해 동안 연구 방향을 형성할 주요 개발 사항으로 꼽힌다."
+    },
+    {
+      "title_en": "This Moon rock could be long-sought piece of lunar mantle",
+      "url": "https://www.nature.com/articles/d41586-026-04158-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "달의 기원 규명에 도움을 줄 수 있는 달 암석 발견",
+      "summary_kr": "일본의 착륙선이 관측한 이 암석은 오랫동안 찾아 헤맨 달 맨틀의 조각일 수 있으며 과학자들이 달의 생성 과정을 밝히는 데 도움을 줄 수 있다."
+    },
+    {
+      "title_en": "Retinas, robots and rainforests: experts explain a year of remarkable science",
+      "url": "https://www.nature.com/articles/d41586-026-03860-z",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "망막, 로봇, 열대우림으로 돌아본 주목할 만한 과학의 한 해",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "앤스로픽, 수백 가지 생명과학 AI 가설 공개 및 검증에 1억 달러 지원",
+      "summary_kr": "앤스로픽은 실험적으로 아직 확인되지 않았으나 컴퓨터 증거로 뒷받침되는 인공지능 생성 생물학 가설 수백 가지를 발표하고 이를 검증하기 위해 1억 달러를 지원한다고 밝혔다."
+    },
+    {
+      "title_en": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+      "url": "https://www.nature.com/articles/s41586-026-11536-x",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "페로브스카이트-CIGS 탠덤 태양전지를 위한 서술자 기반 배위 공학",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인공지능, 난수 생성기로 만들어진 것으로 보이는 논문 수백 편 포착",
+      "summary_kr": "인공지능(AI)을 활용한 대규모 검색 결과 연구 무결성과 조사의 신뢰성에 대한 우려가 제기되었다."
+    },
+    {
+      "title_en": "A Not-So-Sweet Twist in Cancer Therapy",
+      "url": "https://www.the-scientist.com/a-not-so-sweet-twist-in-cancer-therapy-75427",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57733/icon-questionmark-800x560-1-t.jpg",
+      "title": "암 치료의 달콤쌉싸름한 반전",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "A Webcam Offers a Window into Alzheimer&rsquo;s Disease Risk",
+      "url": "https://www.the-scientist.com/a-webcam-offers-a-window-into-alzheimer-s-disease-risk-75399",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57672/alzidetect-800-x-560-t.jpg",
+      "title": "웹캠으로 알츠하이머병 위험을 포착하는 새로운 선별 도구",
+      "summary_kr": "고등학생 연구팀이 안구 운동과 뇌파를 분석하여 알츠하이머병(Alzheimer’s disease) 위험을 감지하는 인공지능 기반 도구를 개발하여 새로운 선별 접근법을 제시했다."
+    },
+    {
+      "title_en": "Precision-Cut Tissue Slices Help Decide Which Drugs Advance or Drop",
+      "url": "https://www.the-scientist.com/precision-cut-tissue-slices-help-decide-which-drugs-advance-or-drop-75419",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57727/tissue-slices-800x560-t.jpg",
+      "title": "정밀 절단 조직 조각을 통한 약물 개발 성공률 제고",
+      "summary_kr": "정밀 절단 조직 조각(precision-cut tissue slices)은 생체 외(ex vivo)에서 인간 장기의 고유한 구조를 유지하며, 인체 시험 전 약물 효능을 예측함으로써 임상시험 실패를 줄이는 데 도움을 준다."
+    },
+    {
+      "title_en": "Postdoc Portrait: Shihao He Probes Axonal Degeneration",
+      "url": "https://www.the-scientist.com/postdoc-portrait-shihao-he-probes-axonal-degeneration-75396",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57631/shihao-he-800-x-5603-t.jpg",
+      "title": "박사후연구원 스포트라이트: 축삭 변성을 연구하는 스하오 허",
+      "summary_kr": "한 박사후연구원이 외상성 뇌손상 이후 진행성 축삭 변성을 유발하는 분자 경로를 연구하고 있다."
+    },
+    {
+      "title_en": "The Leafy Drug Supply Swap",
+      "url": "https://www.the-scientist.com/the-leafy-drug-supply-swap-75422",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57719/icon-questionmark-800x560-1-t.jpg",
+      "title": "잎이 무성한 약물 공급원의 교체",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Harnessing Genomics to Improve Peru&rsquo;s Alpaca Fiber",
+      "url": "https://www.the-scientist.com/harnessing-genomics-to-improve-peru-s-alpaca-fiber-75397",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57634/herd-t.png",
+      "title": "유전체학을 활용한 페루 알파카 섬유 품질 개선",
+      "summary_kr": "연구자들은 분자 유전학과 고속 유전자 서열 분석(high-throughput sequencing)을 결합하여 섬유 품질 특성과 관련된 유전체 영역을 규명하고, 페루 알파카의 선발 육종에 활용하고 있다."
+    },
+    {
+      "title_en": "New brain-stimulation approach could create richer visual experiences for blind people",
+      "url": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "시각장애인에게 더 풍부한 시각적 경험을 제공할 수 있는 새로운 뇌 자극 접근법",
+      "summary_kr": "원숭이를 대상으로 환각을 유발하는 실험이 진행되었으며, 이는 최초의 인간 대상 테스트를 위한 길을 열어주고 있다."
+    },
+    {
+      "title_en": "<em>Science</em>’s 2026 Breakthrough of the Year: AI transforms math",
+      "url": "https://www.science.org/content/article/breakthrough-2026",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "사이언스 선정 2026년 올해의 혁신: 수학을 혁신한 인공지능",
+      "summary_kr": "대규모 언어 모델이 수학 분야의 오랜 난제들을 해결하면서 수학자들에게 놀라움과 우려를 동시에 안겨주었다."
+    },
+    {
+      "title_en": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+      "url": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "미국 기업, 환자 체내에서 직접 겸상 적혈구 빈혈증 돌연변이 교정 시도",
+      "summary_kr": "테세라(Tessera)가 제안한 임상시험은 체내(in vivo) 유전자 편집 방법을 테스트하여 혈액 질환 치료를 더 저렴하고 쉽게 만들 수 있는 가능성을 제시한다."
+    },
+    {
+      "title_en": "Meet the scientists checking the health claims for RFK’s favorite peptides",
+      "url": "https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "로버트 F. 케네디 주니어가 선호하는 펩타이드의 건강 주장을 검증하는 과학자들",
+      "summary_kr": "연구자들은 자금 조달의 어려움과 회의론, 그리고 미심쩍은 공급업체들로 인해 도전에 직면해 있다."
+    },
+    {
+      "title_en": "These giant, sail-backed dinosaurs bit each other on the face",
+      "url": "https://www.science.org/content/article/these-giant-sail-backed-dinosaurs-bit-each-other-face",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "거대한 돛을 가진 공룡 스피노사우루스, 얼굴을 서로 물어뜯으며 싸웠다",
+      "summary_kr": "전투의 흔적이 남은 스피노사우루스(Spinosaurus) 뼈는 영역이나 짝을 차지하기 위해 공격적인 행동을 벌였음을 시사한다."
+    },
+    {
+      "title_en": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2294926849-645x645.jpg",
+      "title": "FDA, 노보 노디스크의 차세대 체중 감량 치료제 승인",
+      "summary_kr": "노보 노디스크(Novo Nordisk)의 차세대 체중 감량 치료제가 미국 식품의약국(FDA) 승인을 받았다. 이는 아밀린 호르몬을 표적으로 삼는 최초의 승인된 비만 치료제이다."
+    },
+    {
+      "title_en": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+      "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2022/06/AdobeStock_395000478-645x645.jpeg",
+      "title": "트럼프 행정부, 성병 및 결핵 진료 클리닉의 340B 프로그램 자격 제한 방침",
+      "summary_kr": "트럼프 행정부는 일부 성병 및 결핵 환자 진료 클리닉이 연방 의약품 할인 프로그램을 오용했다고 판단하여 자격 요건을 강화하고 있다."
+    },
+    {
+      "title_en": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+      "url": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307936763-645x645.jpg",
+      "title": "보건복지부 장관 케네디, 휴일 맞아 보건부 직원들에게 추가 휴가 부여",
+      "summary_kr": "로버트 F. 케네디 주니어(Robert F. Kennedy Jr.) 보건복지부 장관이 미국 보건복지부(HHS) 직원들에게 연휴를 맞아 추가 휴일을 부여하고 있다. 이는 트럼프 행정부가 이전에 연방 공무원들을 대하던 방식에서 크게 벗어난 조치이다."
+    },
+    {
+      "title_en": "STAT+: CDC backs vaccines in measles fight",
+      "url": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2259641071-645x645.jpg",
+      "title": "미국 질병통제예방센터, 홍역 퇴치를 위한 백신 지지 표명",
+      "summary_kr": "상원이 주요 보건 패키지를 통과시킬 시간이 얼마 남지 않은 가운데, 백신은 홍역 퇴치를 위한 미국 질병통제예방센터(CDC) 계획의 주요 구성 요소이다."
+    },
+    {
+      "title_en": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+      "url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2016/04/GSK-645x645.jpg",
+      "title": "GSK와 RA캐피털의 중국 합작법인, 경쟁 폐질환 치료 물질에 투자",
+      "summary_kr": "GSK는 어제 오후 클레멘트 테라퓨틱스(Clement Therapeutics)를 인수한다고 발표했다. 이번 인수는 최대 14억 달러 규모로, GSK는 호흡기 치료제인 CMT-133에 대한 전 세계 판권을 확보하게 된다."
+    },
+    {
+      "title_en": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-645x645.jpg",
+      "title": "머크와 모더나의 mRNA 암 백신, 방광암 대상 초기 효능 보여",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "STAT+: Epic’s lobbying over AI laws in its home state",
+      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/09/AdobeStock_215322148-645x645.jpeg",
+      "title": "에픽, 본거지 주에서 인공지능 관련 법안 로비 전개",
+      "summary_kr": "이번 STAT 헬스 테크(STAT Health Tech)에서는 에픽의 본거지 주에서의 로비 활동, 인공지능 심장 분석 도구에 대한 면밀한 검토, 그리고 뉴립스(NeurIPS) 소식을 다룬다."
+    },
+    {
+      "title_en": "When is Tamiflu actually effective? New research puts antiviral to test",
+      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2020/01/AP_09042701176-645x645.jpg",
+      "title": "타미플루는 실제로 언제 효과가 있을까? 항바이러스제 효능 검증 연구",
+      "summary_kr": "18개국에서 진행된 연구에 따르면 타미플루는 독감 초기에는 도움이 되지만 일단 입원한 환자에게는 유용하지 않다."
+    },
+    {
+      "title_en": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+      "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-645x645.jpeg",
+      "title": "머크와 모더나의 mRNA 암 백신, 방광암에서 효능 입증",
+      "summary_kr": "머크(Merck)와 모더나(Moderna)는 흑색종에서 강력한 임상 3상 결과를 보였던 mRNA 암 백신이 특정 형태의 방광암에 대해서도 예비적 효능을 보였다고 밝혔다."
+    },
+    {
+      "title_en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1282893082-645x645.jpeg",
+      "title": "가족의학은 라이프스타일 중심 전문과목인가, 의과대학은 왜 그렇게 보지 않는가",
+      "summary_kr": "가족의학과 관련하여 의과대학들은 메시지 전달에 문제를 겪고 있다."
+    },
+    {
+      "title_en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_872053287-645x645.jpeg",
+      "title": "칼럼: 다발성 경화증 환자가 골절을 통해 배운 만성 질환의 교훈",
+      "summary_kr": "마리스카 브리랜드(Mariska Breland)는 보이지 않는 장애가 의료 및 사회 시스템에서 제대로 고려되지 않는 비용을 발생시킨다고 지적했다."
+    },
+    {
+      "title_en": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
+      "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2219661893-645x645.jpeg",
+      "title": "인공지능을 이용한 과학 논문 오류 검증: 진실 규명인가 마녀사냥인가",
+      "summary_kr": "일각에서는 인공지능 도구를 활용해 논문 오류를 찾아내는 것이 필요한 시정 조치라고 보지만, 무고한 연구자들이 피해를 보고 있다는 비판도 제기된다."
+    },
+    {
+      "title_en": "How health insurers built a system that ensures they come out ahead",
+      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/20261119-SNJulie-108-645x645.jpg",
+      "title": "미국 대형 건강보험사들이 고용주를 얽매는 시스템을 구축한 방식",
+      "summary_kr": "매체의 조사에 따르면 미국의 대형 건강보험사들은 고용주를 제한적인 계약으로 묶어두는 시스템을 구축해 온 것으로 나타났다."
+    },
+    {
+      "title_en": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/PayingforAIMedicareFFRCT_Illustration_MollyFerguson_120726-645x645.jpg",
+      "title": "심장학에서 불필요한 침습적 시술 줄이는 인공지능, 비용도 절감할 수 있을까",
+      "summary_kr": "관상동맥질환을 위한 인공지능 도구는 침습적 시술과 의료 비용을 줄일 것으로 기대되었으나, 실제 임상 데이터가 무엇을 보여주는지 관심이 모인다."
+    },
+    {
+      "title_en": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+      "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2022/12/Bad-Comp-2022_1-645x645.jpg",
+      "title": "2026년 최악의 바이오파마 최고경영자가 해임된 이유",
+      "summary_kr": "매체의 칼럼니스트 애덤 파이어스타인(Adam Feuerstein)은 2026년 최악의 바이오파마 최고경영자로 꼽힐 만한 분명한 인물이 존재하며, 그 외에 몇몇 후보들도 있었다고 밝혔다."
+    },
+    {
+      "title_en": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-500x500.jpg",
+      "title": "나노 크기로 제작된 크리스마스 트리",
+      "summary_kr": "해당 미세 구조물은 크리스마스 트리 모양으로 배열된 39개의 탄소 원자로 이루어져 있다."
+    },
+    {
+      "title_en": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-500x500.jpg",
+      "title": "사이언스 코프, 살아있는 뇌 세포 활용한 뇌 임플란트 개발 중",
+      "summary_kr": "사이언스 코프(Science Corp.)는 파킨슨병 치료를 위해 살아있는 뇌 세포와 전자 부품을 결합한 장치를 개발하고 있다."
+    },
+    {
+      "title_en": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
+      "title": "앤스로픽, 생물학 난제 해결 위해 과학자들에게 지원금 제안",
+      "summary_kr": "앤스로픽(Anthropic)은 인공지능 클로드(Claude)가 생성한 생물학적 가설을 검증하는 과학자들에게 최대 1억 달러를 지원하는 프로그램을 발표했으나, 인공지능이 연구 우선순위를 설정하는 것에 대해 우려하는 시선도 존재한다."
+    },
+    {
+      "title_en": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+      "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/master/pass/Pristine-Galaxy-Science-1962401946.jpg",
+      "title": "기존 별 생성 이론에 도전하는 새로운 '태초의 은하' 발견",
+      "summary_kr": "이 은하의 별들은 주로 가벼운 원소로 이루어진 것으로 보이며, 이는 더 무거운 원소를 기반으로 새로운 천체가 형성된다는 기존의 가설을 뒤흔들고 있다."
+    },
+    {
+      "title_en": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+      "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "노보 노디스크, 새로운 체중 감량 치료제 카그리세마 승인 획득",
+      "summary_kr": "미국 식품의약국(FDA)은 기존의 세마글루타이드(semaglutide)에 새로운 작용 기전을 추가한 노보 노디스크의 체중 감량 치료제 카그리세마(CagriSema)를 승인했다. 노보 노디스크는 목요일 보도자료를 통해 해당 약물이 글렘웨이(Glemway)라는 제품명으로 판매될 것이라고 밝혔다."
+    },
+    {
+      "title_en": "HHS cracks down on clinics' 340B eligibility",
+      "url": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "트럼프 행정부, 340B 약가 프로그램의 클리닉 자격 요건 강화",
+      "summary_kr": "트럼프 행정부는 성병이나 결핵 환자를 치료하는 클리닉들이 340B 약가 구매 프로그램에 참여할 때 적용되는 자격 요건을 더 엄격하게 적용할 것이라고 목요일 발표했다."
+    },
+    {
+      "title_en": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
+      "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "머크와 모더나의 암 백신 생산, 다음 과제는 대량 생산 능력 확보",
+      "summary_kr": "매사추세츠주 말버러에 위치한 모더나의 새로운 20만 제곱피트 규모 제조 시설은 의도적으로 대부분 비워져 있다. 이곳에는 유리창 뒤에서 냉장고 크기의 기계들이 mRNA를 생산하고 정화하는 생산 유닛이 마련되어 있다."
+    },
+    {
+      "title_en": "Anthropic launches Claude Conjectures, AI-made catalog of research ideas",
+      "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "앤스로픽, AI가 생성한 연구 아이디어 카탈로그 '클로드 컨젝처스' 출시",
+      "summary_kr": "앤스로픽은 목요일 클로드 기반의 AI 에이전트가 생성한 수백 개의 연구 아이디어를 공개했다. 각 아이디어는 예비 가설과 입증된 발견 사이의 어딘가에 위치해 있다. 샌프란시스코의 이 거대 테크 기업은 이러한 AI 주도 연구 작업의 성격을 설명했다."
+    },
+    {
+      "title_en": "Former Novo manufacturing chief to advise Thermo; Lonza acquires ADC tech",
+      "url": "https://endpoints.news/former-novo-manufacturing-chief-to-advise-thermo-lonza-acquires-adc-tech/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "전 노보 제조 총괄 헨릭 툴프, 써모 피셔 자문가 합류 및 론자의 ADC 기술 인수",
+      "summary_kr": "노보의 전 제조 책임자인 헨릭 툴프가 자문가로서 써모 피셔에 합류했다. 이는 그가 노보에서 물러난 이후 맡은 첫 직책 중 하나이다."
+    },
+    {
+      "title_en": "#ASH26: Engineered viruses from Umoja and Legend fight cancer from the inside",
+      "url": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "유모차와 레전드 바이오텍, 체내 CAR-T 치료제로 암 공략",
+      "summary_kr": "유모차 바이오파마와 레전드 바이오텍이 체내 CAR-T(in vivo CAR-T) 분야에서 유망한 임상 결과를 공개했다. 이 신흥 분야는 조작된 바이러스가 환자 체내에서 면역 세포를 재프로그래밍하여 암과 싸우도록 만든다."
+    },
+    {
+      "title_en": "Health Tech’s 2026 superlatives",
+      "url": "https://endpoints.news/health-techs-2026-superlatives/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "2026년 헬스 테크 분야 주요 결산",
+      "summary_kr": "지난해 연말 예측의 대안으로, 헬스 테크 분야에서 일어난 모든 뉴스에 최고 타이틀을 부여하기로 결정했다. 올해 팀이 선정한 결과 중 가장 과대 광고된 항목 등이 포함된다."
+    },
+    {
+      "title_en": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+      "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "질랜드, 비만 임상 1상 중단 및 테나야 유전자 치료제 개발 중단",
+      "summary_kr": "제약사인 질랜드 파마가 비만 치료를 위한 임상 1상을 일시 중단했다. 이와 함께 일라이릴리, 펩티드림, 메나리니, 빔 테라퓨틱스, 에디타스 등 관련 기업들의 소식이 전해졌다."
+    },
+    {
+      "title_en": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+      "url": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "머크와 모더나, 방광암 대상 mRNA 백신 임상에서 중간 유효성 충족",
+      "summary_kr": "머크와 모더나는 목요일 양사의 mRNA 암 백신인 인티스메란 오토겐이 중기 방광암 임상시험의 무병 생존율 1차 평가지표에 대한 중간 유효성 임계값을 충족했다고 밝혔다."
+    },
+    {
+      "title_en": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
+      "url": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "중국 출신 이중특이항체와 함께 2억 8500만 달러 규모로 출범한 에어필드",
+      "summary_kr": "시리즈 A 연장 후 12개월도 채 되지 않아 문을 닫은 팝라 테라퓨틱스의 주요 임원들이 새로운 벤처 기업으로 다시 뭉쳤다. 에어필드는 2억 8500만 달러의 자금과 함께 중국에서 도입한 TSLPxIL-33 이중특이항체를 확보하고 칩 베어드가 수장을 맡았다."
+    },
+    {
+      "title_en": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
+      "url": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "퍼셉티브 어드바이저스, 신약 출시 지원 위한 19억 달러 규모 신용 펀드 조성",
+      "summary_kr": "뉴욕에 본사를 둔 퍼셉티브 어드바이저스가 다섯 번째 신용 기회 펀드를 위해 19억 달러를 모금했다. 이는 부채 및 로열티 금융에 대한 투자자들의 높은 관심을 반영하며 목표 금액을 4억 달러 초과 달성한 것이다."
+    },
+    {
+      "title_en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "모더나·머크 백신, 방광암에서 초기 활성 신호 확인",
+      "summary_kr": "인티스메란이 중간 연구 임계값을 통과했다는 소식은 투자자들에게 흑색종 이외의 질환 치료에도 유용할 수 있음을 시사했다. 이로 인해 양사의 주가 시가총액이 수십억 달러 증가했다."
+    },
+    {
+      "title_en": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+      "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "J&J 지원 받는 에어필드, 2억 8500만 달러 투자 유치로 출범",
+      "summary_kr": "올해 최대 규모의 벤처 투자 라운드 중 하나를 확보한 이 회사는 만성폐쇄성폐질환(COPD)에 대한 더 나은 치료법을 찾기 위해 경쟁하는 수많은 생명공학 기업 대열에 합류했다."
+    },
+    {
+      "title_en": "First-in-human trials: Managing complexity in 2026",
+      "url": "https://www.clinicaltrialsarena.com/sponsored/first-in-human-trials-managing-complexity-in-2026/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "최초 인간 대상 임상시험: 2026년 복잡성 관리",
+      "summary_kr": "초기 단계 연구의 과학적 및 상업적 중요성이 커짐에 따라 스폰서들은 프로토콜 디자인, 데이터 거버넌스, 연구 지역에 대한 접근 방식을 재고해야 합니다."
+    },
+    {
+      "title_en": "ASH 2026: Etavopivat sets a higher bar for PK activators in sickle cell disease",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/ash-2026-etavopivat-sets-a-higher-bar-for-pk-activators-in-sickle-cell-disease/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "ASH 2026: 에타보피바트, 겸상 적혈구 질환에서 PK 활성제 기준 높여",
+      "summary_kr": "노보(Novo)는 ASH 2026에서 겸상 적혈구 질환(sickle cell disease) 환자를 대상으로 한 에타보피바트(etavopivat)의 HIBISCUS 임상시험 데이터를 발표했습니다."
+    },
+    {
+      "title_en": "Study identifies distinct subtypes of adult-onset type 1 diabetes",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/study-distinct-subtypes-adult-onset-type-1-diabetes/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "성인 발병 제1형 당뇨병의 뚜렷한 아형 규명 연구",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "MSD, Moderna’s cancer vaccine shows multi-indication promise on Phase II UC win",
+      "url": "https://www.clinicaltrialsarena.com/news/msd-moderna-intismeran-autogene-phase-ii-urothelial-cancer/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "MSD·모더나 암 백신, 2상 요로상피암 성공으로 다중 적응증 가능성 시사",
+      "summary_kr": "MSD와 모더나의 인티스메란(intismeran)이 요로상피암(urothelial cancer) 임상 2상에서 성공을 거두며, 올해 초 보조요법 흑색종에서의 주요 성과에 이어 다중 적응증에서의 가능성을 보여주었습니다."
+    },
+    {
+      "title_en": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory",
+      "url": "https://www.clinicaltrialsarena.com/news/xenon-pharmaceuticals-stock-up-25-on-phase-iii-mdd-victory/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "제논 파마슈티컬스, 3상 주요우울장애 성공에 주가 25% 상승",
+      "summary_kr": "제논(Xenon)은 아제투칼너(azetukalner)가 국소 발작 치료를 위해 이미 FDA의 심사를 받고 있으며 주요우울장애(MDD) 데이터에 대해 규제 기관과 논의할 것이라고 확인했습니다."
+    },
+    {
+      "title_en": "Alkermes’ Phase II sleep disorder win marks “turning point” for orexin class",
+      "url": "https://www.clinicaltrialsarena.com/news/alkermes-alixorexton-phase-ii-vibrance-3-idiopathic-hypersomnia/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "알케미스의 수면 장애 2상 성공, 오렉신 계열의 전환점 마련",
+      "summary_kr": "제프리스 애널리스트들은 수면 장애 분야에서 오렉신(orexin) 계열이 두각을 나타냄에 따라 알케미스(Alkermes)의 알릭소렉스톤(alixorexton) 중기 데이터를 뛰어난 수준이라고 평가했습니다."
+    },
+    {
+      "title_en": "First patient dosed in Qurient’s Phase II TNBC combination trial",
+      "url": "https://www.clinicaltrialsarena.com/news/first-patient-dosed-qurients-tnbc-trial/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "큐리언트 삼중음성 유방암 병용 임상 2상 첫 환자 투여 개시",
+      "summary_kr": "큐리언트는 진행성 삼중음성 유방암(TNBC) 환자를 대상으로 모카시클립(mocaciclib)과 트로델비(Trodelvy, sacituzumab govitecan-hziy)를 병용 투여하는 연구자 주도 임상 2상 시험에서 첫 환자 투여를 마쳤습니다."
+    },
+    {
+      "title_en": "Beyond the hype: What 2026 taught us about the future of clinical trials",
+      "url": "https://www.clinicaltrialsarena.com/features/beyond-the-hype-what-2026-taught-us-about-the-future-of-clinical-trials/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "과대 광고를 넘어: 2026년이 임상시험의 미래에 남긴 교훈",
+      "summary_kr": "이번 에피소드에서 에디터 아비게일 비니(Abigail Beaney)는 2026년 임상시험 분야를 형성한 주요 주제들을 돌아보고 이들이 2027년에 어떻게 계속 발전할지 살펴봅니다."
+    },
+    {
+      "title_en": "MSD’s Lipfendra combo meets Phase III CORALreef trial goals",
+      "url": "https://www.clinicaltrialsarena.com/news/msds-lipfendra-combo-meets-goals/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "MSD의 립펜드라 복합제, 고콜레스테롤혈증 3상 CORALreef 목표 달성",
+      "summary_kr": "MSD는 고콜레스테롤혈증 성인 환자를 대상으로 한 CORALreef 임상 3상에서 립펜드라(Lipfendra) 정제와 로수바스타틴을 병용 투여한 결과 모든 1차 및 주요 2차 유효성 평가변수를 충족했다고 보고했습니다."
+    },
+    {
+      "title_en": "ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/ash-2026-lunsumio-proposes-new-standard-of-care-in-second-line-follicular-lymphoma/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "ASH 2026: 런수미오, 2차 여포성 림프종의 새로운 표준 치료 제시",
+      "summary_kr": "CELESTIMO 연구 결과는 장기 추적 관찰에서 강력한 효능을 보여주었으며, 연구자들은 모순-렌(Mosun-Len)을 새로운 표준 치료(SOC) 후보로 제안하게 만들었습니다."
+    },
+    {
+      "title_en": "U.S. government cancels ‘coyote grief’ grant after campaign from activist group",
+      "url": "https://www.thetransmitter.org/funding/u-s-government-cancels-coyote-grief-grant-after-campaign-from-activist-group/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-18",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-coyote-grief-INSIDe-525.png",
+      "title": "미국 정부, 활동가 단체 캠페인 이후 '코요테 슬픔' 연구 지원금 취소",
+      "summary_kr": "140만 달러 규모의 이 프로젝트는 코요테 뇌가 장기적인 파트너 유대 관계를 형성 및 유지하는 방식과 파트너 상실 후 어떻게 변화하는지 밝히는 것을 목표로 했습니다. 이번 지원금 취소는 바이럴 미디어 캠페인으로 인해 연방 정부가 자금을 지원하는 연구가 중단되는 것에 대한 우려를 불러일으켰습니다."
+    },
+    {
+      "title_en": "Rise of the AI zombies",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem6133?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인공지능 좀비의 부상",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+      "url": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "응력 조절된 스트론튬 루테네이트(Sr2RuO4)의 비란다우 준준자",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "거미에서 사회성의 반복적 진화와 감소된 돌연변이율의 연관성",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "3차원 전자 회절을 통해 밝혀낸 유연 제올라이트의 기체 흡착 진화",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Eating battery noodles for in-body power",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "체내 전력을 위한 배터리 국수 섭취",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "세포외기질이 YAP/TEAD를 통해 전립선암의 계보 가소성을 조절함",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "티로신 할로겐화가 알파 디펜신을 강력한 면역 조절제로 전환함",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "UTP 변동에 반응하여 mRNA에 5′ 뉴클레오타이드가 첨가됨",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "폴리아민 조절 장애로 인한 나트륨 채널 표적 항경련제 내성 발생",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Supramolecular plastics from carbon dioxide",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "이산화탄소로 만든 초분자 플라스틱",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "RNA 유도형 제3-E형 크리스퍼-캐스 단백질 분해 효소가 기공 형성 파지 방어 시스템을 활성화함",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej8867?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "밀켈빈 온도에서 관측된 강하게 결합된 초압축 자체 공진기 플라즈몬 폴라리톤",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek1747?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "스핀-궤도 결합을 이용한 실리콘 내 핵스핀 위상 동기화",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "High-specific-power lead-free nonlinear pyroelectric generator",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek3450?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "고비중 전력의 무연 비선형 초전기 발전기",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+      "url": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "알킬영양 메탄 생성 작용이 지하 메탄에 부여하는 무거운 탄소 동위원소 시그니처",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "A stalled 100,000-year-old human expansion wave out of Africa",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "10만 년 전 아프리카 밖으로의 정체된 인류 확산파",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "In Other Journals",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0513?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "타 저널 동향",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "AI’s slippery slope",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0514?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인공지능의 미끄러운 내리막길",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "A division of labor in immune tolerance to food",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej6174?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "음식물 면역 관용에서의 역할 분담",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Edible batteries replenish an implant",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "임플란트를 충전하는 먹을 수 있는 배터리",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Unlocking drug resistance in epilepsy",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen8009?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "간질의 약물 저항성 해제",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Holding the shape-shifter",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4659?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "모습을 바꾸는 변형물질 고정하기",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Cutting curators undermines herbaria",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem9341?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "표본관 관리자 감축이 식물표본관을 위협한다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Integrate water safety into fire response",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen1621?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "소방 대응에 수자원 안전 통합을 촉구하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Editor’s Note for the Report “Human De-Etiolated-1 Regulates c-Jun by Assembling a CUL4A Ubiquitin Ligase”",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo8920?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인간 디에티올레이티드-1이 CUL4A 유비퀴틴 리가제를 조립하여 c-Jun을 조절한다는 연구 보고에 대한 편집자 주",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Include sleep in global change assessments",
+      "url": "https://www.science.org/doi/abs/10.1126/science.ael7441?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "전 지구적 변화 평가에 수면을 포함해야 한다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Erratum for the Research Article “A pair of chitosan receptors confer broad-spectrum fungal resistance”",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo5063?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "한 쌍의 키토산 수용체가 광범위한 곰팡이 저항성을 부여한다는 연구 논문의 정오표",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Math’s metamorphosis",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0959?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "수학의 변모",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "2026 Runners-up",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0960?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "2026년 차선작",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Southern Ocean nears shell-dissolving threshold",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1007?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "남대양, 패각 용해 임계점에 접근하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "In China, a neuroscientist is on a quest to spot dyslexia early",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1008?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "중국의 한 신경과학자, 난독증 조기 진단에 나서다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1009?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "고대 페루인들, 엘니뇨 대비와 홍수 포집을 위한 영리한 건축술 활용하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Abrupt ‘spikes’ in human aging may be illusory",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1010?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인간 노화의 급격한 정점은 착시일 수 있다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "OpenAI Foundation emerges as major biomedical funder",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1012?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "오픈AI 재단, 주요 바이오의학 연구 자금 제공처로 부상",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Far-right win could shake up German research",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1013?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "극우파 승리가 독일 연구계에 미칠 파장",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "AI finds hundreds of papers with purported ‘data’ from random number generators",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1011?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인공지능, 난수 생성기에서 나온 가짜 데이터 포함된 논문 수백 편 찾아내",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "2026 Breakdowns of the year",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0961?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "2026년 올해의 주요 사고 및 실패 사례들",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "AI chatbots are surprisingly good at fighting misinformation. Will it last?",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen8496?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "인공지능 챗봇의 놀라운 허위 정보 대응 능력과 지속 가능성에 대한 의문",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Science is more than the answer",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo8932?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "과학은 그 이상의 정답을 담고 있다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Protecting patient privacy in clinical foundation models",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeh8575?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "임상 기초 모델에서의 환자 개인정보 보호",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "RETRACTION of Research Article “NUFIP1 is a ribosome receptor for starvation-induced ribophagy”",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo7199?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "연구 논문 NUFIP1은 기아 유도 리보파지의 리보솜 수용체 철회",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "In Science Journals",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0512?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "과학 저널 속으로",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The path to brain individuality",
+      "url": "https://www.nature.com/articles/s41593-026-02538-z",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "뇌 개별화로 가는 길",
+      "summary_kr": "기존의 그룹 평균 뇌 지도 방식은 아동 개인의 특성을 지우는 한계가 있었으나, 고밀도로 샘플링된 소아 정밀 fMRI(functional magnetic resonance imaging) 데이터셋을 통해 아동기에도 개인별 뇌 네트워크를 신뢰성 있게 매핑할 수 있음이 밝혀졌다. 이번 연구는 아동들이 성인에 비해 서로 더 유사한 뇌 네트워크 구조를 보인다는 흥미로운 관찰 결과를 보고한다."
+    },
+    {
+      "title_en": "Characterizing brain network topography in children with precision neuroimaging",
+      "url": "https://www.nature.com/articles/s41593-026-02494-8",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-18",
+      "image_url": null,
+      "title": "정밀 신경 영상 기법을 통한 아동 뇌 네트워크 지형 분석",
+      "summary_kr": "아동의 뇌 네트워크 발달 연구는 높은 신뢰도의 개인별 뇌 스캔을 얻기 어려운 한계가 있었으나, 연구진은 정밀 fMRI(functional magnetic resonance imaging)를 활용해 아동의 개인별 뇌 네트워크를 매핑하는 데 성공했다. 이를 통해 안정적인 개인별 특징을 밝혔으며, 아동의 뇌 네트워크 조직화 양상이 성인에 비해 개인 간에 더욱 유사하다는 점을 시사한다."
+    },
+    {
+      "title_en": "노벨상 못 받으면 실패? (강지후 피의게임X 우승자)",
+      "url": "https://www.youtube.com/shorts/1RXDC2eSpv8",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i2.ytimg.com/vi/1RXDC2eSpv8/hqhqdefault.jpg",
+      "title": "노벨상을 못 받으면 실패한 교육인가? 보편 교육의 진정한 목적",
+      "summary_kr": "영상에서는 교육의 목적을 단순히 노벨상 수상이나 극소수의 성공 사례로 국한해서는 안 된다는 점을 지적합니다. 만약 교육의 목표가 노벨상 수상자 배출에만 있다면 상을 받지 못한 대다수의 사람들은 실패작으로 간주되어야 하는지에 대한 의문을 제기합니다. 예를 들어 미국 대통령 주최 기업인 만찬에 소수의 인물만 초대받았다고 해서 초대받지 못한 수백만 명이 실패자일 수는 없습니다. 알베르트 아인슈타인이나 정주영 현대그룹 명예회장 같은 위대한 인물들은 일반적인 정규 교육의 힘만으로 대성한 것이 아닙니다. 이러한 아웃라이어 성향의 인물들은 교육 체계와 관계없이 스스로 역량을 꽃피워 큰 성과를 이뤄냅니다. 따라서 노벨상과 같은 탁월한 성과는 제도적 교육의 산물이라기보다 개인의 비범한 역량에 기인한 경우가 많습니다. 화자는 보편 교육의 본질적인 역할이 소수의 천재나 성공한 인물을 양성하는 것에 머물러서는 안 된다고 강조합니다. 교육은 뛰어난 업적을 달성하는 소수가 아니라, 노벨상을 받지 못하는 평범한 대다수의 학생들을 위해 존재해야 합니다. 즉, 대다수의 보통 사람들이 사회의 일원으로서 올바르게 성장하도록 돕는 것이 보편 교육의 참된 가치입니다."
+    },
+    {
+      "title_en": "수능 되살린다고 해결 안 됨 (박도현 스튜디오 다시물결 공동창업자)",
+      "url": "https://www.youtube.com/shorts/k3zpb0wDH_0",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i4.ytimg.com/vi/k3zpb0wDH_0/hqhqdefault.jpg",
+      "title": "수능 시스템의 복원보다 새로운 평가 기준이 필요한 이유",
+      "summary_kr": "영상에서는 기존 수능 시스템의 한계와 미래 지향적인 평가 방식에 대한 고민의 필요성을 역설하고 있습니다. 수능 시스템이 붕괴되면서 부정행위나 감시 체계를 강화하는 방안에 대한 논의가 자연스럽게 대두되고 있습니다. 그러나 감시를 어떻게 강화할 것인가에 대한 고민보다 더 본질적인 질문이 우선되어야 합니다. 과연 기존의 수능이 사람을 공정하게 평가하는 진정한 수단이었는지 되돌아볼 필요가 있습니다. 앞으로 다가올 5년 뒤나 10년 뒤의 미래에는 사람을 어떠한 기준으로 공정하게 평가해야 할지 고민해야 합니다. 급변하는 시대 흐름에 맞추어 미래의 공정한 평가 수단에 대한 논의는 훨씬 더 많아지고 신속해져야 합니다. 하지만 현실적으로 사회적 논의가 그러한 방향으로 빠르게 전개될 수 있을지에 대해서는 회의적인 시각이 존재합니다. 현재의 많은 관심과 논의는 여전히 과거에 세워졌던 옛 기준을 어떻게 복원할 것인가에 집중되어 있습니다. 무너진 이전의 평가 기준을 억지로 되살리는 것은 근본적인 문제 해결책이 될 수 없습니다. 따라서 과거의 시험 제도에 얽매이지 않고 미래 사회에 부합하는 새로운 평가 방식을 모색하는 혁신적인 전환이 요구됩니다."
+    },
+    {
+      "title_en": "S급만 공부시키자?",
+      "url": "https://www.youtube.com/shorts/Hmc8UdJRYNo",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i1.ytimg.com/vi/Hmc8UdJRYNo/hqhqdefault.jpg",
+      "title": "자동화 시대의 미래 교육과 인간 역량의 변화",
+      "summary_kr": "본 영상에서는 기술 발전으로 인한 업무 자동화가 가속화되는 미래 사회에서의 교육 방향성에 대해 논의합니다. 업무 자동화가 고도화되면 인간의 노동 시장은 최상위 역량을 지닌 S급 인재와 그 외의 대다수로 양극화될 가능성이 큽니다. 이러한 변화에 맞추어 교육 시스템 역시 이원화하는 방안을 고려해 볼 수 있습니다. 예를 들어 전체의 약 80%를 대상으로는 대중 교육을, 상위 20%의 인재에게는 고도화된 전문 교육을 제공하는 방식입니다. 대중 교육의 경우 사람들을 즐겁게 해주고 놀이를 이끌어갈 수 있는 유튜버, 연예인, 아이돌, 코미디언 등을 양성하는 데 초점을 맞출 수 있습니다. 국가 차원에서도 잘 놀고 유쾌하게 사람들과 소통할 수 있는 인재를 적극적으로 육성하고 지원할 필요성이 제기됩니다. 대화 참가자들은 타인을 즐겁게 만드는 역량이 미래 사회에서 매우 중요한 가치를 지닌다고 평가합니다. 센스 있고 재치 있는 유머로 어색함을 해소하고 주변 사람들을 행복하게 해주는 능력은 결코 단순하지 않습니다. 이러한 엔터테인먼트 능력은 실제로는 고도의 지능과 뛰어난 공감 능력이 뒷받침되어야 발휘될 수 있는 고급 역량입니다. 결국 자동화 시대에는 지적 역량뿐만 아니라 타인을 즐겁게 하고 소통하는 인간적인 감성 역량의 중요성이 더욱 커질 것으로 전망됩니다."
+    },
+    {
+      "title_en": "수능폐지? 만점자는 반대 (최장우 2026학년도 수능 만점자)",
+      "url": "https://www.youtube.com/shorts/A0qwE8JMcdE",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i2.ytimg.com/vi/A0qwE8JMcdE/hqhqdefault.jpg",
+      "title": "수능 만점자가 수능 폐지론에 반대하는 이유",
+      "summary_kr": "본 영상에서는 수능을 전면 폐지하고 현행 입시 제도를 완전히 바꿔야 한다는 담론에 대해 신중한 시각을 제시합니다. 화자는 모든 학생에게 창업이나 혁신을 강제하는 교육을 시행하더라도 실제로 창업을 통해 세상을 바꾸는 인물은 많아야 1%에 불과하다고 설명합니다. 나머지 99%의 대다수는 의사나 변호사 등 내수 시장과 기존 사회 구조 안에서 안정적인 역할을 수행하며 살아갑니다. 시험이라는 제도는 이러한 대다수의 사람들이 공정하게 평가받고 사회적 역할을 찾도록 돕는 중요한 안정화 장치로 기능합니다. 따라서 사회를 안정적으로 유지해 온 수능이라는 제도를 무리하게 허무는 것은 매우 위험하며 막대한 사회적 비용을 초래할 수 있습니다. 화자는 현재 입시 및 교육 시스템의 진정한 문제는 수능 시험 자체가 아니라고 진단합니다. 진정한 문제는 지능이나 기질, 운을 갖추어 상위 1%로서 세상을 혁신해야 할 인재들이 그에 걸맞은 도전을 하지 않는 데 있습니다. 뛰어난 역량을 가진 1%의 인재들마저 모두 의대나 로스쿨과 같은 안정적인 진로에만 매몰되는 현실이 핵심적인 문제점으로 지적됩니다. 결국 해결의 초점은 수능 폐지가 아니라, 혁신을 이끌 1%의 인재들이 제 역할을 할 수 있도록 유인하는 구조를 개선하는 데 맞춰져야 합니다. 즉, 당장 수능을 없애고 입시 제도를 통째로 바꾸는 것은 사회적 득보다 실이 훨씬 더 크다는 결론을 내립니다."
+    },
+    {
+      "title_en": "홍콩 -＞ 싱가포르 -＞ 서울?",
+      "url": "https://www.youtube.com/shorts/VSyIixtrXqU",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i3.ytimg.com/vi/VSyIixtrXqU/hqhqdefault.jpg",
+      "title": "데이터센터 유치를 통한 한국의 전략적 안보와 AI 허브 도약 방안",
+      "summary_kr": "영상에서는 한국이 데이터센터를 적극 유치함으로써 얻을 수 있는 전략적 및 경제적 이점에 대해 논의합니다. 대만이 TSMC를 중심으로 구축된 반도체 클러스터를 통해 이른바 '반도체 방패'를 형성한 사례가 언급됩니다. 대만은 글로벌 공급망에서의 핵심적인 역할 덕분에 국제 사회의 이해관계 속에서 안보를 지켜내고 있습니다. 이와 유사하게 한국도 고도화된 데이터센터를 대규모로 구축하면 '데이터센터 방패' 역할을 기대할 수 있다는 의견이 제시됩니다. 현재 미국을 비롯한 글로벌 시장에서는 전력 및 부지 문제 등으로 데이터센터 건립이 난관에 봉착해 있습니다. 데이터센터는 단순한 건물이 아니며 매우 정밀하고 수준 높은 첨단 시공 능력을 필요로 합니다. 전 세계적으로 이러한 고난도 인프라를 신속하고 안정적으로 구축할 수 있는 국가는 제한적입니다. 따라서 한국이 세계 최고의 시공 역량과 인프라를 바탕으로 최첨단 장비와 하드웨어를 유치하는 거점이 될 수 있습니다. 이는 한국이 과거 아시아 금융 허브였던 홍콩이나 싱가포르처럼 AI 시대의 핵심 인프라 허브로 도약하는 계기가 될 것입니다. 궁극적으로 첨단 데이터 인프라의 집적은 한국의 글로벌 위상을 높이고 국가 안보를 강화하는 데 크게 기여할 수 있습니다."
+    },
+    {
+      "title_en": "AI가 못하는게 있나? (이민서 베인 컨설턴트 출신 인플루언서)",
+      "url": "https://www.youtube.com/shorts/tZ2JhScEAUE",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i1.ytimg.com/vi/tZ2JhScEAUE/hqhqdefault.jpg",
+      "title": "AI가 할 수 없는 인간만의 영역이 과연 존재할까?",
+      "summary_kr": "영상에서는 미래 사회와 인공지능 발전에 대한 깊이 있는 통찰을 공유합니다. 화자는 과거에 인공지능이 수행하지 못하는 영역을 인간이 배워야 한다고 생각했던 적이 있었다고 회상합니다. 그러나 시간이 흐를수록 이러한 접근 방식이 큰 의미가 없을 수 있다는 회의감이 들기 시작했다고 설명합니다. 최근의 인공지능 기술은 단순한 연산을 넘어 인간처럼 깊이 생각하고 추론하는 능력까지 탁월하게 보여주고 있기 때문입니다. 따라서 오직 인간만이 할 수 있는 능력이 존재한다고 믿는 것 자체가 오만한 생각일 수 있다고 지적합니다. 만약 AI가 하지 못하는 능력을 찾아내어 그것만을 미래 교육의 목표로 삼는다면 수많은 한계에 직면하게 될 것입니다. 인공지능의 기술 발전 속도가 워낙 빠르기 때문에 목표 자체가 끊임없이 계속 바뀌는 혼란이 발생할 위험이 있습니다. 이러한 방식의 대처는 근본적인 해결책이 될 수 없으며 바람직하지 않다고 화자는 강조합니다. 결국 AI와 차별화되는 인간만의 몫을 기계적으로 분리해 내기보다는, 변화하는 환경에 맞춘 보다 근본적인 고찰이 필요함을 시사합니다. 미래 세대를 위한 교육과 인간의 역할 설정에 있어 새로운 관점의 전환이 요구되는 시점입니다."
+    },
+    {
+      "title_en": "수능 만점자 = 수업 안들음 (최장우 2026학년도 수능 만점자)",
+      "url": "https://www.youtube.com/shorts/XjJ5aefWE5w",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-18",
+      "image_url": "https://i1.ytimg.com/vi/XjJ5aefWE5w/hqhqdefault.jpg",
+      "title": "수능 만점자가 대학교 수업을 듣지 않고 시험을 치르는 방법",
+      "summary_kr": "수능 만점자인 서울대학교 최장우 학생이 대학 생활과 수업 방식에 대한 솔직한 생각을 밝혔습니다. 그는 현재 대학에서 단 4학점만 수강 신청을 해 둔 상태라고 언급했습니다. 진행자가 학교 수업이 재미있는지 묻자, 대학 수업 역시 고등학교 내신 시험 공부와 크게 다르지 않게 느껴졌다고 털어놓았습니다. 지식을 깊이 탐구하기보다는 시험을 위한 공부를 반복해야 하는 구조 때문에 수업에 큰 흥미를 느끼지 못했다고 설명했습니다. 이어지는 시험 관련 질문에서 그는 현재 한 과목 정도는 시험을 치르고 있다고 답했습니다. 시험 준비 방식에 대해 묻자, 그는 해당 과목의 수업에 한 번도 출석하지 않았다는 놀라운 사실을 밝혔습니다. 대신 제공된 강의 PPT 자료를 훑어보고 관련 기출문제를 풀어보는 방식으로 혼자 공부를 진행했다고 말했습니다. 강의를 직접 듣지 않고도 핵심 자료와 기출문제를 분석하여 시험에 응시하겠다는 계획을 담담하게 전했습니다. 이러한 답변을 들은 진행자는 그의 비범한 학습 태도에 감탄 섞인 반응을 보였습니다. 수능 만점자다운 효율 중심의 공부법과 독특한 대학 생활 방식은 많은 이들에게 신선한 충격을 주었습니다."
+    },
     {
       "title_en": "Building the tools to capture the brain’s complexity across scales",
       "url": "https://www.thetransmitter.org/brain-inspired/building-the-tools-to-capture-the-brains-complexity-across-scales/",
