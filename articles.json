@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 02:23:33",
+  "last_updated": "2026-12-19 02:18:32",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,726 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "할리우드의 노화 관련 내러티브 변화를 다룬 뉴스레터",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "대중이 노화 연구에 대해 완전히 동의하지 않는 이유",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "데이터센터 급증에 따른 충격적인 메탄 배출 문제",
+      "summary_kr": "AI 컴퓨팅 파워를 확보하기 위한 경쟁 속에서 일부 대형 기술 기업들이 메탄 배출량을 크게 증가시킬 수 있는 가스 엔진을 활용할 계획인 것으로 나타났다. 앤트로픽(Anthropic), 구글(Google), 메타(Meta), 오픈AI(OpenAI)에 컴퓨팅 자원을 제공하거나 제공할 예정인 대형 데이터센터 개발자들이 이러한 계획을 세우고 있어 강력한 온실가스인 메탄 배출에 대한 우려가 제기되고 있다."
+    },
+    {
+      "title_en": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "url": "https://www.nature.com/articles/s41586-026-11216-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "미토푸신 2가 소포체와 미토콘드리아를 연결한다는 연구에 대한 저자 정정",
+      "summary_kr": "본 논문은 미토푸신 2(Mitofusin 2)가 소포체(endoplasmic reticulum)를 미토콘드리아(mitochondria)에 연결한다는 내용과 관련된 저자 정정 사항을 다루고 있다. 구체적인 연구 결과나 방법론에 대한 상세한 내용은 제공되지 않았다."
+    },
+    {
+      "title_en": "Magical leaves and dug-up poetry: Books in brief",
+      "url": "https://www.nature.com/articles/d41586-026-04046-3",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "마법의 잎과 발굴된 시: 간략한 도서 소개",
+      "summary_kr": "앤드루 로빈슨(Andrew Robinson)이 엄선한 최고의 과학 도서 다섯 권에 대한 리뷰를 담고 있다. 구체적인 도서 목록이나 내용에 대한 상세한 정보는 제공되지 않았다."
+    },
+    {
+      "title_en": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "url": "https://www.nature.com/articles/s41586-026-11410-w",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "비틀린 롬보헤드랄 그래핀의 분수 고-천 절연체에 대한 저자 정정",
+      "summary_kr": "비틀린 롬보헤드랄 그래핀(twisted rhombohedral graphene)에서의 분수 고-천 절연체(fractional high-Chern insulator) 연구와 관련된 저자 정정 사항이 발표되었다. 상세한 연구 데이터나 수정 내용은 본문에 포함되어 있지 않다."
+    },
+    {
+      "title_en": "Briefing Chat: What's in store for AI in 2027?",
+      "url": "https://www.nature.com/articles/d41586-026-04172-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "2027년 인공지능(AI) 전망을 다룬 브리핑 챗",
+      "summary_kr": "뉴립스(NeurIPS) AI 컨퍼런스에 참석한 과학자들이 예상하는 향후 1년 동안의 인공지능(AI) 전망과 계획을 다루고 있다. 구체적인 예측 내용이나 세부 사항에 대한 정보는 제공되지 않았다."
+    },
+    {
+      "title_en": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "url": "https://www.nature.com/articles/d41586-026-04162-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "10만 년 전 아라비아 반도에 거주했던 미스터리 인류, 아프리카 기원설 시사",
+      "summary_kr": "출토된 석기는 10만 년 전 아라비아 반도에 일정 기간 거주하던 인구 집단이 존재했음을 보여준다. 연구자들은 이들이 아프리카에서 이주해 왔는지 여부를 두고 논쟁을 벌이고 있다."
+    },
+    {
+      "title_en": "The nostalgia trap",
+      "url": "https://www.nature.com/articles/d41586-026-04091-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "향수의 덫",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The setbacks that catapulted these 14 scientists to career success",
+      "url": "https://www.nature.com/articles/d41586-026-04073-0",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "14명의 과학자를 경력 성공으로 이끈 역경들",
+      "summary_kr": "진단되지 않은 난독증, 아동기 피아노 시험 실패, 부정적인 연구 결과 등 인격을 형성하는 장애물들이 이 목록의 중심을 이룬다."
+    },
+    {
+      "title_en": "Developing your grant-proposal playbook",
+      "url": "https://www.nature.com/articles/d41586-026-03778-6",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "연구비 지원 신청서 작성 전략 개발",
+      "summary_kr": "첫 독립 연구비 지원 신청서를 작성하는 일은 벅찰 수 있으며, 성공적인 연구자들이 목표를 달성하기 위한 전략을 공유한다."
+    },
+    {
+      "title_en": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "url": "https://www.nature.com/articles/d41586-026-03912-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "유럽 연구 자금 위협 직면, 차순위 지원 프로그램 예산 삭감 위기",
+      "summary_kr": "유럽연구이사회(European Research Council)의 연구비 지원을 아쉽게 놓친 우수 연구를 구제하기 위해 설계된 자금 지원 프로그램들이 예산 압박을 받고 있다."
+    },
+    {
+      "title_en": "The super El Niño is spurring an ‘unprecedented’ surge of CO<sub>2</sub> in Earth’s atmosphere",
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "슈퍼 엘니뇨로 인한 지구 대기 중 이산화탄소의 전례 없는 급증",
+      "summary_kr": "고온 건조한 기후 조건이 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 양상은 기온이 상승함에 따라 더욱 악화될 수 있다."
+    },
+    {
+      "title_en": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "세계 최대 머신러닝 학회에서 발표된 인공지능 관련 5가지 발견",
+      "summary_kr": "워터마크나 무작위 문자의 포함이 모델 출력 결과의 정확도에 영향을 미칠 수 있다."
+    },
+    {
+      "title_en": "Speed up retractions — or slow down publication",
+      "url": "https://www.nature.com/articles/d41586-026-04144-2",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "논문 철회 속도를 높이거나 출판 속도를 늦춰야 한다",
+      "summary_kr": "학술지는 빠른 출판 속도를 약속하는 데 적극적이지만, 정정이나 철회 과정에서도 동일하게 신속해야 한다는 주장이 제기된다."
+    },
+    {
+      "title_en": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "url": "https://www.nature.com/articles/d41586-026-04168-8",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "일일 브리핑: 20년 된 토양 시료에서 발견된 유니콘 항생제",
+      "summary_kr": "결핵을 유발하는 박테리아를 표적으로 삼는 독특한 형태의 분자가 20년 된 토양 시료에서 발견됐다. 이와 함께 초전도 분야의 이정표와 디지털 지옥 창조의 도덕성 문제가 다뤄졌다."
+    },
+    {
+      "title_en": "Daily briefing: What’s holding back CRISPR?",
+      "url": "https://www.nature.com/articles/d41586-026-04159-9",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "일일 브리핑: 크리스퍼(CRISPR)의 발목을 잡는 요인은 무엇인가",
+      "summary_kr": "의학을 바꿀 잠재력을 가진 기술임에도 불구하고 크리스퍼가 아직 널리 상용화되지 못한 이유를 조명한다. 아울러 유럽의 독자적인 유인 우주 미션 추진 계획과 안토니우 구테흐스 이후의 유엔 상황이 언급됐다."
+    },
+    {
+      "title_en": "3D Heart Movies Reveal the Hidden Genetics of Cardiac Health",
+      "url": "https://www.the-scientist.com/3d-heart-movies-reveal-the-hidden-genetics-of-cardiac-health-75420",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57745/heartbeat-3d-movies-800-x-560-t.jpg",
+      "title": "3차원 심장 영상으로 밝혀낸 심장 건강의 숨겨진 유전학",
+      "summary_kr": "연구진이 인공지능(AI)을 활용해 7만 8,000명의 일반적인 자기공명영상(MRI) 스캔을 3차원 애니메이션으로 변환했다. 이를 통해 심장 박동 양상을 결정하는 기존에 감지할 수 없었던 유전적 영역들이 밝혀졌다."
+    },
+    {
+      "title_en": "How Long Do Passive Coolers Keep PCR Plates Cold?",
+      "url": "https://www.the-scientist.com/how-long-do-passive-coolers-keep-pcr-plates-cold-75415",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57723/800x560-t.jpg",
+      "title": "수동 냉각 장치는 PCR 플레이트를 얼마나 오래 차갑게 유지할까",
+      "summary_kr": "액체 처리 장치(liquid handler)를 이용한 테스트에서 96웰 PCR 플레이트 전반에 걸친 냉각 지속 시간과 온도 균일성을 비교했다."
+    },
+    {
+      "title_en": "UV light reveals a hidden glowing world in fossil leaves",
+      "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "자외선으로 드러난 화석 잎 속 숨겨진 빛의 세계",
+      "summary_kr": "간단한 기법을 통해 고식물학자들이 기존에는 접근하기 어려웠던 화석 잎 데이터를 연구할 수 있게 될 전망이다."
+    },
+    {
+      "title_en": "Scientists discover entire family of weird particles called tetraquarks",
+      "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "과학자들, 테트라쿼크라 불리는 기이한 입자군의 전체 존재 확인",
+      "summary_kr": "일부 이론 물리학자들은 이 기이한 입자들의 정확한 본질이 여전히 불분명하다고 언급했다."
+    },
+    {
+      "title_en": "A mischievous mathematician creates physical objects that defy intuition",
+      "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "직관을 거스르는 물리적 도형을 창조한 수학자 가보르 도모코스",
+      "summary_kr": "가보르 도모코스(Gábor Domokos)는 대칭적인 형태들이 기이하게 행동하도록 유도함으로써 인공지능 시대에 수학의 아름다움을 보여주고자 한다."
+    },
+    {
+      "title_en": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "초등학교 5학년 수준의 교육을 받은 인공지능, 8학년 시험을 통과할 수 있을까",
+      "summary_kr": "연구 결과인 리틀러너(LittleLearner)는 초기 훈련 과정이 인공지능의 발전 한계를 제약할 수 있음을 시사한다."
+    },
+    {
+      "title_en": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+      "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "네덜란드 바덴해 방조제에 멸종 위기 어종을 위한 새로운 이동 경로 조성",
+      "summary_kr": "구불구불한 인공 강을 통해 한 세기가 넘은 네덜란드 바덴해 연안의 제방을 물고기들이 통과할 수 있게 될 예정이다."
+    },
+    {
+      "title_en": "PET scans can detect ‘zombie’ cells linked to aging and cancer",
+      "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "양전자 방출 단층촬영(PET) 스캔으로 노화 및 암과 관련된 '좀비 세포' 검출",
+      "summary_kr": "연구진이 영상 기술을 활용해 인간 체내의 노화 세포(senescent cells)를 시각화한 것은 이번이 처음이다."
+    },
+    {
+      "title_en": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+      "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-645x645.jpg",
+      "title": "유나이티드헬스케어 최고경영자 살해범 루이지 맨지오니, 35년 이상의 징역형 선고",
+      "summary_kr": "루이지 맨지오니(Luigi Mangione)는 유나이티드헬스케어(UnitedHealthcare)의 최고경영자(CEO)인 브라이언 톰슨(Brian Thompson)을 살해한 죄로 35년 이상의 징역형을 선고받았다."
+    },
+    {
+      "title_en": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2025/02/AdobeStock_521699095_Editorial_Use_Only-645x645.jpeg",
+      "title": "미 FDA, 임상시험 가속화 위한 규정 제안 및 시범 프로그램 참여 기업 발표",
+      "summary_kr": "미국 식품의약국(FDA) 관계자들은 임상시험(clinical trial)을 가속화하기 위한 새로운 규정안을 금요일에 발표했으며, 이와 관련된 시범 프로그램에 참여할 9개 기업을 공개했다."
+    },
+    {
+      "title_en": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2271805674-645x645.jpg",
+      "title": "앤스로픽, 인공지능 모델 클로드로 도출한 다소 독특한 생물학적 가설 공개",
+      "summary_kr": "앤스로픽(Anthropic)은 자사의 인공지능 모델 클로드(Claude)를 활용해 도출한 잠재적인 발견 사항들을 공개했으며, 그 결과는 다소 특이한 것으로 나타났다."
+    },
+    {
+      "title_en": "CDC director announces some laid-off employees are returning to agency",
+      "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-645x645.jpg",
+      "title": "미 질병통제예방센터 국장, 해고되었던 직원들의 복직 발표",
+      "summary_kr": "미국 질병통제예방센터(CDC)는 연방 정부의 해고 조치와 관련된 법적 공방의 대상이었던 약 250명의 직원을 복직시키고 있다."
+    },
+    {
+      "title_en": "STAT+: Up and down the ladder: The latest comings and goings",
+      "url": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2021/03/Pharmalot_ComingGoing_STILL-645x645.jpg",
+      "title": "제약·바이오 업계의 최근 주요 인사 이동 소식",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "What to expect in biotech in 2027",
+      "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2024/07/ROL_Rectangle-645x645.jpg",
+      "title": "2027년 바이오테크 전망",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-645x645.jpg",
+      "title": "노보 노디스크, 차세대 비만 치료제 미 승인 획득",
+      "summary_kr": "노보 노디스크(Novo Nordisk)의 차세대 체중 감량 치료제가 미국 승인을 받으면서, 회사가 비만 치료제 시장에서 입지를 다시 다질 기회를 얻게 되었다."
+    },
+    {
+      "title_en": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+      "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2025/06/AI_journals-645x645.jpg",
+      "title": "JAMA, '아바나 증후군' 관련 연구 논문에 우려 표명",
+      "summary_kr": "국립보건원(NIH) 제이 바타차리아(Jay Bhattacharya) 원장이 수천 건의 뇌 손상 사례를 조사한 두 건의 기관 논문을 신뢰할 수 없다고 언급한 이후, 미국의학협회지(JAMA)가 해당 논문에 대한 우려 표명(expression of concern)을 발표했습니다."
+    },
+    {
+      "title_en": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_653705621-645x645.jpeg",
+      "title": "패트릭 J. 케네디: 정신건강 관리는 환자의 회복 여부로 평가해야 한다",
+      "summary_kr": "패트릭 J. 케네디는 우리가 여전히 정신건강 보장을 환자의 상태가 호전되었거나 위기가 방지되었는지가 아니라 보험 청구 건이 지급되었는지를 기준으로 평가하고 있다고 지적했습니다."
+    },
+    {
+      "title_en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1238686353_Editorial_Use_Only-645x645.jpeg",
+      "title": "영상의학자가 경고하는 AI 챗봇 의료 영상 업로드의 위험성",
+      "summary_kr": "환자들이 의료 영상 스캔 판독을 위해 챗봇을 사용하고 있으나, 한 영상의학자는 이와 관련해 여러 위험성이 존재한다고 밝혔습니다."
+    },
+    {
+      "title_en": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+      "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/PXL_20261210_011300479-645x645.jpg",
+      "title": "실험 결과, 현재 AI 에이전트는 과학적 추론 능력이 부족한 것으로 나타나",
+      "summary_kr": "한 국제 머신러닝 학회에서 연구자들은 AI 에이전트가 과학적 사실을 이해하는 데 어려움을 겪고 있다고 강조했습니다."
+    },
+    {
+      "title_en": "‘We have to fly off island for radiation and chemotherapy’",
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/DSC08651-645x645.jpg",
+      "title": "방사선 치료와 항암치료를 위해 섬 밖으로 이동해야 하는 환자들",
+      "summary_kr": "거리는 오랫동안 농어촌 지역 암환자들에게 가장 큰 장애물 중 하나였으며, 하와이의 해양 지형은 이를 더욱 심각하게 만듭니다. 세 명의 환자가 자신의 사연을 공유했습니다."
+    },
+    {
+      "title_en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/DSC08018-2-645x645.jpg",
+      "title": "하와이의 심각한 임상시험 부족, 대안 찾는 암환자들",
+      "summary_kr": "하와이의 암환자들에게 심각한 임상시험 부족 문제는 극심한 의료진 부족으로 인해 더욱 악화되고 있습니다. 새로운 조기 임상 연구 센터는 이러한 어려움을 해소하는 것을 목표로 하고 있습니다."
+    },
+    {
+      "title_en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/STAT-10-Dec-Draft-1-645x645.jpg",
+      "title": "인플루언서들이 '자외선차단제 역설'을 왜곡해 가짜 암 공포를 퍼뜨린 방식",
+      "summary_kr": "올여름 자외선차단제가 피부암을 유발한다는 주장이 소셜미디어를 통해 확산되었으나, 이는 소셜미디어 인플루언서들이 정상적인 연구 결과를 왜곡하여 혼란을 야기한 것으로 나타났다."
+    },
+    {
+      "title_en": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-500x500.jpg",
+      "title": "화학자들이 공기 중 이산화탄소를 재활용 가능한 플라스틱으로 변환하다",
+      "summary_kr": "재활용 과정에서 이산화탄소가 광물 형태로 포집된다."
+    },
+    {
+      "title_en": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-500x500.jpg",
+      "title": "여우불이 목걸이의 친환경적인 초록빛 발광을 이끌어내는 핵심 원인",
+      "summary_kr": "균류가 썩어가는 목재를 영양분으로 삼아 화학 반응을 일으키며 초록색 빛을 방출한다."
+    },
+    {
+      "title_en": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg",
+      "title": "생물학 분야 난제 해결에 나선 앤트로픽, 과학자들의 협력 촉구",
+      "summary_kr": "새로운 프로그램을 통해 인공지능 클로드(Claude)가 도출한 생물학적 가설을 검증하는 연구에 최대 1억 달러의 지원금이 제공된다."
+    },
+    {
+      "title_en": "Edible \"battery noodles\" used to power implants",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-500x500.jpg",
+      "title": "체내 이식형 기기 전력 공급에 활용되는 식용 '배터리 국수'",
+      "summary_kr": "생분해성 배터리 국수를 소화관 내 기기들과 연결하여 전력을 공급할 수 있다."
+    },
+    {
+      "title_en": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
+      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg",
+      "title": "영화 '듄: 파트 3'의 모래벌거숭이가 아라키스 사막을 이동하는 방식에 숨겨진 물리학",
+      "summary_kr": "모래와 물은 생각하는 것보다 더 많은 공통점을 가지고 있다."
+    },
+    {
+      "title_en": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+      "url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": "https://media.wired.com/photos/6b2401b9a24b2adfd642360e/master/pass/20260515-xcimer-006-scaled.jpg",
+      "title": "핵융합 발전 기업 엑시머 에너지, 발전소 설계안에 대한 동료 평가 진행",
+      "summary_kr": "엑시머 에너지(Xcimer Energy)는 레이저와 용융염을 활용해 전력을 생산할 계획이다. 이례적으로 자사의 첫 번째 발전소 제안 뒤에 숨겨진 과학적 원리를 상세히 다룬 동료 평가(peer-reviewed) 논문들을 공개하고 있다."
+    },
+    {
+      "title_en": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+      "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "프락시스, 유효성 입증으로 임상 중단… FDA는 편향 우려 제기",
+      "summary_kr": "미국 식품의약국(FDA)은 금요일 공개한 서한을 통해 프락시스 프리시전 메디신스(Praxis Precision Medicines)의 약물 임상 시험을 효과가 너무 좋다는 이유로 조기 중단하도록 권고한 관찰자 그룹이 주로 회사 직원들로 구성되어 있었다고 지적했다."
+    },
+    {
+      "title_en": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+      "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "FDA, 임상시험 서류 간소화 및 새로운 품질 규정 제안",
+      "summary_kr": "미국 식품의약국(FDA)은 금요일 발표한 정책 변경안을 통해 임상시험 스폰서에 대한 일부 서류 요구 사항을 폐지하고 새로운 품질 관리 규정을 추가하고자 한다. 이번 임상시험 규정의 대대적인 개편은 관련 절차를 간소화하고 효율성을 높이기 위한 조치이다."
+    },
+    {
+      "title_en": "Germany takes a step to make its drug market more appealing to pharma companies",
+      "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "독일, 제약사에 더 매력적인 의약품 시장 만들기 위한 조치 단행",
+      "summary_kr": "독일 정부가 제약사들에 대한 보상 방안을 모색하고 있으며, 이는 그동안 독일의 약가 제도 개선을 로비해 온 제약사들에게 잠재적인 승리가 될 것으로 보인다. 독일은 의약품 대가 지불 방식을 어떻게 변경할 것인지에 대한 내용을 공개했다."
+    },
+    {
+      "title_en": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+      "url": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "6일 만에 87억 달러 규모 계약 체결한 중국-스웨덴 siRNA 바이오텍의 배경",
+      "summary_kr": "비교적 규모가 작은 중국과 스웨덴 합작 바이오기업이 이달 6일이라는 짧은 기간 동안 인상적인 성과를 거두었다. 이 기업은 최대 87억 달러 규모의 잠재적 수익을 창출할 수 있는 광범위한 제약사 간 제휴 두 건을 체결했다."
+    },
+    {
+      "title_en": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+      "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "JPM의 엔드포인트: 2027년 바이오제약 아젠다를 정의하는 방식",
+      "summary_kr": "올해 엔드포인트 뉴스(Endpoints News)의 JP모건 행사 주제는 바이오제약의 변화하는 권력 균형이다. 현재 이 업계는 대형 전통 기업들을 포함한 일부 전통적인 중심지가 변화를 겪고 있는 국면에 와 있다."
+    },
+    {
+      "title_en": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+      "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "2026년 바이오텍 분야 명암: 엔드포인트가 꼽은 최고와 최악",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+      "url": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "소비, 신임 CEO로 알닐람 출신 톨가 탱귤러 내정",
+      "summary_kr": "바이오넥(BioNTech)으로 향하는 귀도 욀케스의 후임으로 소비(Sobi)의 차대 CEO에 톨가 탱귤러가 1월 11일 전후로 취임할 예정이다."
+    },
+    {
+      "title_en": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+      "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "엔베다 CEO, 앤스로픽 파트너십 및 IND 승인 신청 시 AI 활용 밝혀",
+      "summary_kr": "보안을 중시하는 신약 개발 업계에서 한 바이오텍이 임상시험 개시에 필요한 FDA 규제 제출 서류의 핵심 부분을 작성하는 데 인공지능(AI)을 사용했다고 공개했다."
+    },
+    {
+      "title_en": "Novo to undercut Lilly on price with new obesity drug",
+      "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "노보, 신규 비만 치료제로 릴리에 가격 경쟁력 예고",
+      "summary_kr": "목요일 FDA 승인을 받은 글렘웨이는 임상시험에서 제프바운드와 맞대결을 펼쳤으나 우위를 점하지 못했다. 이에 노보는 더 낮은 가격을 통해 시장 점유율을 확대하기를 기대하고 있다."
+    },
+    {
+      "title_en": "This week in charts: Which biotech VCs team up the most?",
+      "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "이번 주의 차트: 가장 활발히 협력하는 바이오텍 벤처캐피털은?",
+      "summary_kr": "바이오파마 다이브(BioPharma Dive)는 지난 6년 동안 26개 주요 투자사의 투자 활동을 추적해 왔다. 새로운 시각화 자료를 통해 이 기간 동안 가장 빈번하게 손을 잡은 투자사들을 확인할 수 있다."
+    },
+    {
+      "title_en": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+      "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "테나야, 유전자 치료제 개발 파트너십 추진 및 아이프포인트 구조조정",
+      "summary_kr": "테나야는 핵심 임상시험을 앞둔 두 가지 심장질환 유전자 치료제의 파트너를 물색하고 있다. 한편 머크는 콜레스테롤 치료제의 가치를 입증했으며, 화이자는 노바백스의 백신 기술을 다시 채택했다."
+    },
+    {
+      "title_en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+      "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "로열티 중심에서 임상 성과로: 젠맙의 미래를 바꾼 3건의 임상 결과",
+      "summary_kr": "젠맙(Genmab)의 매출은 주로 로열티에 기반하고 있다. 최근 세 건의 획기적인 연구가 잠재적인 블록버스터급 반전을 이끌어냈다."
+    },
+    {
+      "title_en": "Novartis eyes Rhapsido’s paediatric expansion on late-stage CSU victory",
+      "url": "https://www.clinicaltrialsarena.com/news/novartis-rhapsido-phase-iii-paediatric-csu-victory/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "노바티스, 만성 자발성 두드러기(CSU) 3상 성공에 힘입어 랩시도 소아과 적응증 확대 추진",
+      "summary_kr": "이번 임상 3상 성공은 다양한 염증성 질환으로 랩시도(Rhapsido)의 적응증 확장을 노리는 노바티스(Novartis)에게 긍정적인 도약이 되었다."
+    },
+    {
+      "title_en": "First patient dosed in Opus Genetics Phase III LCA5 gene study",
+      "url": "https://www.clinicaltrialsarena.com/news/first-patient-dosed-opus-genetics-lca5-gene-study/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "오푸스 제네틱스, LCA5 유전자 치료제 3상 임상시험 첫 환자 투약 완료",
+      "summary_kr": "오푸스 제네틱스(Opus Genetics)는 LCA5 연관 유전성 망막질환(IRD) 치료을 위한 탐색적 유전자 치료제 OPGx-LCA5의 등록 임상 3상 시험에서 첫 환자에게 약물을 투약했다."
+    },
+    {
+      "title_en": "Kriya doses first patient in type 1 diabetes gene therapy study",
+      "url": "https://www.clinicaltrialsarena.com/news/kriya-doses-first-patient-type-1-diabetes/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-19",
+      "image_url": null,
+      "title": "크리야, 1형 당뇨병 유전자 치료제 연구의 첫 환자 투약 실시",
+      "summary_kr": "크리야 테라퓨틱스(Kriya Therapeutics)는 1형 당뇨병을 위한 생체 내(in vivo) 탐색적 유전자 치료제 KRIYA.288을 평가하는 1/2상 RELIEVE 연구에서 첫 환자 투약을 완료했다."
+    },
+    {
+      "title_en": "Brain foundation model cuts across multiple modalities",
+      "url": "https://www.thetransmitter.org/systems-neuroscience/brain-foundation-model-cuts-across-multiple-modalities/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-19",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-Meta-Foundational-model-525.png",
+      "title": "다양한 양식을 아우르는 뇌 기반 모델의 등장",
+      "summary_kr": "메타(Meta)가 소개하고 5가지 뇌 기록 방식으로 학습된 이 모델은 인상적인 성과이지만, 그 과학적 가치는 여전히 검증이 필요하다."
+    },
+    {
+      "title_en": "Writing the next chapter on neuroplasticity",
+      "url": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-19",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/Taub_neuroplasticity-525.png",
+      "title": "신경가소성 연구의 다음 장을 쓰며",
+      "summary_kr": "지난달 사망한 에드워드 토브(Edward Taub)의 연구는 신경가소성(neuroplasticity) 분야를 개척하는 데 도움을 주었으나, 최신 연구들은 성인 뇌의 변화 방식에 대한 우리의 이해의 한계를 드러내고 있다."
+    },
+    {
+      "title_en": "싸가지 없는 사람들 축하 (텔레그램 창업자 파벨 두로프)",
+      "url": "https://www.youtube.com/shorts/hTcQGdo1mAA",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i1.ytimg.com/vi/hTcQGdo1mAA/hqhqdefault.jpg",
+      "title": "텔레그램 창업자 파벨 두로프가 발표한 메시지 어조 자동 변환 기능",
+      "summary_kr": "텔레그램의 창업자인 파벨 두로프는 공식 발표 무대에서 텔레그램 메신저에 새롭게 도입될 기능을 공개했습니다. 이번에 소개된 기능은 사용자가 전송하는 메시지의 어조와 말투를 자동으로 교정해 주는 기능입니다. 두로프는 사용자가 평소 정중하거나 차분하지 않더라도 텔레그램 내에서는 매우 프로페셔널하게 보일 수 있도록 돕는다고 설명했습니다. 이 기능은 특정 채팅방에서 메시지를 전송할 때 발신 내용의 스타일을 자동으로 가다듬어 전달되도록 지원합니다. 그는 기능의 구체적인 작동 예시를 들어 거친 메시지가 어떻게 순화되는지 청중에게 보여주었습니다. 만약 발신자가 상대방에게 공격적인 어투로 메시지를 작성하더라도 시스템이 이를 부드러운 표현으로 변환합니다. 예를 들어 상대방을 비난하는 표현을 입력할 경우 정중하게 이유를 묻는 공손한 문장으로 바뀌어 수신자에게 전송됩니다. 이러한 자동 스타일링 기능은 일상적인 소통뿐 아니라 비즈니스와 공적인 대화에서 발생할 수 있는 마찰을 줄이는 데 유용할 것으로 평가됩니다. 두로프는 자신 또한 이 기능을 개인적으로 적극 활용할 계획이라고 밝혔습니다. 특히 향후 프랑스 정부와 다시 소통해야 할 상황이 발생한다면 이 기능을 직접 사용하겠다고 덧붙이며 유쾌하게 발표를 마무리했습니다."
+    },
+    {
+      "title_en": "초중고 공부, 사회에서 쓸모 없다 (김하경 ZD벤처스 대표)",
+      "url": "https://www.youtube.com/shorts/97r030ae894",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i2.ytimg.com/vi/97r030ae894/hqhqdefault.jpg",
+      "title": "초중고 교육이 사회에서 쓸모없어지는 현실과 막대한 사회적 비용",
+      "summary_kr": "화자는 한국 사회가 어린 시절부터 사회에 나와 실질적인 쓸모가 없는 공부에 지나치게 많은 시간을 낭비해 왔다고 지적합니다. 입시 제도가 사람들에게 기회를 분배한다는 측면에서는 나름의 기능적인 시스템으로 작동했을 수 있습니다. 그러나 그것이 과연 개인과 사회를 위한 진정한 의미의 좋은 교육이었는지에 대해서는 깊은 의문을 제기합니다. 현실에서는 초중고 시절에 배운 내용이 대학 진학 후 실질적인 도움이 되지 않는다는 의견이 지배적입니다. 또한 대학 과정을 마치고 사회에 진출했을 때도 대학에서 배운 지식이 무용지물이 되는 현상이 반복됩니다. 이러한 괴리는 소수만의 경험이 아니며 대한민국 대다수 국민이 쳇바퀴 돌듯 똑같이 겪어 온 과정입니다. 대다수의 사회 구성원이 학창 시절에 쏟아부은 시간과 노력이 도움이 되지 않는다고 느끼는 현실에 주목해야 합니다. 많은 사람이 일관되게 배움의 무용성을 체감하고 있다면 이는 교육 시스템의 구조적 문제를 시사합니다. 결국 교육과 사회의 불일치로 인해 멈추지 않고 막대한 사회적 비용이 지속적으로 발생해 온 셈입니다. 화자는 전 국민이 이러한 비효율적인 교육 과정 속에서 소중한 시간과 사회적 자원을 낭비해 온 현실을 냉철하게 직시할 필요가 있음을 강조합니다."
+    },
+    {
+      "title_en": "코딩이란 단어 곧 사라질거 (텔레그램 창업자 파벨 두로프)",
+      "url": "https://www.youtube.com/shorts/4jPPvict1MM",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i1.ytimg.com/vi/4jPPvict1MM/hqhqdefault.jpg",
+      "title": "코딩이란 단어가 곧 사라질 이유: AI가 바꾸는 앱 개발의 미래",
+      "summary_kr": "텔레그램의 창립자 파벨 두로프는 과거 인터넷 서비스를 개발하는 과정이 매우 복잡하고 번거로웠다고 설명합니다. 예전에는 텔레그램 봇이나 미니 앱과 같은 단순한 서비스를 구축할 때도 수많은 기술적 장벽이 존재했습니다. 개발자는 자체 서버를 구축해야 했으며, 별도의 클라우드 저장 공간을 구매해야 했습니다. 또한 데이터베이스를 직접 설계하고 트래픽 증가에 맞춰 이를 확장하는 고된 관리 작업을 거쳐야 했습니다. 무엇보다 이러한 모든 과정을 수행하기 위해서는 전문적인 코딩 능력이 필수적이었습니다. 그러나 파벨 두로프는 이제 코딩이나 개발, 시스템 운영에 대한 지식이 전혀 필요 없는 시대가 도래했다고 강조합니다. 앞으로 애플리케이션을 만들 때 가장 어려운 일은 서비스의 이름을 짓는 과정에 불과할 것이라고 전망합니다. 이제 사용자는 독창적인 아이디어만 가지고 인공지능에게 만들고자 하는 결과물을 설명하기만 하면 됩니다. 게임이든 소셜 플랫폼이든 AI에 요청하는 것만으로 개발이 완료되며, 복잡한 절차 없이 즉시 배포할 수 있습니다. 결과적으로 개발자가 서버나 데이터베이스의 개념조차 알 필요가 없는 환경이 조성되었으며, 과거의 기술적 장벽들은 완전히 사라지게 되었습니다."
+    },
+    {
+      "title_en": "그래도 좋은 대학은 간다 (박도현 스튜디오 다시물결 공동창업자)",
+      "url": "https://www.youtube.com/shorts/Ce2Ac3B3akg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i4.ytimg.com/vi/Ce2Ac3B3akg/hqhqdefault.jpg",
+      "title": "교육과 평가 시스템의 혼란, 그리고 좋은 대학의 의미",
+      "summary_kr": "연세대학교 학생이자 스타트업 공동창업자인 박도현은 현대 교육 현장에서 발생하는 혼란의 근본적인 원인에 대해 고찰한다. 그는 교육 분야에서 갈등과 혼란이 지속되는 주된 이유가 교육에 필연적으로 수반되는 평가 체계 때문이라고 지적한다. 보편적 교육 체계 하에서 수능과 같은 평가는 개인의 역량을 측정하여 사회 시스템에 배치하는 역할을 수행해 왔다. 그러나 기존의 공고했던 평가 시스템이 흔들리면서 교육 시스템 전반이 연쇄적으로 불안정해지고 있다고 진단한다. 이로 인해 교육의 본질적인 정의와 본래 교육이 추구하고자 했던 궁극적인 목표마저 모호해지는 상황이다. 평가의 기준이 모호해짐에 따라 향후 어떠한 방식으로 평가해야 하며, 과연 누가 좋은 대학에 진학해야 하는가에 대한 의문이 지속되고 있다. 일각에서는 사회 변화에 따라 명문대에 진학하는 것의 의미가 점차 퇴색될 것이라는 전망도 제기된다. 하지만 발언자는 좋은 대학에 진학하는 가치 자체가 단순히 희미해지지는 않을 것이라는 입장을 밝힌다. 좋은 대학의 필요성이 사라진다기보다는 평가의 본질과 방향성에 대한 기준 정립이 더 시급한 문제라는 점을 시사한다. 결국 사회적 혼란을 최소화하기 위해서는 평가와 입시에 대한 명확하고 공정한 기준이 확립되어야 함을 강조한다."
+    },
+    {
+      "title_en": "폰중독은 설계된 거 ㄷㄷ (텔레그램 창업자 파벨 두로프)",
+      "url": "https://www.youtube.com/shorts/4AoG2gC-Zz0",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i1.ytimg.com/vi/4AoG2gC-Zz0/hqhqdefault.jpg",
+      "title": "스마트폰 중독을 막기 위한 텔레그램 피드의 설계 철학",
+      "summary_kr": "텔레그램의 창업자 파벨 두로프는 공식 발표 자리에서 텔레그램 피드가 추구하는 독창적인 설계 철학을 공개했습니다. 그는 텔레그램 피드가 기존의 다른 소셜 미디어처럼 사용자를 중독시키기 위해 만들어진 것이 아니라고 단언했습니다. 텔레그램 피드의 진정한 목적은 이용자들에게 유익한 정보를 전달하고 긍정적인 영감을 주어 삶을 향상시키는 데 있습니다. 만약 다른 플랫폼에 비해 몰입감이나 중독성이 덜하게 느껴진다면, 이는 의도적으로 그렇게 설계된 결과라고 설명했습니다. 두로프는 사용자들이 밤늦게까지 피드를 보느라 잠을 설치는 것을 원치 않는다고 강조했습니다. 만약 이용자가 텔레그램 피드에 갇혀 5시간 동안이나 머물고 있다면, 이는 고쳐야 할 버그에 해당한다고 언급했습니다. 대부분의 IT 기업과 달리 텔레그램은 이용자의 체류 시간이나 참여도를 무조건 극대화하려 하지 않습니다. 그는 만약 자신이 실리콘밸리 기업의 CEO였다면 이러한 방침 때문에 이사회에서 즉시 해고되었을 것이라고 말했습니다. 하지만 텔레그램은 결정을 통제하는 이사회가 없으며 실리콘밸리에 종속되어 있지도 않습니다. 또한 텔레그램은 페이스북과 같은 기존 거대 플랫폼이 아니기에 전혀 다른 방식으로 서비스를 운영할 수 있습니다. 결론적으로 텔레그램은 사용자의 관심과 시간을 빼앗는 중독성 중심의 비즈니스 모델을 거부하고 독자적인 길을 걷고 있습니다."
+    },
+    {
+      "title_en": "컴퓨터 없이 그걸 풀었어?",
+      "url": "https://www.youtube.com/shorts/Q-AGb21-EVg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i2.ytimg.com/vi/Q-AGb21-EVg/hqhqdefault.jpg",
+      "title": "AI 시대, 순수한 인간 지능은 서커스처럼 변할 것인가",
+      "summary_kr": "해당 영상에서는 인공지능(AI)과 컴퓨터 기술이 고도화되는 미래에 인간의 순수 지능이 어떤 위상을 갖게 될지에 대해 이야기를 나눕니다. 출연진은 도구의 도움 없이 오직 인간의 뇌로만 복잡한 문제를 해결하는 능력이 점차 실용적 가치를 잃어갈 수 있다고 분석합니다. 미래에는 AI 없이 순수 지능만을 발휘하는 행위가 일종의 서커스나 엔터테인먼트 쇼처럼 변모할 수 있다는 의견이 제시됩니다. 이는 100미터 세계 신기록을 세운 우사인 볼트를 보며 감탄하지만 일상에서 모든 사람이 그렇게 달릴 필요가 없는 것과 같은 이치입니다. 대중은 기계의 속도에 미치지 못하는 인간의 달리기 능력을 그 자체로 신기하게 감상하듯, 순수 지능 역시 일종의 묘기처럼 소비될 수 있습니다. 실제로 체스나 바둑과 같은 마인드 스포츠 분야에서는 이미 AI가 인간을 압도하면서 인간 간의 대국이 엔터테인먼트의 성격을 띠고 있습니다. 과거에는 고도화된 계산이나 기억 능력이 뛰어난 지능의 상징이었으나, 이제는 기계의 보조 없이 작업하는 것 자체가 비효율로 여겨집니다. 앞으로는 컴퓨터나 인공지능 없이 문제를 풀어냈다는 사실 자체가 대중에게 특별한 구경거리로 다가올 가능성이 큽니다. 결국 지능과 똑똑함에 대한 사회적 정의와 기준 역시 기술 혁신에 발맞추어 크게 재편되고 있습니다. 이 영상은 기술 중심 사회에서 인간 고유의 지적 능력이 예술이나 기예의 영역으로 이동할 수 있음을 흥미롭게 조명합니다."
+    },
+    {
+      "title_en": "서울대생이 사회생활 잘할까? (최장우 2026학년도 수능 만점자)",
+      "url": "https://www.youtube.com/shorts/LTZAtc_aYJM",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i1.ytimg.com/vi/LTZAtc_aYJM/hqhqdefault.jpg",
+      "title": "수능 만점자가 말하는 AI 시대에 진정으로 필요한 핵심 역량",
+      "summary_kr": "수능 만점을 기록한 서울대학교 재학생 화자는 수능 만점에 요구되는 역량과 실제 사회 발전에 기여하는 능력 사이에 상당한 간극이 존재한다고 지적합니다. 수능을 비롯한 기존의 대형 시험들은 이미 출제된 문제를 빠르고 정확하게 해결하는 능력에 초점을 맞추고 있습니다. 과거의 산업 구조에서는 소수의 리더가 발견한 문제를 다수의 인재가 해결하는 분업 형태가 일반적이었습니다. 이 때문에 주어진 문제를 훌륭하게 풀어내는 인재들이 높은 사회적 가치와 대우를 받는 것이 자연스러웠습니다. 그러나 현대에 이르러서는 상당수 영역의 문제 풀이를 인간보다 인공지능(AI)이 훨씬 빠르고 정확하게 수행하고 있습니다. 현재 학생들이 본격적으로 사회에 진출할 10년 뒤나 20년 뒤에는 인공지능의 역량이 지금보다 훨씬 더 정교해질 것입니다. 따라서 기계가 손쉽게 대체할 수 있는 문제 풀이 기술만으로는 미래 사회에서 경쟁력을 유지하기 어렵습니다. 화자는 단순히 주어진 문제를 푸는 차원을 넘어, 아무것도 없는 백지 상태에서 문제를 스스로 발견하고 정의하는 역량이 필수적이라고 강조합니다. 인공지능 시대의 인재는 정형화된 답을 찾는 존재가 아니라 새로운 질문을 던지고 문제를 발굴하는 능력을 갖추어야 합니다. 결국 미래 교육과 평가 방식 역시 이러한 문제 발견 및 정의 역량을 육성하는 방향으로 전환되어야 한다는 통찰을 제시합니다."
+    },
+    {
+      "title_en": "알면서도 못버리는 이유 (이민서 베인 컨설턴트 출신 인플루언서)",
+      "url": "https://www.youtube.com/shorts/67c49Jcbwto",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i3.ytimg.com/vi/67c49Jcbwto/hqhqdefault.jpg",
+      "title": "AI 시대에도 전통적인 전문직을 쉽게 포기하지 못하는 이유",
+      "summary_kr": "영상의 화자는 서울대학교 출신이자 전직 컨설턴트로서, 전통적으로 유망하다고 여겨진 전문직에 대한 자신의 견해를 밝힙니다. 화자는 회사를 퇴사했으나 주변 지인들의 상당수가 여전히 법조계나 컨설팅 등 전통적인 전문직에 종사하고 있다고 언급합니다. 조금만 시야를 돌리면 전혀 다른 새로운 영역과 기회가 존재하지만, 사람들은 지금까지 사회적으로 정답이라 여겨온 길을 쉽게 내려놓지 못합니다. 화자 본인의 경우 업무 적성이 맞지 않았고, 주니어 직급에 머무는 동안 빠르게 퇴사를 결정했다고 설명합니다. 특히 컨설팅을 비롯한 여러 분야의 하위 직급 업무는 이미 인공지능(AI)이 상당 부분 대체할 수 있는 영역이 되었습니다. 화자 역시 실무에서 AI를 적극적으로 활용했기에 현직자들 또한 이러한 기술적 변화를 명확히 인지하고 있을 것이라고 말합니다. 그렇다고 해서 해당 직업군 자체의 사회적 가치나 필요성이 완전히 사라졌다고 보기는 어렵습니다. 말단 직급이 수행할 수 있는 고유 업무는 줄어들었을지라도 현재는 기술이 산업에 적용되어 가는 과도기적인 시점입니다. 일반 대중의 인식 속에서도 인공지능이 전문직을 완전히 대체하기까지는 여전히 시간이 더 걸릴 것이라는 판단이 지배적입니다. 이러한 사회적 인식과 기술 발전의 괴리로 인해, 사람들은 여전히 전통적인 안정성과 지위를 보장하는 직업을 완전히 버리지 못하고 있습니다."
+    },
+    {
+      "title_en": "앞으로 최고 인재",
+      "url": "https://www.youtube.com/shorts/fLjgRf8A1T4",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i3.ytimg.com/vi/fLjgRf8A1T4/hqhqdefault.jpg",
+      "title": "앞으로 10년간 가장 각광받을 최고의 인재상",
+      "summary_kr": "본 영상에서는 패널들이 모여 향후 10년 동안 사회에서 가장 요구될 새로운 인재상에 대해 깊이 있는 대화를 나눕니다. 토론자 중 한 명은 지적인 유희를 즐기는 사람들에게 긍정적인 매력을 어필할 수 있는 사람이 미래의 새로운 인재상이 될 것이라는 의견을 제시합니다. 이에 대해 다른 패널은 한국지리 일타강사로 유명한 이기상 강사를 대표적인 예시로 언급합니다. 패널들은 그가 보여주는 역량이 지식과 오락성 사이에서 완벽한 균형을 이루고 있다고 평가합니다. 특히 적절한 수준의 깊이 있는 지식과 빠른 학습 능력을 동시에 갖추고 있다는 점이 강조됩니다. 여기에 더해 대중을 사로잡는 탁월한 유머 감각과 재미까지 겸비하고 있다는 점이 주요 강점으로 꼽힙니다. 토론자들은 이러한 다방면의 능력을 고루 갖춘 인물을 육각형 인재의 전형으로 바라봅니다. 단순히 전문 지식만 보유한 것보다 이를 대중에게 매력적으로 전달하는 역량이 더욱 중요해지고 있음을 시사합니다. 참여자들은 이러한 균형 잡힌 인재야말로 다가올 미래 사회를 이끌어갈 이상적인 인물상이라는 데 깊이 공감합니다. 영상은 전문성과 전달력, 대중성을 모두 갖춘 사람이 향후 강력한 경쟁력을 가질 것임을 강조하며 마무리됩니다."
+    },
+    {
+      "title_en": "철학을 해야하는 이유 (이민서 베인 컨설턴트 출신 인플루언서)",
+      "url": "https://www.youtube.com/shorts/MwKLchSRtBg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-19",
+      "image_url": "https://i2.ytimg.com/vi/MwKLchSRtBg/hqhqdefault.jpg",
+      "title": "AI 시대에도 우리가 철학을 직접 해야 하는 이유",
+      "summary_kr": "인공지능이 인간보다 뛰어난 철학적 논증 능력을 발휘하는 시대에도 인간이 직접 철학을 해야 하는 이유가 분명히 존재합니다. 화자는 대학에서 철학적 개념 자체를 암기한 것보다 깊이 있는 사유를 직접 실천해 볼 기회를 얻은 것이 가장 큰 자산이었다고 밝힙니다. 철학은 타인의 입장을 온전히 이해하고 소통할 수 있도록 돕는 인간 관계와 사고의 근간이 되는 학문입니다. 기술이 고도화된 AI 시대일수록 어떤 활동들은 인간이 주체적으로 직접 행할 때 비로소 고유한 의미가 발생합니다. 화자에게는 그러한 주체적인 행위의 중심이 바로 철학적 사고였습니다. 이는 예술 작품을 보고 오랫동안 생각에 잠기거나 음악을 들으며 감상하는 과정과 일맥상통합니다. 결과 중심의 AI 작업과 달리 이러한 사유의 과정은 인간 개개인이 오롯이 경험할 때 진정한 가치가 형성됩니다. 따라서 미래의 교육이 지향해야 할 방향은 지식의 주입이나 단순한 기술 습득에 머물러서는 안 됩니다. 스스로 사유하고 느끼며 얻는 충만한 즐거움과 긍정적인 경험들을 온전히 교육의 범주에 포함해야 합니다. 결국 AI 시대일수록 인간 고유의 감각과 깊이 있는 성찰을 기르는 인문학적 경험이 더욱 중요해진다고 강조합니다."
+    },
     {
       "title_en": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
