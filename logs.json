@@ -250617,5 +250617,582 @@
       "level": "INFO",
       "message": "데이터 저장 완료 (articles.json)"
     }
+  ],
+  "2026-12-20": [
+    {
+      "time": "01:13:45",
+      "level": "INFO",
+      "message": "=== 스크립트 시작 (날짜: 2026-12-20) ==="
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "지난 실행 실패 항목 2개 재시도 대기"
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "🔍 [B_ZCF YouTube] 유튜브 크롤링 중... (채널: UCWgXoKQ4rl7SY9UHuAwxvzQ)"
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/okSsyLgVLAQ 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/6BgJYFua-O8 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/XfdT7jwmnlk 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/7p0MKwXVnNU 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/05IhG9_LdPY 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/Y8GcbIPmzxs 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/iPNvsWp97Kg 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/8h6m0rYZZdQ 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/hTcQGdo1mAA 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/97r030ae894 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/4jPPvict1MM 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/Ce2Ac3B3akg 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/4AoG2gC-Zz0 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/Q-AGb21-EVg 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/LTZAtc_aYJM 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "🔍 [김지윤의 지식Play YouTube] 유튜브 크롤링 중... (채널: UCXql5C57vS4ogUt6CPEWWHA)"
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 7g9-jlDDV-M 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 Yrdh_oxgsO4 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 nEQf_dfdc3w 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 wnt5gycqn_Q 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 3h2zPF0hkHY 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/GIr254yvCGE 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 4kPO2LIlOnc 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 7wI4L6sh874 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 G7nx5qjBT7A 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/09OVZISnXI0 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 3Rh9THir2gA 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 0iwSgfzb01o 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 2UiyCATTff8 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 https://www.youtube.com/shorts/4QGwCQ0ua4g 로드됨."
+    },
+    {
+      "time": "01:13:46",
+      "level": "INFO",
+      "message": "    [i] 영상 DuFvLnm8RJM 로드됨."
+    },
+    {
+      "time": "01:13:47",
+      "level": "INFO",
+      "message": "크롤링 시작: MIT Tech Rev"
+    },
+    {
+      "time": "01:13:47",
+      "level": "INFO",
+      "message": "[MIT Tech Rev] 완료: 10개 기사 수집됨"
+    },
+    {
+      "time": "01:13:48",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature"
+    },
+    {
+      "time": "01:13:48",
+      "level": "INFO",
+      "message": "[Nature] 완료: 75개 기사 수집됨"
+    },
+    {
+      "time": "01:13:49",
+      "level": "INFO",
+      "message": "크롤링 시작: The Scientist"
+    },
+    {
+      "time": "01:13:49",
+      "level": "INFO",
+      "message": "[The Scientist] 완료: 100개 기사 수집됨"
+    },
+    {
+      "time": "01:13:50",
+      "level": "INFO",
+      "message": "크롤링 시작: Science"
+    },
+    {
+      "time": "01:13:50",
+      "level": "INFO",
+      "message": "[Science] 완료: 10개 기사 수집됨"
+    },
+    {
+      "time": "01:13:50",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature (News & Comment)"
+    },
+    {
+      "time": "01:13:51",
+      "level": "INFO",
+      "message": "[Nature (News & Comment)] 완료: 75개 기사 수집됨"
+    },
+    {
+      "time": "01:13:51",
+      "level": "INFO",
+      "message": "크롤링 시작: STAT News"
+    },
+    {
+      "time": "01:13:51",
+      "level": "INFO",
+      "message": "[STAT News] 완료: 20개 기사 수집됨"
+    },
+    {
+      "time": "01:13:52",
+      "level": "INFO",
+      "message": "크롤링 시작: Ars Technica"
+    },
+    {
+      "time": "01:13:52",
+      "level": "INFO",
+      "message": "[Ars Technica] 완료: 20개 기사 수집됨"
+    },
+    {
+      "time": "01:13:53",
+      "level": "INFO",
+      "message": "크롤링 시작: Wired"
+    },
+    {
+      "time": "01:13:53",
+      "level": "INFO",
+      "message": "[Wired] 완료: 20개 기사 수집됨"
+    },
+    {
+      "time": "01:13:53",
+      "level": "INFO",
+      "message": "크롤링 시작: Fierce Biotech"
+    },
+    {
+      "time": "01:13:53",
+      "level": "INFO",
+      "message": "[Fierce Biotech] 완료: 0개 기사 수집됨"
+    },
+    {
+      "time": "01:13:54",
+      "level": "INFO",
+      "message": "크롤링 시작: Endpoints News"
+    },
+    {
+      "time": "01:13:54",
+      "level": "INFO",
+      "message": "[Endpoints News] 완료: 24개 기사 수집됨"
+    },
+    {
+      "time": "01:13:55",
+      "level": "INFO",
+      "message": "크롤링 시작: BioPharmaDive"
+    },
+    {
+      "time": "01:13:55",
+      "level": "INFO",
+      "message": "[BioPharmaDive] 완료: 10개 기사 수집됨"
+    },
+    {
+      "time": "01:13:55",
+      "level": "INFO",
+      "message": "크롤링 시작: Clinical Trials Arena"
+    },
+    {
+      "time": "01:13:55",
+      "level": "INFO",
+      "message": "[Clinical Trials Arena] 완료: 10개 기사 수집됨"
+    },
+    {
+      "time": "01:13:56",
+      "level": "INFO",
+      "message": "크롤링 시작: The Transmitter"
+    },
+    {
+      "time": "01:13:56",
+      "level": "INFO",
+      "message": "[The Transmitter] 완료: 10개 기사 수집됨"
+    },
+    {
+      "time": "01:13:57",
+      "level": "INFO",
+      "message": "크롤링 시작: Science (Paper)"
+    },
+    {
+      "time": "01:13:57",
+      "level": "INFO",
+      "message": "[Science (Paper)] 완료: 42개 기사 수집됨"
+    },
+    {
+      "time": "01:13:57",
+      "level": "INFO",
+      "message": "크롤링 시작: Cell"
+    },
+    {
+      "time": "01:13:58",
+      "level": "INFO",
+      "message": "[Cell] 완료: 22개 기사 수집됨"
+    },
+    {
+      "time": "01:13:58",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature Neuroscience"
+    },
+    {
+      "time": "01:13:58",
+      "level": "INFO",
+      "message": "[Nature Neuroscience] 완료: 8개 기사 수집됨"
+    },
+    {
+      "time": "01:13:59",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature Medicine"
+    },
+    {
+      "time": "01:13:59",
+      "level": "INFO",
+      "message": "[Nature Medicine] 완료: 8개 기사 수집됨"
+    },
+    {
+      "time": "01:14:00",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature Drug Discovery"
+    },
+    {
+      "time": "01:14:00",
+      "level": "INFO",
+      "message": "[Nature Drug Discovery] 완료: 8개 기사 수집됨"
+    },
+    {
+      "time": "01:14:00",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature Biotechnology"
+    },
+    {
+      "time": "01:14:01",
+      "level": "INFO",
+      "message": "[Nature Biotechnology] 완료: 8개 기사 수집됨"
+    },
+    {
+      "time": "01:14:01",
+      "level": "INFO",
+      "message": "크롤링 시작: Nature (Paper)"
+    },
+    {
+      "time": "01:14:02",
+      "level": "INFO",
+      "message": "[Nature (Paper)] 완료: 75개 기사 수집됨"
+    },
+    {
+      "time": "01:14:03",
+      "level": "INFO",
+      "message": "크롤링 시작: NEJM"
+    },
+    {
+      "time": "01:14:03",
+      "level": "INFO",
+      "message": "[NEJM] 완료: 54개 기사 수집됨"
+    },
+    {
+      "time": "01:14:03",
+      "level": "INFO",
+      "message": "--- 텍스트 기사 처리 시작 (총 5개 -> 5개 블록으로 분할) ---"
+    },
+    {
+      "time": "01:14:03",
+      "level": "INFO",
+      "message": "📡 블록 1/5 처리 중 (기사 1개 포함)..."
+    },
+    {
+      "time": "01:14:03",
+      "level": "INFO",
+      "message": "  📤 [시도 1/5] 기사 1개 요약 요청 중..."
+    },
+    {
+      "time": "01:14:04",
+      "level": "INFO",
+      "message": "  📥 응답 수신 완료! 데이터 해석 중..."
+    },
+    {
+      "time": "01:14:04",
+      "level": "INFO",
+      "message": "  ✅ 배치 처리 완료! (1개 기사 요약됨)"
+    },
+    {
+      "time": "01:14:05",
+      "level": "INFO",
+      "message": "⏳ 다음 블록 처리를 위해 200초 대기합니다..."
+    },
+    {
+      "time": "01:17:25",
+      "level": "INFO",
+      "message": "📡 블록 2/5 처리 중 (기사 1개 포함)..."
+    },
+    {
+      "time": "01:17:25",
+      "level": "INFO",
+      "message": "  📤 [시도 1/5] 기사 1개 요약 요청 중..."
+    },
+    {
+      "time": "01:17:27",
+      "level": "INFO",
+      "message": "  📥 응답 수신 완료! 데이터 해석 중..."
+    },
+    {
+      "time": "01:17:27",
+      "level": "INFO",
+      "message": "  ✅ 배치 처리 완료! (1개 기사 요약됨)"
+    },
+    {
+      "time": "01:17:27",
+      "level": "INFO",
+      "message": "⏳ 다음 블록 처리를 위해 200초 대기합니다..."
+    },
+    {
+      "time": "01:20:47",
+      "level": "INFO",
+      "message": "📡 블록 3/5 처리 중 (기사 1개 포함)..."
+    },
+    {
+      "time": "01:20:47",
+      "level": "INFO",
+      "message": "  📤 [시도 1/5] 기사 1개 요약 요청 중..."
+    },
+    {
+      "time": "01:20:49",
+      "level": "INFO",
+      "message": "  📥 응답 수신 완료! 데이터 해석 중..."
+    },
+    {
+      "time": "01:20:49",
+      "level": "INFO",
+      "message": "  ✅ 배치 처리 완료! (1개 기사 요약됨)"
+    },
+    {
+      "time": "01:20:49",
+      "level": "INFO",
+      "message": "⏳ 다음 블록 처리를 위해 200초 대기합니다..."
+    },
+    {
+      "time": "01:24:09",
+      "level": "INFO",
+      "message": "📡 블록 4/5 처리 중 (기사 1개 포함)..."
+    },
+    {
+      "time": "01:24:09",
+      "level": "INFO",
+      "message": "  📤 [시도 1/5] 기사 1개 요약 요청 중..."
+    },
+    {
+      "time": "01:24:10",
+      "level": "INFO",
+      "message": "  📥 응답 수신 완료! 데이터 해석 중..."
+    },
+    {
+      "time": "01:24:10",
+      "level": "INFO",
+      "message": "  ✅ 배치 처리 완료! (1개 기사 요약됨)"
+    },
+    {
+      "time": "01:24:11",
+      "level": "INFO",
+      "message": "⏳ 다음 블록 처리를 위해 200초 대기합니다..."
+    },
+    {
+      "time": "01:27:31",
+      "level": "INFO",
+      "message": "📡 블록 5/5 처리 중 (기사 1개 포함)..."
+    },
+    {
+      "time": "01:27:31",
+      "level": "INFO",
+      "message": "  📤 [시도 1/5] 기사 1개 요약 요청 중..."
+    },
+    {
+      "time": "01:27:32",
+      "level": "INFO",
+      "message": "  📥 응답 수신 완료! 데이터 해석 중..."
+    },
+    {
+      "time": "01:27:32",
+      "level": "INFO",
+      "message": "  ✅ 배치 처리 완료! (1개 기사 요약됨)"
+    },
+    {
+      "time": "01:27:32",
+      "level": "INFO",
+      "message": "--- 유튜브 영상 처리 시작 (11건) ---"
+    },
+    {
+      "time": "01:27:38",
+      "level": "WARNING",
+      "message": "  [API] 영상 정보를 찾을 수 없음: LFlk6VJOR9Q"
+    },
+    {
+      "time": "01:45:29",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 인간이 인공지능(AI)에게 지배당하지..."
+    },
+    {
+      "time": "01:47:31",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 고등학생에게 창업가 정신을 요구하는 ..."
+    },
+    {
+      "time": "01:48:38",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 인공지능 시대에 미학과가 주목받게 되..."
+    },
+    {
+      "time": "01:49:56",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 한국 교육 방식이 지닌 강점과 가치..."
+    },
+    {
+      "time": "01:51:05",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 창의성의 본질과 지식 학습의 중요성:..."
+    },
+    {
+      "time": "01:52:11",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 텔레그램, 언어 장벽을 허무는 실시간..."
+    },
+    {
+      "time": "01:57:15",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 텔레그램, 음성 명령만으로 앱 제어 ..."
+    },
+    {
+      "time": "02:02:34",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 인간이 침팬지를 이긴 비결과 AI 시..."
+    },
+    {
+      "time": "02:02:40",
+      "level": "INFO",
+      "message": "  🆗 통과: 23분 - 왜 전 세계가 미국 건국 이..."
+    },
+    {
+      "time": "02:06:27",
+      "level": "INFO",
+      "message": "  [AI] ✅ 완료: 뮤지컬 <해밀턴> 주역 제이슨 애로우..."
+    },
+    {
+      "time": "02:06:28",
+      "level": "INFO",
+      "message": "최종 결과: 성공 14건, 실패/보류 2건"
+    },
+    {
+      "time": "02:06:28",
+      "level": "INFO",
+      "message": "데이터 저장 완료 (articles.json)"
+    }
   ]
 }
