@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 02:06:28",
+  "last_updated": "2026-12-21 02:29:12",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,206 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "Top Neuroscience Stories of 2026",
+      "url": "https://www.the-scientist.com/top-neuroscience-stories-of-2026-75390",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57619/copy-of-microglia-c-siegert-group-ista-copy-t.jpg",
+      "title": "2026년 주요 신경과학 연구 조명",
+      "summary_kr": "광유전학적으로 제어되는 뉴런부터 장-뇌 축 관련 혁신 연구, 그리고 촉각을 되찾은 마비 환자에 이르기까지 올해 가장 주목받은 신경과학 기사들을 되돌아본다."
+    },
+    {
+      "title_en": "Postdoc Portrait: Anas Ansari Designs Drug Candidates",
+      "url": "https://www.the-scientist.com/postdoc-portrait-anas-ansari-designs-drug-candidates-75402",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57679/anas-ansari-800-x-5604-t.jpg",
+      "title": "박사후연구원 아나스 안사리, 치료제 후보물질 설계",
+      "summary_kr": "이 박사후연구원은 합성 및 의약화학을 활용해 신경퇴행성 질환의 발병 기전을 표적하는 뇌 투과성 저분자 화합물을 설계하고 있다."
+    },
+    {
+      "title_en": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+      "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-645x645.jpg",
+      "title": "미국 의회, 주요 보건 패키지 통과 및 보건복지부 지명자 인준",
+      "summary_kr": "미국 상원이 일요일 이른 아침 대규모 보건 의료 정책 패키지를 통과시키고 도널드 트럼프 대통령의 보건 분야 지명자 여러 명을 인준했다."
+    },
+    {
+      "title_en": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-500x500.jpg",
+      "title": "2026년의 유례없는 폭염과 폭풍을 이끈 요인들: 엘니뇨만이 전부는 아니다",
+      "summary_kr": "전 세계 월평균 지표 기온이 산업화 이전 대비 섭씨 2도 이상 상승했다."
+    },
+    {
+      "title_en": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
+      "title": "미국의 가축 배설물 관리 문제와 의회의 규제 완화",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+      "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": null,
+      "title": "입센, 코렐리아와 최대 8억 8천만 달러 규모의 혈액암 치료제 도입 계약 체결",
+      "summary_kr": "프랑스 제약사 입센(Ipsen)이 코렐리아(Corellia)로부터 혈액암 치료용 항체-약물 접합체(ADC, antibody-drug conjugate)를 라이선스하기 위해 최대 8억 8천만 달러를 투입하기로 했다. 이번 계약은 최근 몇 년간 이 분야에 대한 입센의 세 번째 투자이다. 입센은 향후 개발 과정에서 관련 책임을 맡을 예정이다."
+    },
+    {
+      "title_en": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
+      "url": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": null,
+      "title": "중국 바이오 기업 이노벤트, 푸헤 바이오파마 2억 2,400만 달러에 인수",
+      "summary_kr": "중국 바이오 산업을 글로벌 무대로 이끄는 주요 기업 중 하나인 이노벤트 바이올로직스(Innovent Biologics)가 자국의 소규모 신약 발굴 스타트업인 푸헤 바이오파마(Puhe Biopharma)를 약 15억 위안, 우리 돈으로 약 2억 2,400만 달러 규모에 인수합니다."
+    },
+    {
+      "title_en": "The sickle cell disease market awakens to reach $2.8bn by 2032",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/sickle-cell-disease-market-2032/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-21",
+      "image_url": null,
+      "title": "낫세포병 시장, 2032년까지 28억 달러 규모로 성장 전망",
+      "summary_kr": "올해 미국혈액학회(American Society of Hematology, ASH) 연례 학술대회에서 낫세포병(SCD, sickle cell disease) 치료 분야의 발전상이 조명된 가운데 관련 시장이 2032년까지 28억 달러 규모에 이를 것으로 전망됩니다."
+    },
+    {
+      "title_en": "Anne Churchland",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/anne-churchland/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525_Churchland.png",
+      "title": "앤 처칠랜드의 영감을 준 신경과학 연구와 과정",
+      "summary_kr": "마리오 디포파(Mario Dipoppa)와 다리오 링가크(Dario Ringach)의 사전 인쇄본 논문과 신경픽셀(Neuropixels)을 다룬 고급 신경과학 과정이 영감을 제공했다."
+    },
+    {
+      "title_en": "Lucina Q. Uddin",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/lucina-q-uddin/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/11/cropped-525_Uddin.png",
+      "title": "루시나 큐. 우딘과 청소년 뇌 발달 인지 연구",
+      "summary_kr": "2026년은 기념비적인 청소년 뇌 인지 발달 연구(Adolescent Brain Cognitive Development Study)가 시행된 지 10년이 되는 해이다."
+    },
+    {
+      "title_en": "Linden Parkes",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/linden-parkes/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-parkes.png",
+      "title": "뇌의 연결성에 대한 기존 통념에 반박하는 연구",
+      "summary_kr": "케이슨 파카(Kayson Fahkar)와 던컨 애스틀(Duncan Astle)의 논문은 뇌가 장거리 연결과 빠른 통신 사이의 균형을 맞추기 위해 최적으로 배선되어 있다는 기존의 통념에 도전한다."
+    },
+    {
+      "title_en": "Bradley Roberts",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/bradley-roberts/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-roberts.png",
+      "title": "신경과학의 복잡한 행동 이해를 둘러싼 논쟁을 촉발한 디지털 스핑크스 프리프린트",
+      "summary_kr": "빙 웬 브런튼(Bing Wen Brunton)과 존 터칠(John Tuthill)의 디지털 스핑크스 프리프린트는 신경과학에서 복잡한 행동을 이해하는 방법에 대한 논쟁을 불러일으킨다."
+    },
+    {
+      "title_en": "Melissa Cooper",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/melissa-cooper/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-cooper.png",
+      "title": "멜리사 쿠퍼",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The Transmitter’s top news of 2026",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-top-news-of-2026/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/04/525-LNM-rebuttal.png",
+      "title": "2026년 더 트랜스미터 주요 뉴스",
+      "summary_kr": "신경영상 및 인공지능(AI)에 대한 논쟁부터 비인간 영장류 연구에 대한 지원 감소에 이르기까지, 올해 가장 영향력 있는 신경과학 뉴스를 되돌아봅니다."
+    },
+    {
+      "title_en": "Ashley Juavinett",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/ashley-juavinett/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-juavinett.png",
+      "title": "애슐리 주비네트",
+      "summary_kr": "앨런 연구소(Allen Institute)의 프로그래밍 교육 과정이 학부 신경과학 교육자들에게 차세대 신경과학자를 양성하는 데 필요한 기술을 교육했다."
+    },
+    {
+      "title_en": "Anna Schroeder",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/anna-schroeder/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525_Schroeder.png",
+      "title": "안나 슈뢰더",
+      "summary_kr": "FENS 영 PI 심포지엄에서 진행된 토마스 라이언(Tomás Ryan)의 과학과 정치에 관한 기조연설은 큰 영감을 주었다."
+    },
+    {
+      "title_en": "The Transmitter’s favorite essays of 2026",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-favorite-essays-of-2026/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/05/cropped-Waves-ripples-Chini-525.png",
+      "title": "2026년 더 랜스미터가 주목한 최고의 과학 에세이",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Annabelle Singer",
+      "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/annabelle-singer/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-21",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-singer.png",
+      "title": "아나벨 싱어",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "제도가 세상을 못따라가 (박도현 스튜디오 다시물결 공동창업자)",
+      "url": "https://www.youtube.com/shorts/HjZUtIaQr90",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-21",
+      "image_url": "https://i1.ytimg.com/vi/HjZUtIaQr90/hqhqdefault.jpg",
+      "title": "빠르게 변화하는 세상과 이를 따라가지 못하는 교육 제도의 속도",
+      "summary_kr": "인공지능(AI) 기술이 대중화된 지 채 5년도 되지 않았지만 기술은 눈부신 속도로 발전하고 있습니다. 그러나 이러한 기술적 변화에 비해 사회적 제도와 정책이 변화를 따라가는 속도는 매우 느린 편입니다. 영상의 화자는 교육 분야의 대학수학능력시험 개편 과정을 대표적인 사례로 언급합니다. 당장 내년부터 변경되는 수능 제도는 실질적으로 5년 전에 개정된 교육과정이 이제야 반영된 결과입니다. 더욱이 지금 시점에서 교육과정을 다시 수정하더라도 실제 입시에 반영되기까지는 또다시 5년이라는 긴 시간이 소요됩니다. 기술의 발전 속도와 제도의 반영 주기 사이에 존재하는 이러한 시차로 인해 약 5년 동안의 공백이 발생하게 됩니다. 이에 따라 생성형 AI를 활용한 부정행위 등을 현행 제도로 어떻게 통제하고 대처할 것인지에 대한 우려가 지속적으로 제기되고 있습니다. 하지만 단순히 부정행위를 막는 임시방편을 논하기보다는 제도 자체의 변화 주기를 근본적으로 단축해야 한다는 지적입니다. 급변하는 환경에 발맞추어 제도 개편 주기가 1~2년 단위로 대폭 줄어들어야만 기술과 사회의 격차를 좁힐 수 있습니다. 결론적으로 인공지능 시대에 걸맞은 민첩하고 유연한 제도적 혁신과 대응 체계의 마련이 시급히 요구됩니다."
+    },
+    {
+      "title_en": "수학 문제 왜 잘 풀어야 해? (박도현 스튜디오 다시물결 공동창업자)",
+      "url": "https://www.youtube.com/shorts/m6uWhlQSyZs",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-21",
+      "image_url": "https://i2.ytimg.com/vi/m6uWhlQSyZs/hqhqdefault.jpg",
+      "title": "수학 문제를 잘 풀어야 하는 근본적인 이유에 대한 고민",
+      "summary_kr": "화자는 우리나라의 교육 제도와 수능 시험이 많은 고민과 공정성을 위한 노력 끝에 만들어진 좋은 시스템이라고 평가합니다. 어떤 시험이나 평가 시스템이든 완벽할 수는 없으며 한계와 문제점이 존재할 수밖에 없다고 말합니다. 그러나 단순히 수능의 공정성을 어떻게 유지할 것인가에 대한 논의를 넘어 더 본질적인 질문이 필요하다고 지적합니다. 수능 점수를 통해 좋은 학벌을 얻는 것이 목적이라면, 그 학벌이 지니는 진정한 가치가 무엇인지 되돌아보아야 한다고 강조합니다. 공부를 통해 얻을 수 있다고 믿어온 것들의 본질적 의미와 가치에 대해 깊이 있게 탐구해야 합니다. 특히 인공지능(AI) 기술이 급격히 발전함에 따라 공부의 의미에 대한 근본적인 질문이 달라지고 있다고 설명합니다. 왜 공부를 해야 하며, 왜 수학 문제를 잘 풀어야 하는가와 같은 본질적인 고민이 필요한 시점입니다. 하지만 현재 사회에서는 이러한 교육의 근본적 가치와 목표에 대한 심도 있는 논의가 부족하다고 아쉬움을 표합니다. 화자는 기술 발전 시대에 맞춰 기존의 교육관과 학벌 중심의 사고를 재정의하는 담론이 활발해져야 한다고 생각합니다. 결론적으로 문제 풀이 위주의 학습을 넘어서 공부의 본래 목적과 의미를 되새겨보는 논의가 절실함을 전합니다."
+    },
     {
       "title_en": "100 Years of Attenborough: a festive song by <i>Nature</i>",
       "url": "https://www.nature.com/articles/d41586-026-04164-y",
