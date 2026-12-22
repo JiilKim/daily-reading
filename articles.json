@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 02:29:12",
+  "last_updated": "2026-12-22 02:44:51",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -18,9 +18,636 @@
       "category": "Video",
       "date": "2026-11-02",
       "image_url": "https://i4.ytimg.com/vi/WZOrwyK5Nmc/hqhqdefault.jpg"
+    },
+    {
+      "title_en": "Why biologists sense an AI reckoning ahead",
+      "description_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "description_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "The six worst technologies of 2026",
+      "description_en": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+      "description_en": "Nature, Published online: 21 December 2026;doi:10.1038/s41586-026-11555-8Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+      "url": "https://www.nature.com/articles/s41586-026-11555-8",
+      "source": "Nature",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "description_en": "Nature, Published online: 21 December 2026;doi:10.1038/d41586-026-04166-wA scientific year in review, carol-style.",
+      "url": "https://www.nature.com/articles/d41586-026-04166-w",
+      "source": "Nature",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "US NSF pushes for fast-track PhDs for science students",
+      "description_en": "Nature, Published online: 21 December 2026;doi:10.1038/d41586-026-04133-5The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
+      "url": "https://www.nature.com/articles/d41586-026-04133-5",
+      "source": "Nature",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "How to spot the career wins sitting in your inbox",
+      "description_en": "Nature, Published online: 21 December 2026;doi:10.1038/d41586-026-03968-2Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
+      "url": "https://www.nature.com/articles/d41586-026-03968-2",
+      "source": "Nature",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
+    },
+    {
+      "title_en": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+      "description_en": "Hannah Neprash, a health economist, on why the challenge facing health insurers: deciding how much to pay for clinical AI.",
+      "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/74A1882-645x645.jpg"
+    },
+    {
+      "title_en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+      "description_en": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA",
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2231037039-645x645.jpeg"
+    },
+    {
+      "title_en": "We may have spotted a cluster of the Universe's first stars",
+      "description_en": "The earliest stars were built with little beyond hydrogen and helium.",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-500x500-1797870479.jpeg"
+    },
+    {
+      "title_en": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+      "description_en": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+      "url": "https://www.wired.com/story/winter-solstice/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg"
+    },
+    {
+      "title_en": "Why People Hate Data Centers This Time Around",
+      "description_en": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg"
+    },
+    {
+      "title_en": "FDA drafts guidance on statistical methods for pediatric drug work",
+      "description_en": "The FDA released draft guidance Monday on how drugmakers can use certain statistical methods to extrapolate information from adult trials to aid in pediatric drug development.\n\n It’s the latest in a ...",
+      "url": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null
     }
   ],
   "articles": [
+    {
+      "title_en": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "url": "https://www.nature.com/articles/s41586-026-11551-y",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "저자 정정: 자율형 의료 인공지능 에이전트를 향하여",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "url": "https://www.nature.com/articles/d41586-026-04045-4",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "인공일반지능의 도래와 민주적 개혁을 통한 통제 필요성",
+      "summary_kr": "인공지능(AI)이 사회에 미치는 영향이 우려를 낳고 있지만, 기술은 시민들이 집단적 결정을 내릴 수 있는 새로운 길을 열어줄 수도 있습니다."
+    },
+    {
+      "title_en": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+      "url": "https://www.nature.com/articles/d41586-026-04177-7",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "앤스로픽의 생물학적 가설 협력 제안에 대한 검증",
+      "summary_kr": "앤스로픽(Anthropic)사는 해당 이니셔티브의 초기 연구 결과 중 일부와 관련된 특허 출원을 이미 완료했습니다."
+    },
+    {
+      "title_en": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "url": "https://www.nature.com/articles/d41586-026-03477-2",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "미생물 머그샷: 만화 그리기가 과학 소통에 대해 가르쳐준 것",
+      "summary_kr": "마르타 투페(Marta Tufet)는 글로벌 보건 분야에서의 수십 년간 경험을 활용해 바이럴 히트를 기록한 일러스트레이션을 제작했습니다."
+    },
+    {
+      "title_en": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+      "url": "https://www.nature.com/articles/d41586-026-04135-3",
+      "source": "Nature (Paper)",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "중국의 유전자 가디언십 사망 사건으로 드러난 윤리 거버넌스의 허점",
+      "summary_kr": "세포 및 유전자 치료 임상시험에 참여하는 이들, 특히 어린이는 더 나은 보호가 필요합니다."
+    },
+    {
+      "title_en": "Top Cancer Stories of 2026",
+      "url": "https://www.the-scientist.com/top-cancer-stories-of-2026-75400",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57674/dog-mrna-cancer-vaccine-t.jpg",
+      "title": "2026년 주요 암 관련 뉴스",
+      "summary_kr": "문신과 암 위험부터 3상 췌장암 임상시험 이점에 이르기까지, 한 해를 정의한 주요 종양학 뉴스들을 살펴봅니다."
+    },
+    {
+      "title_en": "Postdoc Portrait: Jessica Nunes Investigates Blood Stem Cell Biology",
+      "url": "https://www.the-scientist.com/postdoc-portrait-jessica-nunes-investigates-blood-stem-cell-biology-75403",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57683/jessica-nunes-800-x-5605-t.jpg",
+      "title": "박사후연구원 초상: 조혈모세포 생물학을 연구하는 제시카 누네스",
+      "summary_kr": "이 박사후연구원은 조혈모세포의 비대칭 분열과 소기관 상속을 연구하여 악성 세포가 정상적인 통제를 회복하는 방식을 밝혀냅니다."
+    },
+    {
+      "title_en": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+      "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "뇌 스캔을 통한 유아의 중증 자폐증 예측 가능성",
+      "summary_kr": "심각한 언어 및 인지 장애 위험이 있는 아동은 생후 1세라는 이른 시기에 뇌 구조적 차이를 보일 수 있다."
+    },
+    {
+      "title_en": "Security camera captures quake splitting the earth",
+      "url": "https://www.science.org/content/article/security-camera-captures-quake-splitting-earth",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "보안 카메라에 포착된 지진의 땅 갈라짐 현상",
+      "summary_kr": "전례 없는 영상 자료가 이번 여름 일본을 강타한 대지진의 이면에 있는 지구물리학적 원인을 밝히는 데 도움을 주고 있다."
+    },
+    {
+      "title_en": "Move over, oysters: Nautiluses can make pearls, too",
+      "url": "https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "굴을 넘어 앵무조개도 진주를 생성할 수 있다",
+      "summary_kr": "범죄 수사 기법을 통해 세계에서 유일하게 껍데기를 가진 두족류가 진주를 만들 수 있다는 오랜 소문이 사실로 확인되었다."
+    },
+    {
+      "title_en": "Judge restores energy grants to University of California after finding termination was politically motivated",
+      "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "법원, 정치적 동기에 따른 계약 해지로 판단하여 캘리포니아대에 에너지 연구비 복원",
+      "summary_kr": "법원은 트럼프 행정부가 청색 주(blue state) 과학자들만을 처벌함으로써 미국 헌법을 위반했다고 판시했다."
+    },
+    {
+      "title_en": "Sjögren’s disease, a poorly understood autoimmune condition, gets its first treatment",
+      "url": "https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "잘 알려지지 않은 자가면역질환인 쇼그렌 증후군, 첫 치료제 등장",
+      "summary_kr": "단일클론항체(monoclonal antibody)가 임상시험에서 효과적인 것으로 입증되었으나, 다면적인 성격을 지닌 이 질환을 정의하고 진단하는 데는 여전히 과제가 남아 있다."
+    },
+    {
+      "title_en": "NIH launches first long Covid drug trial for young people",
+      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_1454-2-645x645.jpg",
+      "title": "NIH, 청소년 대상 최초의 롱 코비드 치료제 임상시험 착수",
+      "summary_kr": "롱 코비드 환자들이 수년간 더 많은 임상시험을 요구해 온 가운데, 이번 연구는 중독 치료제가 염증을 줄여 피로를 감소시킬 것이라는 기대를 바탕으로 진행된다."
+    },
+    {
+      "title_en": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
+      "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/20261119-SNJulie-136-645x645.jpg",
+      "title": "고용주들의 타협과 휴마나의 나비헬스 관계 단절",
+      "summary_kr": "직장 건강보험의 한계를 검토하며, 휴마나(Humana)가 나비헬스(NaviHealth)와의 파트너십을 종료했다."
+    },
+    {
+      "title_en": "STAT+: FDA raises concerns about bias with Praxis trial",
+      "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2023/02/AP22353823659091-645x645.jpg",
+      "title": "미국 FDA, 프락시스 뇌전증 치료제 임상시험의 편향 우려 제기",
+      "summary_kr": "미국 식품의약국(FDA)은 프락시스 프리시전 메디신스(Praxis Precision Medicines)의 뇌전증(epilepsy) 치료제 허가를 거부했으며, 거부 사유가 담긴 완전응답서(complete response letter)를 공개했습니다."
+    },
+    {
+      "title_en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+      "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2020/01/MERS-virus-CDC-e1797864154454-645x645.jpg",
+      "title": "중국에서 신종 코로나바이러스인 MERS 확진 사례 확인되며 확산 우려 제기",
+      "summary_kr": "중국 보건 당국은 북서부 도시 우루무치에서 흔치 않은 MERS 감염 사례 3건을 확인했으며, 바이러스가 해당 지역에 유입된 경로에 대한 의문이 제기되고 있습니다."
+    },
+    {
+      "title_en": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-645x645.jpg",
+      "title": "미국 FDA, 임상시험 가속화 방안 발표 및 시범사업 참여 기업 선정",
+      "summary_kr": "미국 식품의약국(FDA)은 임상시험을 가속화하기 위한 제안 규칙을 발표하고, 소요 기간 단축을 목표로 하는 시범 프로그램에 참여할 9개 기업을 발표했습니다."
+    },
+    {
+      "title_en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_576976527-645x645.jpeg",
+      "title": "의학 교육에서 다양성과 형평성 지지 필요성 제기",
+      "summary_kr": "의학계의 다양성, 형평성, 포용성을 둘러싼 논쟁에서 상식적인 아이디어가 빠져 있다는 지적이 제기되며, 자선 단체와 기관 펀드들이 다양성과 형평성에 기반한 의학 교육을 지원해야 한다는 의견이 나왔습니다."
+    },
+    {
+      "title_en": "Opinion: Incarcerated people should have the right to die",
+      "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AP091222131574-645x645.jpg",
+      "title": "수감자에게도 존엄한 임종을 맞이할 권리가 필요하다는 의견",
+      "summary_kr": "교도소 내에서 생존하는 것보다 교도소에서 사망하는 것이 더 어렵다며 수감자에게도 존엄한 임종을 맞이할 권리가 주어져야 한다는 주장이 제기되었습니다."
+    },
+    {
+      "title_en": "STAT+: 3 psychedelics issues to watch in 2027",
+      "url": "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/psychedelics-3towatch-645x645.jpg",
+      "title": "2027년 주목해야 할 사이키델릭 관련 주요 쟁점들",
+      "summary_kr": "내년은 사이키델릭 분야의 중요한 전환점이 될 것으로 예상되는 가운데, 앞으로 주목해야 할 주요 쟁점들이 다뤄졌습니다."
+    },
+    {
+      "title_en": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
+      "url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/LL-6553-645x645.jpg",
+      "title": "알츠하이머 예방을 내세운 뇌 건강 사업의 과장 광고 우려",
+      "summary_kr": "알츠하이머병 발병을 막으려는 사람들을 대상으로 뇌 건강 사업이 활성화되고 있지만, 일부 전문가들은 기업들이 과장된 주장을 내세워 사람들을 이용하고 있다고 우려하고 있습니다."
+    },
+    {
+      "title_en": "GSK stops new enrollment of key ADC to probe sepsis concern",
+      "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "GSK, 패혈증 사망 우려 조사 위해 항체약물접합체 신규 환자 등록 중단",
+      "summary_kr": "GSK는 치명적인 패혈증(sepsis) 사례와 관련된 안전성 우려를 조사하기 위해, 한소제약(Hansoh)으로부터 도입한 항체약물접합체(ADC)를 평가하는 모든 임상시험의 신규 환자 등록을 일시 중단한다고 밝혔다. 회사 대변인은 월요일 엔드포인트 뉴스(Endpoints News)와의 성명을 통해 이같이 전했다."
+    },
+    {
+      "title_en": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
+      "url": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "독일의 의약품 환급 개편안을 두고 제약사들의 투자 계획 엇갈려",
+      "summary_kr": "독일 정부의 의약품 환급(reimburse) 계획에 대해 제약사들의 반응이 엇갈리면서 일부 기업은 투자를 계속 중단하고 있는 반면 다른 기업들은 새로운 투자 계획을 발표하고 있다. 일라이 릴리(Eli Lilly)와 로슈(Roche) 등이 이에 영향을 받는 주요 기업에 포함된다."
+    },
+    {
+      "title_en": "Artios Pharma, Diagonal Therapeutics file for IPOs to kick off 2027 listings",
+      "url": "https://endpoints.news/artios-pharma-diagonal-therapeutics-file-for-ipos-to-kick-off-2027-listings/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "아티오스 파마와 다이아고날 테라퓨틱스, 2027년 상장 목표로 IPO 신청",
+      "summary_kr": "2027년 기업공개(IPO)를 추진하는 최초의 바이오기업으로 DNA 손상 반응(DNA damage response) 연구 기업과 혈관 질환 스타트업이 참여할 것으로 보인다. 아티오스 파마(Artios Pharma)와 다이아고날 테라퓨틱스(Diagonal Therapeutics)가 상장을 위한 절차를 밟고 있다."
+    },
+    {
+      "title_en": "Amgen leans heavily into siRNAs with major Soufflé deal",
+      "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "암젠, 수플레 테라퓨틱스와의 대규모 계약으로 siRNA 치료제 분야에 대거 투자",
+      "summary_kr": "암젠(Amgen)은 수플레 테라퓨틱스(Soufflé Therapeutics)와 광범위한 협력을 체결하며 siRNA 치료제(siRNA medicines) 분야에 대규모 투자를 단행했다. 이번 협력에는 최대 71억 달러의 잠재적 지급금이 포함된다."
+    },
+    {
+      "title_en": "AstraZeneca ends Silence partnership; Cure Ventures' second fund",
+      "url": "https://endpoints.news/astrazeneca-ends-silence-partnership-cure-ventures-second-fund/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "아스트라제네카, 사일런스 테라퓨틱스와의 파트너십 종료",
+      "summary_kr": "영국의 제약 거물 아스트라제네카(AstraZeneca)가 사일런스 테라퓨틱스(Silence Therapeutics)와의 siRNA 파트너십을 종료한다. 이와 함께 큐어 벤처스(Cure Ventures)의 두 번째 펀드 조성 및 여러 바이오 기업들에 대한 소식이 함께 전해졌다."
+    },
+    {
+      "title_en": "Congress passes year-end healthcare bill benefiting biosimilars and generics",
+      "url": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "미국 의회, 바이오시밀러와 제네릭 지원 강화하는 연말 보건의료 법안 통과",
+      "summary_kr": "미국 상원은 일요일 제네릭 의약품(generic drug) 승인에 대한 보호를 강화하고 시장에 진입하는 바이오시밀러(biosimilar)의 임상 평가 요건을 완화하는 포괄적인 보건의료 패키지 법안을 통과시켰다. 이번 입법은 관련 업계에 환영을 받고 있다."
+    },
+    {
+      "title_en": "AbbVie expands its obesity pipeline with a $150M upfront deal in China",
+      "url": "https://endpoints.news/abbvie-expands-its-obesity-pipeline-with-a-150m-upfront-deal-in-china/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "애브비, 중국 제약사와 1억 5000만 달러 규모 GLP-1/GIP 이중 작용제 계약으로 비만 파이프라인 확장",
+      "summary_kr": "애브비(AbbVie)는 웁라(Gubra)와의 협력 이후 약 2년 만에 체중 감량 분야로 영역을 넓히고 있습니다. 시카고 지역의 이 대형 제약사는 중국의 신약 개발사로부터 임상 3상 단계의 GLP-1/GIP 이중 작용제 라이선스를 확보했습니다."
+    },
+    {
+      "title_en": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
+      "url": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "루알리스, ALS 핵심 임상 준비 위해 8600만 달러 시리즈 C 투자 유치",
+      "summary_kr": "미국 매사추세츠주 케임브리지에 본사를 둔 신경 질환 치료제 개발사 루알리스(QurAlis)가 8600만 달러 규모의 시리즈 C 자금을 확보했습니다. 10년 차 바이오기업인 이 회사는 조달한 자금을 바탕으로 2027년 상반기에 첫 핵심 임상시험을 시작할 계획입니다."
+    },
+    {
+      "title_en": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+      "url": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "미네랄리스 고혈압 치료제 승인 획득, 아스트라제네카와의 경쟁은 난관",
+      "summary_kr": "미네랄리스 테라퓨틱스(Mineralys Therapeutics)가 고혈압 치료제 승인을 획득했으나, 아스트라제네카(AstraZeneca)와의 치열한 경쟁 속에서 매출을 확대해야 하는 더 큰 과제를 안게 되었습니다."
+    },
+    {
+      "title_en": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+      "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "FDA, 고감작 신장 이식 환자 대상 한사 바이오파마의 임리피다스 승인 거부",
+      "summary_kr": "미국 식품의약국(FDA)이 일부 환자의 신장 이식을 돕기 위해 개발된 치료제의 승인을 거부했습니다. 한사 바이오파마(Hansa Biopharma)는 고감작 신장 이식 환자를 대상으로 임리피다스(imlifidase)의 허가를 신청했으나 제동이 걸렸습니다."
+    },
+    {
+      "title_en": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
+      "url": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "노바티스, 1차 면역성 혈소판 감소증 치료제 임상 3상에서 이아날루맙 실패 발표",
+      "summary_kr": "노바티스(Novartis)는 월요일 자사의 항체 치료제 이아날루맙(ianalumab)이 원발성 면역성 혈소판 감소증(ITP) 환자를 대상으로 한 임상 3상 시험에서 실패했다고 밝혔습니다. 이번 좌절은 이아날루맙 관련 소식 이후 일주일도 채 되지 않아 발생했습니다."
+    },
+    {
+      "title_en": "FDA rejects Camurus’ acromegaly drug for the third time",
+      "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "FDA, 카무루스의 말단비대증 치료제 세 번째 승인 거부",
+      "summary_kr": "미국 식품의약국(FDA)이 희귀 성장호르몬 질환 치료를 위해 카무루스(Camurus)가 개발한 자가 주사제의 승인을 또다시 거부했습니다. 규제 기관은 금요일 해당 약물에 대한 보완요청서(CRL)를 발행하며 승인 과정에 난항을 예고했습니다."
+    },
+    {
+      "title_en": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+      "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "암젠, 5억 달러 이상 투자해 RNAi 신약 개발 나선다",
+      "summary_kr": "암젠은 수플레 테라퓨틱스(Soufflé Therapeutics)와의 대규모 계약을 통해 간 외의 표적에도 도달할 수 있는 RNA 간섭(RNA interference) 치료제 개발에 나선다. 이번 계약의 총 가치는 60억 달러를 넘어설 가능성이 있다. 간 이외의 조직에 도달하는 것은 기존 RNAi 의약품의 오랜 한계였다."
+    },
+    {
+      "title_en": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+      "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "노바티스, 인수 통해 확보한 면역 치료제 임상시험서 고전",
+      "summary_kr": "쇼그렌 증후군(Sjögren’s disease) 치료제로 최근 출시된 면역 치료제 야날루맙(ianalumab)이 면역성 혈소판감소증(immune thrombocytopenia)을 대상으로 한 주요 임상 시험에서 부진한 결과를 보였다. 애널리스트들은 이번 차질로 인해 해당 약물의 시장 잠재력이 낮아질 수 있다고 보고 있다."
+    },
+    {
+      "title_en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "애브비, 22억 달러 규모 계약으로 비만 치료제 포트폴리오 강화",
+      "summary_kr": "애브비는 레이노벤트 바이오텍(Raynovent Biotech)과의 22억 달러 규모 계약을 통해 일라이 릴리의 인기 비만 치료제와 유사하게 작용하는 신약의 권리를 확보했다. 이 신약은 격주로 투여할 수 있는 가능성을 가지고 있다."
+    },
+    {
+      "title_en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+      "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "FDA, 임상시험 가속화 위한 새로운 규정안 공개",
+      "summary_kr": "미국 식품의약국(FDA)은 임상시험 시작에 수반되는 일부 행정적 업무를 줄일 수 있는 새로운 규정안을 공개했다. 한편 프락시스(Praxis)는 예상보다 엄격한 내용의 신약 거절 서한을 받으면서 주가가 하락했다."
+    },
+    {
+      "title_en": "Senate passes healthcare package in Congress’ final hours",
+      "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+      "source": "BioPharmaDive",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "미국 상원, 헬스케어 패키지 법안 통과",
+      "summary_kr": "미국 상원이 가격 투명성, 약제급여관리업체(PBM), 메디케어 어드밴티지, 의사 보수 및 바이오시밀러 개혁 등의 내용을 담은 헬스케어 패키지 법안을 통과시켰다. 해당 법안은 도널드 트럼프 대통령의 책상으로 향하게 된다."
+    },
+    {
+      "title_en": "Clinical trial recruitment: How AI can support informed consent",
+      "url": "https://www.clinicaltrialsarena.com/sponsored/clinical-trial-recruitment-how-ai-can-support-informed-consent/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "임상시험 피험자 모집: 인공지능이 동의 과정을 지원하는 방법",
+      "summary_kr": "임상시험 참여자가 자신이 동의하는 내용을 확실히 이해하도록 돕는 사전 동의(informed consent)는 임상시험에서 매우 중요하다. 현재 인공지능(AI)이 이러한 임상시험 피험자의 동의 과정을 지원하고 있다."
+    },
+    {
+      "title_en": "Amyotrophic lateral sclerosis market expected to reach $2.1bn across the 8MM by 2035",
+      "url": "https://www.clinicaltrialsarena.com/analyst-comment/als-market-8mm-by-2035/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "루게릭병 치료제 시장, 2035년까지 주요 8개국에서 21억 달러 규모로 성장 전망",
+      "summary_kr": "주요 8개국(8MM)의 근위축성 측색경화증(ALS) 시장은 2025년 11억 달러에서 2035년 21억 달러에 이를 것으로 예상된다. 이 시장은 연평균 성장률(CAGR) 6.3%를 기록하며 성장할 것으로 전망된다."
+    },
+    {
+      "title_en": "FDA eyes first clinical trial regulation overhaul in four decades",
+      "url": "https://www.clinicaltrialsarena.com/news/fda-operation-trialblazer-regulatory-overhaul-expedited-ind-pathway/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "미국 FDA, 40년 만에 첫 임상시험 규제 전면 개편 검토",
+      "summary_kr": "중국과 호주 등이 초기 단계 임상시험 분야에서 주도권을 잡아가면서 미국 식품의약국(FDA)이 규제 체계 진화를 추진하고 있다."
+    },
+    {
+      "title_en": "Beyond geographic coverage: What sponsors should evaluate in a cross-border clinical trial partner",
+      "url": "https://www.clinicaltrialsarena.com/sponsored/beyond-geographic-coverage-what-sponsors-should-evaluate-in-a-cross-border-clinical-trial-partner/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "지리적 범위를 넘어: 국경 초월 임상시험 파트너 선정 시 스폰서가 평가해야 할 요소",
+      "summary_kr": "성공적인 국경 초월 아웃소싱 전략을 위해서는 글로벌 임상 개발 목표를 효과적인 현지 실행으로 전환할 수 있는 전문성과 판단력, 운영 모델을 갖춘 통합형 파트너가 필요하다."
+    },
+    {
+      "title_en": "Novartis’ ianalumab fails to meet primary endpoint in autoimmune trial",
+      "url": "https://www.clinicaltrialsarena.com/news/novartis-trial-ianalumab-fails-endpoint/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "노바티스 이아날루맙, 자가면역질환 임상 3상서 1차 유효성 평가변수 달성 실패",
+      "summary_kr": "노바티스는 면역혈소판감소증(ITP) 1차 치료제로 평가한 임상 3상 VAYHIT1 시험에서 이아날루맙(ianalumab)이 1차 유효성 평가변수를 충족하지 못했다고 발표했다."
+    },
+    {
+      "title_en": "Adagene doses first patients in colorectal cancer combination trial",
+      "url": "https://www.clinicaltrialsarena.com/news/adagene-doses-first-patients-colorectal-trial/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "아다진, 대장암 병용요법 임상시험서 첫 환자 투약 개시",
+      "summary_kr": "아다진(Adagene)은 진행성 현미부수체 안정형 대장암(MSS CRC) 환자를 대상으로 마스크형 항 CTLA-4 세이프바디(SAFEbody)인 무자스토투그(muzastotug)와 이보네시맙(ivonescimab)을 병용 투여하는 1상 임상시험에서 첫 환자 투약을 시작했다."
+    },
+    {
+      "title_en": "Faster trials, stronger R&D: New guidance aims to speed US innovation",
+      "url": "https://www.clinicaltrialsarena.com/features/faster-trials-stronger-rd-new-guidance-aims-to-speed-us-innovation/",
+      "source": "Clinical Trials Arena",
+      "category": "News",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "신속한 임상과 강화된 R&D: 미국의 새로운 지침, 혁신 가속화 목표",
+      "summary_kr": "지난 2년 동안 미국에서 임상시험과 관련된 수많은 정책과 지침 문서들이 발표되었으나, 이 중 어떤 프레임워크가 지속될지는 여전히 불확실하다."
+    },
+    {
+      "title_en": "Frontal cortex keeps close eye on visual signals in mice",
+      "url": "https://www.thetransmitter.org/vision/frontal-cortex-keeps-close-eye-on-visual-signals-in-mice/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-22",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-Cortex-visual-circuits-525.png",
+      "title": "생쥐 전두엽 피질, 시각 신호 세밀하게 감지",
+      "summary_kr": "새로운 연구에 따르면 생쥐의 전두엽 피질(frontal cortex) 뉴런 중 10분의 1은 시각 피질(visual cortex) 뉴런과 대등한 수준의 시각 선택성(visual selectivity)을 지니고 있는 것으로 나타났다."
+    },
+    {
+      "title_en": "Parvalbumin interneurons in context; and more",
+      "url": "https://www.thetransmitter.org/spectrum/parvalbumin-interneurons-in-context-and-more/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-22",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-spotted-20261222.png",
+      "title": "자폐증 관련 주간 연구 및 동향 소식",
+      "summary_kr": "12월 21일 주간 동안 웹상에서 포착된 자폐증 관련 뉴스 및 연구 소식을 정리하여 제공한다."
+    },
+    {
+      "title_en": "Remembering Solomon Snyder, father of molecular neuroscience",
+      "url": "https://www.thetransmitter.org/molecular-neuroscience/remembering-solomon-snyder-father-of-molecular-neuroscience/",
+      "source": "The Transmitter",
+      "category": "Neuroscience",
+      "date": "2026-12-22",
+      "image_url": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-Solomon-Snyder-525.png",
+      "title": "분자 신경과학의 선구자 솔로몬 스나이더 별세",
+      "summary_kr": "향년 87세로 전날 사망한 신경약리학의 선구자 솔로몬 스나이더(Solomon Snyder)는 미국에서 최초로 설립된 신경과학 학과 중 한 곳을 창설했다."
+    },
+    {
+      "title_en": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+      "url": "https://www.nature.com/articles/s41593-026-02532-5",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "슈반 세포의 PIEZO1, 신경 침윤 암의 통증 매개",
+      "summary_kr": "췌장암이 신경을 침윤할 때 신경을 지지하는 슈반 세포(Schwann cell)의 PIEZO1을 활성화하여 섬유모세포 성장인자(FGF) 방출과 통증 신호전달을 유발한다는 연구 결과가 발표됐다. 이 경로를 차단하면 생쥐의 통증이 감소하여 통증 완화를 위한 잠재적 표적이 될 수 있음을 시사한다."
+    },
+    {
+      "title_en": "Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an <i>APOE3</i> Christchurch homozygote: a case report",
+      "url": "https://www.nature.com/articles/s41591-026-04865-x",
+      "source": "Nature Medicine",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "APOE3 크라이스트처치 동형접합자의 상색체 우성 알츠하이머병 저항성 사례 보고 저자 정정",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Author Correction: Near-cognate tRNAs increase the efficiency and precision of pseudouridine-mediated readthrough of premature termination codons",
+      "url": "https://www.nature.com/articles/s41587-026-03436-2",
+      "source": "Nature Biotechnology",
+      "category": "Paper",
+      "date": "2026-12-22",
+      "image_url": null,
+      "title": "유사 코돈 tRNA의 조기 종결 코돈 통과 효율 및 정확도 향상 관련 저자 정정",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
     {
       "title_en": "Top Neuroscience Stories of 2026",
       "url": "https://www.the-scientist.com/top-neuroscience-stories-of-2026-75390",
