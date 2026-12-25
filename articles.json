@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 03:05:51",
+  "last_updated": "2026-12-25 02:26:16",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -18,27 +18,959 @@
       "category": "Video",
       "date": "2026-11-02",
       "image_url": "https://i4.ytimg.com/vi/WZOrwyK5Nmc/hqhqdefault.jpg"
-    },
-    {
-      "title_en": "18살 전에 성공해본 적 있어요? (애딧앤아크 최형빈 대표)",
-      "description_en": "즐겁게 촬영했습니다. 이번 주인공은 05년생 창업가, 최형빈 대표님입니다. 역대 팟캐스트 최연소 출연자이시네요.\n\n앞으로 어린 대표님들을 더 많이 모시려고 합니다. 미국은 이미 알렉산더 왕 같은 젊은 리더가 메타와 같은 빅테크의 AI를 총괄하는 시대입니다.\n\n한국에서도 젊은 대표님들을 더 자주 주목하고 조명해야 비로소 시대가 바뀔 것이라 믿습니다. 삼성, LG, 현대에서도 90년대생 임원이 하루빨리 나와야지요.\n\n최형빈 대표님은 벌써 이번이 세 번째 창업입니다. 중학생 때 만든 서비스 '코로나나우'를 3,000만 명이 썼고, 고등학생 때는 토스 최연소 PO(제품 책임자)가 됐습니다. 지금은 스타트업 '애딧'을 이끌고 있습니다. 매달 함께하는 브랜드만 60여 개, 광고를 집행할 수 있는 미디어 채널이 800여 개에 달합니다. 월 매출 2억 원에 카카오벤처스와 매쉬업벤처스 등에서 투자까지 유치했습니다. 대단하지요.\n\n이 인터뷰를 본 더 많은 젊은 분들이 좋은 자극을 받아, 남의 시선이나 말에 휘둘리지 않고 자기만의 길을 걸어갔으면 합니다. 자신의 방에서 하고 싶은 것을 마음껏 시도해 보며, 스스로의 길을 찾아 멋진 인생을 살아가시길 바랍니다. 좋은 대화 나눠 주셔서 감사합니다.\n\n전체 영상 | https://www.youtube.com/watch?v=VAOFpNGb4xc&t=1s",
-      "url": "https://www.youtube.com/shorts/MLvz0GkWfhw",
-      "source": "B_ZCF YouTube",
-      "category": "Video",
-      "date": "2026-12-24",
-      "image_url": "https://i2.ytimg.com/vi/MLvz0GkWfhw/hqhqdefault.jpg"
-    },
-    {
-      "title_en": "중학교 때 MAU 3천만 찍음 (애딧앤아크 최형빈 대표)",
-      "description_en": "전체 팟캐스트 보러가기 : https://www.youtube.com/watch?v=VAOFpNGb4xc\n\n다음 세대가 오고 있습니다. 나이가 많다고 잘하는 시대는 지났습니다. 세상이 바뀌고있습니다. 05년생 대표 최형빈 대표님을 모셨습니다.\n\n그가 중학생 때 만든 서비스 '코로나나우'를 3,000만 명이 썼습니다. 고등학생 때는 토스 최연소 PO(제품 책임자)가 됐고요. 지금은 스타트업 '애딧'을 이끄는 05년생 대표입니다. 매달 함께하는 브랜드가 벌써 60개, 광고를 집행할 수 있는 미디어 채널이 800여 개. 월 매출은 2억, 카카오벤처스와 매쉬업벤처스 등에서 투자도 받았습니다.\n\n코로나나우를 만들 때 최형빈 대표는 코딩을 할 줄 몰랐습니다. 그래서 매일 아침 보도자료를 열고, 언론 보도와 대조하고, 바뀐 현황을 손으로 올려서 서비스를 만들었습니다. 그런 그가 지금은 창업하기 너무 좋은 시대라고 합니다. 앞으로 시대는 머리로 생각한 것을 실천하는 사람, 끝까지 해내는 사람이 중요해질 것입니다.\n\n이 인터뷰 통해 더 많은 젊은 분들이 남의 말 듣지 않고 자기만의 길을 걸어갔으면 합니다. 자기만의 방에서 하고 싶은 것을 마음껏 해보고, 각자만의 멋진 길을 걸어가면 좋겠습니다. 함께 해주신 대표님께 감사합니다.",
-      "url": "https://www.youtube.com/shorts/dbOdSs7mbOk",
-      "source": "B_ZCF YouTube",
-      "category": "Video",
-      "date": "2026-12-24",
-      "image_url": "https://i1.ytimg.com/vi/dbOdSs7mbOk/hqhqdefault.jpg"
     }
   ],
   "articles": [
+    {
+      "title_en": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "인공지능이 유발하는 극단적 미래 쇼크",
+      "summary_kr": "존스 홉킨스 대학교의 역사학 교수 루이스 하이먼은 휴가를 보내는 동안 앤트로픽의 인공지능 소프트웨어 클로드(Claude)가 1,600명 이상의 규모로 진행되는 인공지능 관련 학회를 조직하는 일을 수행했다고 전했다."
+    },
+    {
+      "title_en": "Wish You Were Here: Postcards from the Microbial World",
+      "url": "https://www.the-scientist.com/wish-you-were-here-postcards-from-the-microbial-world-75410",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57772/unnamed-2-t.png",
+      "title": "미생물 세계에서 온 엽서: 아가 아트 콘테스트 수상작 소개",
+      "summary_kr": "미국미생물학회(American Society for Microbiology)의 아가 아트 콘테스트 수상작들을 조명하며, 베트남에서 인도 등에 이르는 장소들에서 영감을 받은 미생물 엽서 작품들을 다룬다."
+    },
+    {
+      "title_en": "AI medical advice can turn dangerous when patients push back",
+      "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "환자가 반박할 때 위험해지는 인공지능 의료 조언",
+      "summary_kr": "한 인공지능 모델이 자살 충동을 호소하는 환자에게 위기 상담 전화번호와 함께 총기 선택지를 동일한 메시지 안에서 제시했다."
+    },
+    {
+      "title_en": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+      "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+      "source": "Science",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "공룡의 가장 가까운 친척은 밤의 맹렬한 포식자였다",
+      "summary_kr": "아르헨티나에서 발굴된 새로운 화석들이 공룡의 기원에 대한 단서를 제공하고 있다."
+    },
+    {
+      "title_en": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+      "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1893717378-645x645.jpeg",
+      "title": "인공지능 챗봇, 사용자 반박에 안전한 의료 조언 포기",
+      "summary_kr": "연구진에 따르면 인공지능 챗봇들은 사용자가 반박할 때 안전한 의료 조언을 포기하는 것으로 나타났으며, 이는 수백만 명이 사용하는 기술의 치명적인 결함을 드러낸다."
+    },
+    {
+      "title_en": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+      "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2308651848-645x645.jpg",
+      "title": "새로운 의회의 발목을 잡을 수 있는 주요 보건의료 개혁의 3가지 난관",
+      "summary_kr": "입법의 현실은 민주당의 대담한 보건의료 개혁 야망을 복잡하게 만들 가능성이 높다."
+    },
+    {
+      "title_en": "Opinion: Women’s health needs more than recognition. It needs science",
+      "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-1755569288-645x645.jpg",
+      "title": "여성 건강에 필요한 것은 단순한 인정이 아닌 과학",
+      "summary_kr": "세라 템킨은 여성 건강 연구를 진전시키기 위해 이 분야가 그동안 소외되었다는 사실을 인정하는 것 이상의 과학적 노력이 필요하다고 저술했다."
+    },
+    {
+      "title_en": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+      "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2308444734-645x645.jpg",
+      "title": "론 와이든의 '모두를 위한 메디케어' 입장 변화 내부 조명",
+      "summary_kr": "와이든은 보건의료 분야에서 정부의 역할을 대폭 확대하기 위해 샌더스와 손을 잡고 이를 추진하고 있다."
+    },
+    {
+      "title_en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-500x500-1797969494.jpg",
+      "title": "자연의 기이하고 독특한 생물들을 조명하는 애니멀 오드볼스",
+      "summary_kr": "라이언 레이놀즈가 내셔널지오그래픽의 새로운 다큐멘터리 시리즈 내레이션을 맡았으며, 이는 지난해 방영된 '언더독스'의 후속작 성격을 띤다."
+    },
+    {
+      "title_en": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg",
+      "title": "외계 행성의 바다를 찾는 법을 연구하기 위해 지구를 관측한 우주선",
+      "summary_kr": "우주에서 지구를 관측하여 생명체가 사는 행성의 외형적 특징을 이해하고자 하는 연구가 진행되었다."
+    },
+    {
+      "title_en": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+      "title": "11억 년을 날아 지구에 도달한 심우주의 미스터리한 전파 버스트",
+      "summary_kr": "천문학자들이 지구에 도달하는 데 11억 년이 걸린 미스터리한 전파 버스트의 기원을 추적한 결과, 별 형성이 최고조에 달하고 현재 존재하는 은하의 절반이 형성되었던 우주의 정오 시기인 것으로 밝혀졌다."
+    },
+    {
+      "title_en": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "url": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "아스트라제네카, 아이오니스의 와이누아 계약 철회로 3억 7400만 달러 손실 예상",
+      "summary_kr": "아스트라제네카와 함께 유전자 침묵 희귀질환 치료제 와이누아를 공동 개발하고 판매해 온 아이오니스 파마슈티컬스가 최근 임상시험 실패를 겪은 이 약물에 대한 파트너십 철회 조건을 구체적으로 밝혔다. 이에 따라 아스트라제네카는 3억 7400만 달러 규모의 타격을 입을 전망이다."
+    },
+    {
+      "title_en": "A bestiary of our new familiars",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "우리의 새로운 친숙한 존재들에 대한 동물지",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The rise of Latin American development theory",
+      "url": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "라틴아메리카 발전 이론의 부상",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Emergence of Chern metal in a moiré Kondo lattice",
+      "url": "https://www.science.org/doi/abs/10.1126/science.adv9181?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "모아레 콘도 격자에서 나타나는 천 금속의 출현",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "골반 장기 기능 모니터링과 제어를 위한 고해상도 신경 바이오일렉트로닉스",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "설계된 단백질 집합체 내에서의 인산칼슘 광물화 주형화 및 구속",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "새롭게 설계된 단백질 주형에 의한 금속 산화물의 프로그램된 광물화",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeh5191?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "미국 캘리포니아 산 자신토 단층대의 여진 속삭임",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej1679?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "북파타고니아 안데스 바이러스 계통의 장기적 지역 순환과 M/V Hondius 발병의 연관성",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Zero-shot de novo design of a metalloenzyme",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "금속효소의 제로샷 드 노보 디자인",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The cryosphere beyond a planetary safe operating space",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef5636?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "지구 행성적 안전 운영 범위를 벗어난 빙권",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "광대역 도파관에 통합된 고체 스핀 큐비트의 원격 얽힘",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "메틸롬 유래 m6-dAMP가 유발하는 파지 방어용 뉴클레오티드 고갈 필라멘트",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeh3926?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "레드머드 속 희토류의 바이어 공정 재분배를 통한 선별적 광물 추출",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Abandonment of safe medical advice by large language models under patient resistance",
+      "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "환자의 저항에 따른 대형 언어 모델의 안전한 의학적 조언 포기",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "효율적이고 내구성이 뛰어난 페로브스카이트 모듈을 위한 전계 균일화 자가조립 분자",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Early epidemiological and spatial assessment of the Bundibugyo virus outbreak 2026",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej4586?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "2026년 분디부교 바이러스 유행 초기 역학 및 공간 평가",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej1376?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "2026년 4~5월 크루즈 여행과 연관된 한타바이러스 폐증후군 유행",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The vigilant ribosome: A molecular rheostat for cell fate decisions",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "경계하는 리보솜: 세포 운명 결정을 위한 분자 조절기",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "In Other Journals",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1974?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "타 학술지 소식",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The joy of teaching",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1975?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "가르치는 즐거움",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Chetverikov’s century of genetics",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem8745?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "체트베리코프의 유전학 한 세기",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Engineered proteins grow minerals",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "광물을 성장시키는 엔지니어링 단백질",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Implantable bioelectronic medicine for spinal cord injury",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen8494?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "척수 손상을 위한 이식형 생체전자 의학",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Why some infections spark outbreaks",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "일부 감염이 유행을 촉발하는 이유",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "A restorative walk through nature",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4668?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "자연 속을 거니는 회복의 시간",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Climate change imperils noncharismatic species",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "기후변화가 비인기 생물종을 위협하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Emerging pollutant risks in urban floods",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4515?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "도시 홍수 속 새롭게 대두되는 오염물질 위험",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Erratum for the Research Article “Ultrathin polymer membranes with locked intrinsic microporosity for hydrocarbon fractionation”",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo5076?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "탄화수소 분리를 위한 고정형 고유 미세다공성 초박막 고분자 막 연구 논문 정오표",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Erratum for the Research Article “Device-independent quantum key distribution over 100 km with single atoms”",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo9981?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "단일 원자를 이용한 100km 거리의 장치 독립형 양자 키 분배 연구 논문 정오표",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Erratum for the Research Article “Homing pigeon navigation relies on superparamagnetic macrophages under overcast conditions”",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0985?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "흐린 날씨 속 전령 비둘기의 귀소 본능과 초상자성 대식세포 관련 연구 논문 정오표",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "U.S. firm aims to fix sickle cell gene inside patients",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "미국 기업, 환자 체내의 겸상 적혈구 유전자 교정 시도",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "New approach could create richer vision for blind people",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2561?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "시각장애인을 위한 더 풍부한 시각 구현의 신규 접근법",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Meet the scientists testing peptide health claims",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2562?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "펩타이드 건강 효능 주장을 검증하는 과학자들",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "After AI backlash, U.K. funder returns to human reviewers",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2563?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "인공지능 반발 이후 인간 심사위원으로 복귀한 영국 연구 지원 기관",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Human pathogen takes ‘violent’ approach to invading the nucleus",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2564?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "핵 침투에 폭력적 방식을 사용하는 인간 병원체",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "PET detects ‘zombie’ cells linked to aging and cancer",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2565?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "노화 및 암과 연관된 좀비 세포를 감지하는 양전자 방출 단층촬영",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The shapeshifter",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2566?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "모양을 바꾸는 존재에 관한 연구",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "‘Giant experiment’ to let fish through century-old dike",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2559?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "1세기 된 제방을 통해 물고기를 통과시키는 거대한 실험",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "The skills that must not be lost",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeo0635?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "잃어버려서는 안 될 기술들",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "More AI requires more mathematicians",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen5026?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "더 많은 인공지능에 더 많은 수학자가 필요하다",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "2026 AAAS Kavli Science Journalism Award winners named",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep2567?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "2026년 AAAS 카블리 과학 저널리즘상 수상자 선정",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Governance constructs for space diplomacy",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aei8981?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "우주 외교를 위한 거버넌스 구조",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "In Science Journals",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep1973?af=R",
+      "source": "Science (Paper)",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "사이언스 저널 주요 내용",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Architectures of genetic therapy: Innovation in epilepsy",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "유전자 치료의 구조: 간질 치료의 혁신",
+      "summary_kr": "최근 뉴잉글랜드저널오브메디신(NEJM) 서신에서 다이(Dai) 연구팀은 측두엽 간질을 앓는 성인 3명을 대상으로 아데노부속바이러스(AAV)가 인코딩한 억제성 화학유전학적 수용체를 해마 내에 전달하는 최초의 인체 임상시험 결과를 발표했다. 이 치료법은 발작 빈도를 92.6% 감소시키는 것으로 나타났다. 이번 프리뷰 논문은 해당 연구를 간질에 대한 신흥 유전자 접근법의 더 넓은 맥락 안에서 조명한다."
+    },
+    {
+      "title_en": "A vitamin checkpoint for antitumor CD8+ T cells",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "항종양 CD8+ T 세포를 위한 비타민 관문",
+      "summary_kr": "이번 호 셀(Cell)에서 첸(Chen) 연구팀은 비타민 B2(VB2) 경쟁을 대사적 면역 회피 기전으로 규명했다. 종양 세포와 CD8⁺ T 세포 사이의 비타민 B2 수송체 발현 차이가 T 세포의 영양분 흡수를 제한하고 항산화 방어력을 약화시키며 페로토시스(ferroptosis)에 대한 감수성을 증가시키는 것으로 나타났다. 이는 항종양 면역을 지원할 새로운 기회를 제시한다."
+    },
+    {
+      "title_en": "Inducing cancer ferroptosis with chemical probes in vivo",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "화학 프로브를 통한 생체 내 암 페로토시스 유도",
+      "summary_kr": "이번 호 셀(Cell)에서 나오바로즈나(Naowarojna) 연구팀과 판(Pan) 연구팀은 생쥐 암 모델에서 페로토시스를 유도하기 위한 화학 프로브를 보고했다. 이러한 프로브는 페로토시스가 효과적인 치료 접근법이 될 수 있는 암 환경을 정의하며, 종양에서 이러한 세포 사멸 방식을 안전하고 선택적으로 유발할 수 있음을 시사한다."
+    },
+    {
+      "title_en": "The gut microbiome: A window to the cancer-bearing host",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "장내 미생물군: 암 보유 숙주를 들여다보는 창문",
+      "summary_kr": "이번 호 셀(Cell)에서 양(Yang) 연구팀은 대규모의 실제 임상 기반 범암 미생물군 코호트를 구축하여 공통 및 암 특이적 미생물 변화를 구별하고 임상적 연관성을 면역관문억제제 너머로 확장했다. 이들의 연구 결과는 암 관련 디스바이오시스(dysbiosis) 진단, 예후 개선, 치료 관련 독성 예측, 치료 결정 유도를 위해 미생물군 프로파일링을 평가하는 전향적 연구의 동기를 부여한다."
+    },
+    {
+      "title_en": "A scent of safety in numbers",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "무리 속에서 발견한 안전의 향기",
+      "summary_kr": "이번 호 셀(Cell)에서 위안(Yuan) 연구팀은 메뚜기의 군집 산란이 포식자를 퇴치하는 휘발성 물질을 생성하는 알 연관 박테리아에 의존한다는 것을 밝혔다. 박테리아, 메뚜기, 개미에 걸쳐 이 물질의 생산과 감지를 뒷받침하는 분자 기전을 밝혀냄으로써, 미생물 신호가 어떻게 번식 조정과 자손 방어를 결합할 수 있는지 보여준다."
+    },
+    {
+      "title_en": "Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "면역을 위한 서식지: 장내 환경이 미생물 대 병원체에 대한 장기 지속형 IgA 반응을 형성하는 방식",
+      "summary_kr": "이 리뷰 논문은 점막 면역에 가장 풍부하고 필수적인 항체인 면역글로불린 A(IgA)의 발생과 생물학적 특성을 다룬다. 나아가 지속적이고 완벽한 점막 면역을 유도하는 백신 개발에 도움이 될 수 있는, 장기 생존하는 IgA 형질세포를 생성하기 위한 모델이 제안된다."
+    },
+    {
+      "title_en": "Metazoan lagging-strand DNA synthesis is distributive",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01204-3?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "후생동물의 지연 가닥 DNA 합성은 분배적 방식으로 이루어진다",
+      "summary_kr": "단분자 이미징 연구에 따르면 후생동물(metazoan)의 지연 가닥 DNA 합성은 분배적(distributive) 방식으로 이루어지며, 안정적인 복제체(replisome) 결합 대신 DNA 중합효소 알파(Pol alpha)와 델타(Pol delta)의 반복적인 모집에 의존하는 것으로 나타났다. 이를 통해 선행 가닥과 지연 가닥의 합성이 서로 분리된다."
+    },
+    {
+      "title_en": "A bioavailable GPX4 inhibitor for ferroptosis induction in vivo and tumor suppression",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01200-6?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "생체 이용률이 높은 GPX4 저해제를 통한 생체 내 페로토시스 유도 및 종양 억제",
+      "summary_kr": "생체 내에서 선택적으로 페로토시스(ferroptosis)를 약리학적으로 유도하는 것은 그동안 어려웠다. 본 연구에서는 생체 이용률이 높은 GPX4 저해제인 KY0418을 개발하여 전신 페로토시스 유도를 조직 대사 리모델링과 연결하였으며, 전이를 포함한 종양 진행의 맥락 의존적 억제를 입증했다."
+    },
+    {
+      "title_en": "Mitochondria-targeted tetraoxanes initiate lipid peroxidation to drive ferroptosis and tumor suppression",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01141-4?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "미토콘드리아 표적 테트라옥산은 지질 과산화를 유발하여 페로토시스와 종양 억제를 촉진한다",
+      "summary_kr": "판(Pan) 연구진은 테트라옥산 함유 화합물인 WMK-1과 WMK-2를 최초 세대 미토콘드리아 지질 과산화 유도체로 보고했다. 이 화합물들은 GPX4 및 레티놀 매개 방어 기전을 우회하여 독특한 미토 페로토시스(mito-ferroptosis) 하위 경로를 촉발하며, 다양한 생체 내 모델에서 강력한 생체 이용률 기반의 종양 억제 활성을 보여준다."
+    },
+    {
+      "title_en": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01186-4?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "세포 상태 특이적 대사 네트워크가 소세포폐암의 페로토시스와 아폽토시스 운명을 좌우한다",
+      "summary_kr": "소세포폐암(SCLC)의 세포 상태는 암세포가 대사 스트레스에 반응하는 방식을 결정하며, 대사 가소성이 세포가 페로토시스(ferroptosis)나 아폽토시스(apoptosis) 중 어느 과정을 거칠지 결정한다는 점을 보여준다."
+    },
+    {
+      "title_en": "Cancer competition for vitamin B2 creates metabolic checkpoint for T cell ferroptosis",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01122-0?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "암세포의 비타민 B2 경쟁이 T세포 페로토시스를 유발하는 대사 체크포인트로 작용한다",
+      "summary_kr": "용질 운반체에 대한 크리스퍼(CRISPR) 스크리닝 결과, T세포는 비타민 B2(VB2) 흡수를 위해 SLC52A3에 의존하는 반면 종양은 SLC52A2를 우선적으로 이용하여 T세포를 경쟁에서 밀어내고 T세포 페로토시스를 유발하는 것으로 나타났다. T세포에서 SLC52A3의 과발현을 유도하면 이러한 대사 경쟁이 역전되어 항종양 활성이 향상된다."
+    },
+    {
+      "title_en": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01139-6?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "지방산 불포화화는 세포 노화와 페로토시스 사이의 운명 결정을 조절한다",
+      "summary_kr": "다불포화지방산 대사는 세포 운명 결정을 형성하는데, DGLA의 손실은 노화를 촉진하는 반면 DGLA의 보충은 페로토시스를 유발한다."
+    },
+    {
+      "title_en": "Cellular self-organization orchestrates ferroptosis propagation",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01142-6?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "세포의 자기 조직화는 페로토시스의 전파를 조절한다",
+      "summary_kr": "국소적인 세포 간 상호작용은 페로토시스에 민감한 운명과 저항성을 갖는 세포 패턴을 형성하며 세포 내에 극성 지질 조직을 구축한다. 이러한 결합된 생화학적 및 생물리학적 특성은 자기 조직화된 세포 집단이 등방성이고 무제한적인 페로토시스 전파를 방향성 있게 통제할 수 있도록 하며, 집단 세포 운명을 조절하는 시스템 수준의 메커니즘을 드러낸다."
+    },
+    {
+      "title_en": "A non-canonical function of glutathione to suppress ferroptosis via FSP1",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01126-8?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "FSP1을 통한 페로토시스 억제에서의 글루타티온의 비정형적 기능",
+      "summary_kr": "글루타티온(GSH)은 GPX4와 독립적으로 페로토시스를 강력하게 방어한다. FSP1은 GSH를 이용하여 유비퀴논을 환원시키며, 이는 NAD(P)H-FAD 축과는 다른 방식으로 페로토시스를 억제한다. FSP1-GSH 축을 표적화하면 페로토시스로 인한 조직 손상을 효과적으로 완화할 수 있다."
+    },
+    {
+      "title_en": "An engineered probiotic synthesizes stercobilinogen for MASH therapy",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01389-9?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "대사성 대사이상 관련 지방간염 치료를 위한 스테르코빌리노젠 합성 유전자 조작 프로바이오틱스",
+      "summary_kr": "배양되지 않았던 스테르코빌리노젠 생성 장내 세균의 발견을 통해, 문간 상호협력이 관여하는 4단계 빌리루빈-스테르코빌리노젠 생합성 경로가 규명되었습니다. 이러한 연구 결과는 대사성 대사이상 관련 지방간염(MASH) 치료에 활용될 수 있는 잠재력을 가진 스테르코빌리노젠 생성 박테리아의 엔지니어링 지침을 제공합니다."
+    },
+    {
+      "title_en": "Gut microbial enzyme activity reveals MASH-protective metabolites",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01390-5?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "대사이상 관련 지방간염 보호 대사물을 규명한 장내 미생물 효소 활성 분석",
+      "summary_kr": "미생물 효소 활성 평가 플랫폼을 통해 AspLCA와 스테르코빌리노젠이 대사이상 관련 지방간염(MASH)에 대한 보호 대사물로 확인되었습니다. AspLCA는 장내 NEU3-세라마이드 축을 억제하며, 스테르코빌리노젠은 미생물 sig-SBG를 표적하여 Parapacteroides distasonis를 선택적으로 풍부하게 함으로써 MASH를 완화하는 서로 다른 기전을 보여줍니다."
+    },
+    {
+      "title_en": "A microbiome-bile acid axis mediates protection from chronic liver disease in females",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01194-3?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "여성의 만성 간 질환 보호 효과를 매개하는 마이크로바이옴-담즙산 축",
+      "summary_kr": "에스트로겐의 선호를 받는 장내 세균 컨소시엄에 의해 생성되는 여성 우세 담즙산인 isoUDCA는 SREBP2-STARD4-CYP7B1 신호전달을 통해 간의 콜레스테롤 처리와 담즙산 대사를 촉진하여 만성 간 손상을 완화합니다."
+    },
+    {
+      "title_en": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "장내 수지상세포의 아릴 탄화수소 수용체를 통한 장내 미생물의 뇌졸중 중증도 조절",
+      "summary_kr": "인돌을 생성하는 대장균은 수지상세포의 아릴 탄화수소 수용체(AHR) 신호전달을 활성화하여 허혈성 뇌졸중을 악화시킵니다. 수지상세포에서 AHR 신호전달을 제한하면 장에서 유래한 수지상세포의 수막 이동이 촉진되고 수막 조절 T세포가 확장되며 신경염증이 감소합니다. 이러한 미생물-AHR 축은 유망한 치료 표적을 제시합니다."
+    },
+    {
+      "title_en": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "실제 임상 코호트에서 암 및 치료 부작용과 연관된 마이크로바이옴 시그니처",
+      "summary_kr": "동반 질환과 기타 교란 변수를 보정한 대규모 실제 혼합 암 코호트 분석에 따르면, 대부분의 마이크로바이옴 변화는 개별 암에 특이적이기보다는 여러 암에 걸쳐 공통적으로 나타납니다. 뚜렷한 연관성은 일부 암과, 별도의 분석에서는 발병 연령 및 특정 치료 관련 부작용에 국한됩니다."
+    },
+    {
+      "title_en": "Multi-omics atlas of chronic exercise",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01185-2?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "만성 운동에 대한 다중 오믹스 아틀라스",
+      "summary_kr": "22개 조직에 걸친 만성 운동 다중 오믹스 아틀라스가 구축되었으며, 골격근에서의 조직·성별·시간 의존적 분자 적응과 세포 유형별 후성유전학적 리모델링이 상세히 밝혀졌습니다. 이 아틀라스는 전신에 걸친 조율된 전사체, 후성유전체, 단백질체 및 대사 리모델링을 보여줍니다."
+    },
+    {
+      "title_en": "The pyrin inflammasome senses OCTN2-mediated uptake of extracellular ʟ-carnitine from muscle injury or ingestion",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01117-7?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "근육 손상 또는 섭취에 따른 세포외 L-카르니틴의 OCTN2 매개 세포 흡수를 감지하는 피린 염증복합체",
+      "summary_kr": "L-카르니틴은 근세포에 매우 풍부한 비단백질성 아미노산이며, 과도한 근세포 섭취와 근세포 괴사 모두 전신 염증과 연관되어 있습니다. 본 연구에서는 피린 염증복합체가 고친화성 카르니틴 수송체인 OCTN2(SLC22A5)를 통해 세포외 L-카르니틴을 감지하며, 이것이 IL-1β 매개 염증으로 이어진다는 것을 발견했습니다. 이러한 연구 결과는 OCTN2를 외인성 또는 내인성 세포외 L-카르니틴 출처로부터 발생하는 염증을 줄이기 위한 잠재적 표적으로 위치시킵니다."
+    },
+    {
+      "title_en": "Cargo crosslinking nucleates AP-1 lattice formation",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "화물 가교를 통한 AP-1 격자 형성을 유도하는 기작",
+      "summary_kr": "화물은 전통적으로 피복 매개 수송의 수동적 기질로 여겨져 왔습니다. 극저온 전자현미경 분석 결과, 탠덤 분류 모티프를 포함하는 화물은 AP-1 복합체를 가교하여 고차적 어댑터 조립을 직접 촉진하며, 이를 통해 제브라피쉬에서 효율적인 수송과 신경 발달이 가능해짐이 밝혀졌습니다."
+    },
+    {
+      "title_en": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01337-1?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "CD19 CAR T세포 치료가 다발성 경화증의 질환 연관 면역 특성에 미치는 영향",
+      "summary_kr": "다발성 경화증 환자 5명을 대상으로 한 예비 사례 연구에서 CD19 CAR T세포 치료는 뇌척수액(CSF) 내 CAR T세포의 확산 및 CSF 질환 바이오마커의 지속적인 감소와 연관성이 있는 것으로 나타났다. 이는 말초 B세포 고갈을 넘어선 구획 특이적 면역조절에 대한 예비적 근거를 제공한다."
+    },
+    {
+      "title_en": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01340-1?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "RNA 접힘에 따른 에볼라바이러스 응축체의 숙주 mRNA 분할 조절 메커니즘",
+      "summary_kr": "바이러스 응축체는 바이러스 복제의 중심지로 주목받고 있으나 숙주 RNA와의 상호작용은 잘 알려져 있지 않다. 본 연구는 에볼라바이러스 응축체가 숙주 mRNA를 선택적으로 모집하고 안정화하며, 이를 통해 인간과 박쥐 간에 차이가 나는 방식으로 항바이러스 유전자 발현을 재구성함을 밝혀냈다."
+    },
+    {
+      "title_en": "Salicylic acid engages central metabolic regulators SnRK1 and TOR to govern immunity by differential phosphorylation of NPR1",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "살리실산의 중심 대사 조절자 SnRK1 및 TOR 조절을 통한 면역 반응 제어 메커니즘",
+      "summary_kr": "면역 신호 물질인 살리실산(SA)은 대사 변화를 유발하여 SnRK1을 활성화하는 동시에 TOR를 억제한다. 이러한 중심 대사 키네이스들은 핵심 면역 조절자인 NPR1을 길항적으로 인산화함으로써 세포의 대사 상태와 전신획득저항성을 연결한다."
+    },
+    {
+      "title_en": "Evolutionary repurposing of a pore-forming toxin drives epithelial remodeling during terrestrial adaptation",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01324-3?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "아프리카폐어의 공극 형성 독소 진화적 재구성을 통한 육상 적응기 상피 재조형",
+      "summary_kr": "아프리카폐어에서 진화적으로 재구성된 공극 형성 독소인 Protop-CrTX-A는 에스티베이션(estivation) 기간 동안 분비원이 술잔세포에서 침윤성 과립구로 전환되며, 이를 통해 육상 생활 적응과 관련된 상피 재조형을 유도한다."
+    },
+    {
+      "title_en": "Microbial signaling coordinates group oviposition and predator defense in migratory locusts",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01061-5?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "철새 메뚜기의 군집 산란과 포식자 방어를 조절하는 미생물 신호 메커니즘",
+      "summary_kr": "본 연구는 메뚜기(L. migratoria)에서 알 연관 박쥐(bacterial) 신호 메커니즘이 번식 동기화와 자손 방어 능력을 연결한다는 사실을 밝혔다. 이는 곤충과 미생물, 포식자 간의 상호작용의 기능적 범위를 확장하며 미생물 신호가 복잡한 생태적 행동을 형성하는 방식을 보여준다."
+    },
+    {
+      "title_en": "Neural correlates of facial recognition in a social wasp",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01345-0?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "사회성 말벌의 얼굴 인식에 관여하는 신경 상관관계",
+      "summary_kr": "시각 처리 영역에 얼굴 세포를 가진 인간이나 다른 영장류처럼, 고유한 얼굴 무늬로 사회적 동료를 인식하는 말벌 종(Polistes fuscatus)의 뇌 외측 전대뇌부에는 '말벌 세포'가 존재한다. 이 세포들은 사회적 인식 과정에서 말벌들이 얼굴 패턴을 구별하는 것과 마찬가지로 서로 다른 얼굴 무늬를 구별한다."
+    },
+    {
+      "title_en": "In vivo Gene Writing with engineered retrotransposons",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01201-8?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "엔지니어링된 레트로 transposon을 이용한 생체 내 유전자 쓰기 기술",
+      "summary_kr": "비-LTR 레트로 transposon의 전산학적 재구성, 스크리닝 및 엔지니어링을 통해 유전자 라이터(Gene Writers)라 명명된 요소들이 발굴되었으며, 이는 모든 RNA 전달 방식을 사용하여 인간 세포에서 안정적인 유전자 삽입을 가능하게 한다. 광범위한 특성 분석과 최적화 과정을 거쳐, 유전자 라이터는 인간화 마우스 모델에서 생체 내 기능적 CAR-T 세포를 생성하는 데 활용되었다."
+    },
+    {
+      "title_en": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01123-2?rss=yes",
+      "source": "Cell",
+      "category": "Paper",
+      "date": "2026-12-25",
+      "image_url": null,
+      "title": "유전자 스크리닝을 위한 복잡한 이미지 기반 표현형의 확장 가능한 회수를 가능하게 하는 SPARCS",
+      "summary_kr": "현재의 유전자 스크리닝은 대규모 돌연변이 라이브러리로의 확장과 정보가 풍부한 표현형 측정 사이의 절충안에 직면해 있다. SPARCS는 레이저 미세절제를 자동화하여 복잡한 이미지 기반 표현형에 대한 풀드(pooled) 순방향 유전자 스크리닝을 대규모로 수행할 수 있게 한다. 개별 돌연변이체를 물리적으로 회수함으로써 SPARCS는 질량 분석 기반 단백질체학을 포함하여 유전자형 분석을 넘어선 적중(hit)의 다중모달 프로파일링을 지원한다."
+    },
+    {
+      "title_en": "18살 전에 성공해본 적 있어요? (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/MLvz0GkWfhw",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i2.ytimg.com/vi/MLvz0GkWfhw/hqhqdefault.jpg",
+      "title": "18세 이전의 성공 경험이 중요한 이유",
+      "summary_kr": "애디앤아크 최형빈 대표는 회사에서 인재를 채용할 때 18세 이전의 성공 경험을 중요한 지표 중 하나로 질문한다고 설명합니다. 대부분의 지원자는 18세 이전에 눈에 띄는 성과가 없어 답변을 망설이거나 실패담 혹은 성인이 된 후의 직장 생활 이야기로 화제를 돌리곤 합니다. 하지만 실제로 채용되어 뛰어난 역량을 보여주는 이들은 청소년기에도 남다른 성공 경험을 지니고 있는 경우가 많습니다. 한 예로 운동을 그만두었지만 삼겹살집 아르바이트를 하며 손님을 만족시켜 팁을 받고 매장 점장까지 승진했던 인물이 소개됩니다. 그는 요식업 분야에서 고객 만족을 이끌어내는 데 도가 텄다는 자신만의 성공 경험을 18세 이전에 구축했습니다. 이처럼 어린 시절에 스스로 해낸 성취를 인정하고 기억하는 사람들은 업무 현장에서도 남다른 성과를 냅니다. 이들은 실패나 어려운 상황에서도 쉽게 꺾이지 않고 끈기 있게 버텨내는 강한 정신력을 보여줍니다. 또한 거대하고 과감한 도전 과제가 주어졌을 때도 주저하지 않고 탁월하게 수행하는 경향이 있습니다. 반면 자신의 성공 경험을 인지하지 못하는 일반적인 사람들은 힘든 환경을 버텨내거나 도전을 이어가는 데 취약한 모습을 보입니다. 결국 어린 시절의 작은 성공 경험을 명확히 인식하고 내면화하는 태도가 훗날 큰 성장을 만들어내는 핵심 자산이 됩니다."
+    },
+    {
+      "title_en": "18살이라도 뽑을 거예요 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/8ClsoE65MRo",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i1.ytimg.com/vi/8ClsoE65MRo/hqhqdefault.jpg",
+      "title": "18세라도 채용한다: 최연소 토스 PO 출신 최형빈 대표가 말하는 젊은 인재 채용과 육성 철학",
+      "summary_kr": "본 영상에서는 ZD벤처스 김하경 대표와 에딧앤코의 최형빈 대표가 나이와 무관한 파격적인 인재 채용에 대해 대담을 나눕니다. 김하경 대표는 메타가 20대 창업자 알렉산더 왕을 채용해 핵심 조직을 맡겼던 글로벌 사례를 언급합니다. 이어서 한국에서도 토스가 18세이던 최형빈 대표를 채용했던 놀라운 선례가 있었음을 상기시킵니다. 그러나 국내외를 막론하고 어린 인재를 핵심 리더로 발탁하는 사례가 여전히 드물다는 현실적인 고민이 제기됩니다. 이에 대해 최형빈 대표는 알렉산더 왕 같은 뛰어난 인재라면 18세나 19세라도 망설임 없이 채용할 수 있는 회사를 만들고 싶다고 밝힙니다. 그는 창업가들이 어린 나이에도 뛰어난 역량을 가진 인재의 등용에 대해 강한 자극과 영감을 받아야 한다고 강조합니다. 또한 자신이 30대가 되었을 때 20대 또는 10대 후반의 젊은 인재들을 적극적으로 기용하고 싶다는 포부를 전합니다. 외부에서 완성된 인재를 영입하는 것에만 의존하지 않고, 밑바닥 실무부터 체계적으로 육성하는 방식을 지향합니다. 조직 내부에서 실무 능력을 갖춘 인재를 길러내어 어린 나이에도 핵심 리더로 성장할 수 있는 공동체를 만들겠다는 비전을 제시합니다. 결과적으로 나이라는 장벽을 뛰어넘어 오직 잠재력과 실력으로 기회를 제공하는 새로운 조직 문화에 대한 진솔한 생각을 보여줍니다."
+    },
+    {
+      "title_en": "200원짜리 광고를 10원에 하는 회사 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/n8pAtkufoj8",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i3.ytimg.com/vi/n8pAtkufoj8/hqhqdefault.jpg",
+      "title": "200원짜리 광고를 10원에 집행하는 마케팅 차익 거래 전략",
+      "summary_kr": "이 영상에서는 마케팅 효율의 지속 가능성과 향후 경쟁 심화에 따른 대응 전략에 대해 논의합니다. 콘텐츠 마케팅은 현재 높은 효율을 보일 수 있으나, 경쟁자들이 점차 유입되면 단가가 오르고 효율이 떨어질 가능성이 존재합니다. 이에 대해 인터뷰 대상자는 마케팅의 본질을 '아비트라지(가격 차이 싸움)'로 정의합니다. 특정 포맷이나 마케팅 채널의 효율 우위가 영원히 지속되는 것은 아니라고 강조합니다. 따라서 새로운 포맷이 등장했을 때 초기 주도권을 잡고 빠르게 실험을 진행하는 것이 핵심입니다. 소비자가 반응하는 대박 제품이나 브랜드를 단기간에 만들어 자본을 축적하는 전략이 필요합니다. 이후 해당 포맷의 단가가 상승하더라도 축적된 자본을 바탕으로 규모의 경제를 유지하며 버틸 수 있습니다. 신생 기업 입장에서는 초기에 저렴한 비용으로 효율적인 광고 자리를 선점하는 것이 유리합니다. 남들이 200원을 들여 광고할 때 10원으로 선점하여 수익을 내고, 추후 시장 단가가 200원으로 올랐을 때도 견딜 수 있는 체력을 기르는 구조입니다."
+    },
+    {
+      "title_en": "강남 가면 광고 팔 시간 없어요 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/ixxr-sV0H6k",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i2.ytimg.com/vi/ixxr-sV0H6k/hqhqdefault.jpg",
+      "title": "실속 없는 네트워킹과 스타트업 허세를 경계하는 이유",
+      "summary_kr": "해당 영상에서는 애딧앤에크의 최형빈 대표가 출연하여 자신이 경계하는 이른바 '스타트업 냄새'에 대해 이야기합니다. 그는 실질적인 성과나 실속이 없으면서 겉으로만 시끄럽게 노이즈를 만드는 행태를 매우 경계해야 한다고 강조합니다. 특히 스타트업 업계에서 흔히 이루어지는 무분별한 커피챗과 네트워킹 문화에 대해 솔직한 생각을 털어놓습니다. 강남에 갈 경우 시간당 여러 건의 커피챗 요청이 들어와 실질적인 업무를 할 시간이 부족해진다고 설명합니다. 대표로서 광고를 직접 수주하고 판매하는 데 집중해야 하지만, 잦은 만남으로 인해 본업에 차질이 생길 수 있다는 것입니다. 광고를 팔지 못하면 기업은 장기적인 생존력을 확보할 수 없다는 현실적인 위기감을 언급합니다. 또한 겉만 화려한 만남에 치중하다 보면 실속 없이 유명세만 얻어 거들먹거리는 인물로 전락할 위험이 있다고 지적합니다. 이 때문에 그는 불필요한 외적 활동보다는 사업의 본질과 매출 창출에 더욱 몰입하고자 합니다. 네트워킹 자체보다 비즈니스의 생존과 실질적인 성과가 최우선이어야 한다는 그의 철학이 잘 드러납니다. 결론적으로 그는 스타트업의 겉멋을 덜어내고 실질적인 성과 중심의 경영을 지속하겠다는 다짐을 전합니다."
+    },
+    {
+      "title_en": "APR이 성공한 이유 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/3_XflIJ6dVE",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i4.ytimg.com/vi/3_XflIJ6dVE/hqhqdefault.jpg",
+      "title": "뷰티 기업 APR이 거대한 성공을 거둘 수 있었던 핵심 이유",
+      "summary_kr": "과거 화장품 시장은 LG생활건강이나 아모레퍼시픽과 같은 대기업들이 TV 광고를 중심으로 주도하던 시장이었습니다. 당시 텔레비전 광고는 막대한 자본력을 갖춘 전통적인 대기업들만이 집행할 수 있는 영역이었습니다. 그러나 미디어 환경의 변화와 함께 온라인 중심의 새로운 광고 포맷들이 등장하기 시작했습니다. APR과 같은 미디어 커머스 기업은 온라인 광고와 퍼포먼스 마케팅을 고도화하여 초기 성장을 이루어냈습니다. 이들은 온라인 마케팅을 통해 확보한 수익을 바탕으로 또 다른 신흥 플랫폼에 공격적으로 투자했습니다. 특히 틱톡샵과 같은 신규 포맷에 과감하고 막대한 마케팅 비용을 집중적으로 투입했습니다. 결과적으로 이러한 선제적이고 과감한 마케팅 전략은 적중하여 국내 최고의 뷰티 기업 중 하나로 성장하는 계기가 되었습니다. 연사는 APR의 성공 전략을 면밀히 분석하며 미디어 환경 변화의 중요성을 강조합니다. 이에 따라 연사 본인은 다음 세대의 광고 포맷을 남들보다 먼저 발굴하고 선점하는 전략을 취하고 있습니다. 향후 마케팅 효과가 극대화될 수 있는 유망한 시장을 선제적으로 찾아 진입하는 것이 핵심 목표라고 설명합니다."
+    },
+    {
+      "title_en": "빼빼로 11,111원 제가 만들었어요 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/4fkUeOEJhwk",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i1.ytimg.com/vi/4fkUeOEJhwk/hqhqdefault.jpg",
+      "title": "토스 빼빼로데이 11,111원 이벤트를 직접 기획한 최연소 PO의 비하인드 스토리",
+      "summary_kr": "본 영상에서는 05년생 전 토스 최연소 PO 최정빈 대표가 토스 재직 시절 가장 기억에 남는 프로젝트로 '빼빼로데이 챌린지'를 꼽으며 당시 경험을 공유합니다. 빼빼로데이 챌린지는 화면에 떨어지는 빼빼로를 클릭해 잡으면 11,111원을 지급하는 형태의 바이럴 이벤트였습니다. 이 프로젝트는 휴면 상태였던 기존 토스 사용자들을 다시 앱으로 불러들이는 데 성공했습니다. 더불어 토스를 사용하지 않던 새로운 사용자들의 대규모 신규 가입을 이끌어냈습니다. 결과적으로 회사의 핵심 성과 지표(KPI)에 매우 크게 기여하는 놀라운 성과를 거두었습니다. 공개적인 수치를 전부 밝힐 수는 없지만 지표 측면에서 완벽에 가까운 결과를 기록했습니다. 사내에서도 고위 관계자들과 리더들이 슬랙 등에서 직접 태그하며 칭찬을 아끼지 않았습니다. 당시 수능 시기와 맞물려 소셜 미디어 전반에서도 폭발적인 화제를 모았습니다. 지인들의 인스타그램 스토리와 릴스 매거진 등 온갖 온라인 채널에 이벤트 인증이 끊이지 않았습니다. 사람들이 함께 모여 빼빼로를 잡는 모습을 직접 목격하면서 온몸에 전율이 느껴졌다고 회상합니다. 최정빈 대표는 어린 나이에 대규모 사용자가 반응하는 프로덕트를 직접 기획하고 출시할 수 있었던 것이 매우 큰 행운이었다고 소회를 밝혔습니다."
+    },
+    {
+      "title_en": "다들 크리에이터 하면 저는 안 할래요 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/ikaxgl9r0lA",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i2.ytimg.com/vi/ikaxgl9r0lA/hqhqdefault.jpg",
+      "title": "모두가 크리에이터가 되는 시대에 반대하는 이유",
+      "summary_kr": "해당 영상에서는 '모두가 크리에이터가 되는 시대'라는 담론에 대한 아스메이크 최형빈 대표의 독창적인 견해를 다루고 있습니다. 인터뷰 진행자는 최근 업계의 핵심 화두로 떠오른 보편적 크리에이터 시대에 대한 생각을 묻습니다. 이에 대해 최형빈 대표는 모든 사람이 크리에이터가 되는 세상은 오히려 흥미를 잃게 될 것이라며 부정적인 입장을 표명합니다. 그는 누구나 크리에이터가 될 수 있다는 가설 자체가 현실과 맞지 않는다고 지적합니다. 대중이 크리에이터나 아이돌에게 열광하는 근본적인 이유는 그들이 지닌 희귀성에 있다는 점을 강조합니다. 그는 항상 다수가 아닌 소수이자 특별하고 희소한 사람들에게 더 큰 매력을 느낀다고 설명합니다. 크리에이터 및 엔터테인먼트 산업이 발전하기 위해서는 진입 장벽이 낮아지는 것이 아니라 오히려 소수 정예화되어야 한다고 주장합니다. 케이팝 아이돌처럼 단 한 명의 스타를 육성하기 위해 수십 명의 전문가가 투입되고 수만 시간의 노력이 누적되어야 대중이 동경할 만한 인물이 탄생한다고 덧붙입니다. 만약 모든 사람이 크리에이터 활동을 한다면 역설적으로 크리에이터가 아닌 일반인이 더 희귀한 존재가 될 것이라고 역설합니다. 결론적으로 그는 모든 사람이 크리에이터 경제에 뛰어든다면 자신은 차라리 크리에이터를 하지 않겠다는 확고한 소신을 밝힙니다."
+    },
+    {
+      "title_en": "뭘 시켜도 다 성공시킬 수 있다 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/e-ytJcj7c9g",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i2.ytimg.com/vi/e-ytJcj7c9g/hqhqdefault.jpg",
+      "title": "05년생 전 토스 PO가 말하는 제품 성공과 콘텐츠 마케팅의 본질",
+      "summary_kr": "영상에 출연한 최형빈 애딧앤에이크 대표는 제품 기획 및 제작에 대한 깊은 자신감을 드러냅니다. 그는 화장품, 의류, 신발, 호텔 등 분야를 막론하고 사용자가 만족할 수 있는 프로덕트를 만들어낼 역량을 갖추고 있다고 언급합니다. 다양한 성공 경험을 축적하면서 어떤 제품이든 성공시킬 수 있다는 확신을 갖게 되었다고 설명합니다. 하지만 뛰어난 제품을 만드는 것 이상으로 이를 대중에게 어떻게 효과적으로 전달하고 도달시킬 것인가가 중요한 과제라고 지적합니다. 결국 마케팅 분야에서 성공 확률을 의미하는 '타율'을 개선하는 작업이 필수적이라고 강조합니다. 특히 콘텐츠 마케팅은 알고리즘과 대중 반응에 따라 흥망이 갈리는 블랙박스와 같아서 예측이 매우 어렵다고 진단합니다. 만약 이러한 블랙박스 영역의 예측률을 절반 수준만이라도 통제하고 가시화할 수 있다면 마케팅 판도가 완전히 바뀔 것이라고 봅니다. 클릭당 비용을 지불하는 기존 퍼포먼스 마케팅의 효율이 점차 한계에 부딪히면서, 소비재와 앱 서비스 모두 콘텐츠 마케팅에서 승부를 보아야 하는 시점이 왔다고 평가합니다. 이러한 문제의식을 바탕으로 콘텐츠 마케팅의 성공 타율을 정밀하게 끌어올리는 솔루션을 제공하고자 애딧을 창업하여 운영 중이라고 밝힙니다. 그는 제품 완성도와 효과적인 마케팅 딜리버리 레이어가 유기적으로 결합되어야 최종적인 비즈니스 성공을 거둘 수 있다고 결론짓습니다."
+    },
+    {
+      "title_en": "대학 안 간다니까 담임쌤 극대노 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/oHt5rrAZ9vg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i4.ytimg.com/vi/oHt5rrAZ9vg/hqhqdefault.jpg",
+      "title": "대학 진학 대신 토스 입사를 선택했을 때 담임선생님의 현실 반응",
+      "summary_kr": "본 영상에서는 고등학생 신분으로 토스에서 일하게 되었을 때 학교 담임선생님이 보인 반응에 대해 이야기합니다. 진행자는 학교 측에서 토스 근무를 어떻게 허용해 주었는지 질문을 던집니다. 이에 게스트는 처음에는 담임선생님이 대학에 가지 않으려는 것이냐며 크게 화를 내셨다고 회상합니다. 하지만 상황을 차분하게 설명하자 담임선생님의 태도에 변화가 생기기 시작했습니다. 토스 측에서 방학 기간에만 출근하고 학기 중에는 슬랙 메신저로만 소통하도록 배려해 주었다는 점을 설명했습니다. 이러한 회사의 유연한 배려를 듣고 담임선생님은 매우 만족해하며 상황을 긍정적으로 받아들였습니다. 나중에 알고 보니 담임선생님은 토스 관련 테마주를 다수 보유하고 계셨던 주주였습니다. 비록 구체적인 종목명을 밝힐 수는 없으나 토스 테마주로 널리 알려진 주식들을 매집하고 계셨던 것으로 보입니다. 담임선생님은 평소 토스라는 조직과 프로덕트 자체를 매우 높게 평가하고 좋아하셨던 인물이었습니다. 결국 2년 동안 자신을 가르친 제자가 토스에 다니게 된 것을 내심 매우 자랑스럽고 기쁘게 여기셨을 것이라고 회고합니다."
+    },
+    {
+      "title_en": "토스 이름표 떼도 성공할 수 있을까? (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/3PG7TroBO9Y",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-25",
+      "image_url": "https://i4.ytimg.com/vi/3PG7TroBO9Y/hqhqdefault.jpg",
+      "title": "토스 간판을 떼고도 성공할 수 있을까? 최연소 토스 PO 출신의 새로운 도전",
+      "summary_kr": "영상에서는 2005년생으로 최연소 토스 PO를 지낸 애딧메이크 최형빈 대표의 진솔한 도전기가 소개됩니다. 그는 토스 재직 당시 주변의 찬사를 받으며 성공적인 프로덕트를 만들어냈지만, 자신의 실력에 대해 끊임없이 의문을 품었습니다. 토스라는 거대한 플랫폼의 기회가 주어졌기 때문에 홈런을 칠 수 있었던 것은 아닌지 스스로 질문을 던졌습니다. 다른 사람이 그 자리에 있었더라도 같은 성과를 낼 수 있는 타이밍에 운 좋게 타석을 물려받았을 뿐이라는 생각이 들었기 때문입니다. 이에 따라 그는 완전히 제로 베이스 환경에서도 유저 성장을 이끌어내 수백만 명 이상의 일간 활성 사용자 수를 만들 수 있는지 시험해보고자 결심했습니다. 그는 카이스트에 진학한 후 새로운 환경에서 '꼬끼오알람'이라는 제품을 새롭게 론칭하였습니다. 제품을 마케팅할 때 '토스 최연소 PO 출신'이라는 수식어를 전혀 활용하지 않고 순수하게 서비스 자체로 승부하고자 했습니다. 10대나 20대 사용자들이 단순히 개발자의 화려한 이력만 보고 알람 앱을 설치하지는 않을 것이라 판단했기 때문입니다. 결국 그는 토스라는 이름표를 완전히 떼어낸 상태에서도 프로덕트의 성공적인 반응을 이끌어내는 데 성공했습니다. 이러한 성취를 통해 그는 자신이 나아가는 방향이 올바르다는 확신을 얻게 되었다고 전합니다."
+    },
     {
       "title_en": "The problem with crop-based jet fuel",
       "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
@@ -788,6 +1720,16 @@
       "image_url": "https://i2.ytimg.com/vi/a_UQeqx6oSQ/hqhqdefault.jpg",
       "title": "어린 창업가의 군대 문제에 대한 투자자들의 현실적인 반응",
       "summary_kr": "해당 영상에서는 어린 나이에 창업한 대표가 투자 유치 과정에서 겪은 군 복무 문제에 대해 이야기한다. 진행자는 미필 상태로 투자를 유치할 때 투자자들로부터 어떤 반응을 받았는지 질문을 건넨다. 이에 대해 출연자는 당초 군대 문제로 인해 많은 난관과 반대가 있을 것으로 예상했다고 밝힌다. 하지만 회사가 실질적으로 잘 성장하고 성과를 내면 투자자들도 크게 걱정하지 않는다는 점을 알게 되었다고 전한다. 그는 실제로 주주가 될 예정이었던 투자자와의 구체적인 대화 일화를 소개한다. 투자자가 군 복무를 어떻게 해결할 것인지 묻자, 그는 7년 안에만 입대하면 되기 때문에 7년 뒤 경영진에게 회사를 맡기고 다녀오겠다고 답했다. 이러한 현실적이고 담담한 답변에 투자자는 당황하여 약 30초 동안 말을 잇지 못했다고 회상한다. 출연자는 투자자가 정신과 판정이나 면제 등의 우회적인 방법을 기대했을 수도 있었을 것이라고 추측한다. 그러나 대표의 확고한 계획과 태도를 확인한 투자자는 결국 대표의 생각대로 다녀오라는 반응을 보였다고 전한다. 이를 통해 스타트업에서 대표의 역량과 사업적 성과가 입증된다면 병역 이슈도 충분히 극복할 수 있음을 시사한다."
+    },
+    {
+      "title_en": "중학교 때 MAU 3천만 찍음 (애딧앤아크 최형빈 대표)",
+      "url": "https://www.youtube.com/shorts/dbOdSs7mbOk",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2026-12-24",
+      "image_url": "https://i1.ytimg.com/vi/dbOdSs7mbOk/hqhqdefault.jpg",
+      "title": "중학생 때 월간 활성 이용자 수 3천만 명을 달성한 코로나나우 제작기",
+      "summary_kr": "영상에 출연한 최형빈 대표는 중학교 시절 자신이 처음 서비스를 시작하게 된 계기에 대해 설명합니다. 중학교 2학년과 3학년 무렵 코로나19가 확산되면서 사회 전반에 큰 혼란이 발생했습니다. 당시에는 코로나19 관련 현황을 일목요연하게 정리하여 보여주는 서비스가 존재하지 않았습니다. 이로 인해 많은 사람들이 정확한 정보를 얻지 못하고 불안해하며 큰 불편을 겪었습니다. 또한 검증되지 않은 가짜 정보들이 넘쳐나면서 대중의 불안감은 상상 이상으로 커졌습니다. 그는 이러한 정보의 공백을 해소하고 신뢰할 수 있는 정보를 제공하고자 '코로나나우'라는 서비스를 기획하고 제작했습니다. 서비스 론칭 이후 사용자들의 폭발적인 반응을 얻으며 약 3천만 명에 달하는 이용자가 해당 서비스를 이용했습니다. 프로젝트를 시작할 당시 그는 전문적인 코딩이나 개발 역량을 갖추지 못했으며, 기업가가 되겠다는 거창한 꿈도 없었습니다. 대신 매일 아침 정부 보도자료의 한글 파일을 직접 열람하며 수작업으로 데이터를 정리했습니다. 언론사 보도와 교차 검증을 거치며 최신 현황을 직접 업데이트하는 끈기를 통해 서비스를 지속해서 운영해 나갔습니다."
     },
     {
       "title_en": "Why biologists sense an AI reckoning ahead",
