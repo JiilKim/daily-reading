@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 02:11:30",
+  "last_updated": "2027-01-01 02:21:19",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,116 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": null,
+      "title": "코펜하겐이 제시하는 친환경 해운의 나아갈 길",
+      "summary_kr": "덴마크는 기후변화대응지수(Climate Change Performance Index) 상위 5개국에 속하지만, 해운업을 포함한 국제 운송은 덴마크 배출량의 57%를 차지하는 주요 오염 산업입니다. 최근 바나나 노란색의 전기 여객선이 물살을 가르며 운항하는 등 친환경 전환을 위한 시도가 이루어지고 있습니다."
+    },
+    {
+      "title_en": "Postdoc Portrait: Sayantap Datta Explores Cancer Metabolism in Sarcoma<strong>&nbsp;</strong>",
+      "url": "https://www.the-scientist.com/postdoc-portrait-sayantap-datta-explores-cancer-metabolism-in-sarcoma-75416",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57710/sayantap-datta-800-x-5605-t.jpg",
+      "title": "박사후연구원 사얀탑 다타, 육종의 암 대사 연구 조명",
+      "summary_kr": "한 박사후연구원이 소아 육종(pediatric sarcoma) 세포가 표적 치료제에서 살아남기 위해 대사 과정을 재조정하는 방식을 지도화하고 있다."
+    },
+    {
+      "title_en": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+      "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/Klos-Cassandra_BosGlobeM_Hardiman_211-645x645.jpg",
+      "title": "미국에서 둔위 분만을 지원해 온 마지막 의사 중 한 명의 은퇴 임박",
+      "summary_kr": "제왕절개의 대안으로 둔위 분만(breech births)을 지원해 온 미국 내 마지막 의사 중 한 명이 은퇴를 계획하고 있으며, 그의 빈자리를 누가 채울 것인지에 대한 우려가 제기되고 있다."
+    },
+    {
+      "title_en": "Opinion: The most-read First Opinions of 2026",
+      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/10/https___cdn.sanity.io_images_xq1bjtf4_production_964fa47326a827f12bf336e880b2fdc4665711e6-5973x4480-1-645x645.jpg",
+      "title": "오피니언: 2026년 가장 많이 읽힌 퍼스트 오피니언 에세이",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-1230308380-645x645.jpg",
+      "title": "STAT+: 2026년 최고의 의학적 발전",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "3 trends to watch in trust in science",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+      "source": "STAT News",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://www.statnews.com/wp-content/uploads/2026/12/3towatch-trust-1-645x645.jpg",
+      "title": "과학에 대한 신뢰 회복을 위해 주목해야 할 3가지 트렌드",
+      "summary_kr": "다가오는 한 해는 과학 및 공중보건 분야의 신뢰를 회복하기 위한 노력이 성과를 거두고 있는지 확인함으로써 단서들을 제공할 것입니다."
+    },
+    {
+      "title_en": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-500x500.jpg",
+      "title": "균류로 오인되었던 아마존의 토착 빵, 실제로는 인간이 만든 빵으로 밝혀져",
+      "summary_kr": "균류로 잘못 알려졌던 아마존의 토착 빵은 인간이 직접 만들고 토양에 보관했던 것으로 나타났다."
+    },
+    {
+      "title_en": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "Wired",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
+      "title": "간호사가 전하는 AI 의료 기록 보조 시스템에 대한 환자의 이해",
+      "summary_kr": "인공지능(AI)은 앞으로 진료실에서 환자와 의사의 진료 내용을 기록하고 음성을 텍스트로 변환하는 역할을 맡게 될 가능성이 높습니다. 본 기사에서는 환자가 알아야 할 AI 의료 기록 보조 시스템(AI medical scribe)의 이점과 위험성, 그리고 환자로서 보장받는 권리에 대해 설명합니다."
+    },
+    {
+      "title_en": "Seres caps 2026 with search for a new home for live biotherapeutics",
+      "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": null,
+      "title": "세레스 테라퓨틱스, 생체치료제 연구의 새로운 전환점 맞이해",
+      "summary_kr": "세레스 테라퓨틱스(Seres Therapeutics)의 15년에 걸친 분변 기반 치료제 개발 여정이 막바지에 이를 수 있다는 가능성이 제기되었습니다. 매사추세츠주 케임브리지에 위치한 이 생명공학 기업은 새로운 연구 및 개발 방향을 모색하고 있습니다."
+    },
+    {
+      "title_en": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+      "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+      "source": "Endpoints News",
+      "category": "News",
+      "date": "2027-01-01",
+      "image_url": null,
+      "title": "릴리, 노보 노디스크 신약 견제 위해 젭바운드 가격 인하",
+      "summary_kr": "일라이 릴리는 세계에서 가장 많이 팔리는 비만 치료제 젭바운드(Zepbound)의 처음 두 달간 가격을 100달러 인하하기로 결정했다. 이번 조치는 노보 노디스크의 신규 경쟁 약물인 글렘웨이(Glemway)의 판매를 억제하기 위한 전략으로 풀이된다."
+    },
+    {
+      "title_en": "한국 공장들 3년뒤에 괜찮겠어? (테슬라 옵티머스)",
+      "url": "https://www.youtube.com/shorts/Zq_45ni_sqg",
+      "source": "B_ZCF YouTube",
+      "category": "Video",
+      "date": "2027-01-01",
+      "image_url": "https://i3.ytimg.com/vi/Zq_45ni_sqg/hqhqdefault.jpg",
+      "title": "테슬라 휴머노이드 로봇 옵티머스의 진화와 자율 작업 기술 발전",
+      "summary_kr": "이 영상은 테슬라의 휴머노이드 로봇인 옵티머스의 최신 자율 동작 테스트와 기술 개발 현황을 조명합니다. 공개된 영상 속 옵티머스는 원격 제어 없이 완전 자율 방식으로 야외에서 축구 경기를 수행합니다. 로봇들은 공을 다루며 능숙하게 드리블을 하고 상대를 제치는 등 유연한 움직임을 선보입니다. 옵티머스 개발자는 매주 테스트를 거듭할수록 로봇이 더욱 빠르고 똑똑하게 발전하고 있다고 설명합니다. 또한 옵티머스는 물건을 집는 과정에서 실수가 발생하더라도 스스로 자세를 재조정하여 다시 집어 올리는 자율 판단 능력을 갖추고 있습니다. 테슬라는 이러한 반복적인 학습과 실수 개선을 위해 '옵티머스 아카데미'를 구축하여 운영하고 있습니다. 로봇은 이곳에서 수많은 연습을 통해 동작을 보정하고 지속적으로 작업 숙련도를 높여갑니다. 개발진은 불과 2년 전만 해도 휴머노이드 로봇이나 로보택시와 같은 기술이 공상과학처럼 여겨졌다고 회상합니다. 하지만 현재는 가상의 상상이 아닌 실제 현실 속 기술로 구현되어 빠르게 상용화 단계로 나아가고 있습니다. 옵티머스의 이러한 비약적인 기술 발전은 향후 공장 자동화와 제조업 현장의 고용 지형에 큰 변화를 불러올 것으로 예상됩니다."
+    },
     {
       "title_en": "Job titles of the future: Neural implant trainer",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
