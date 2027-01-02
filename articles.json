@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 02:21:19",
+  "last_updated": "2027-01-02 01:53:33",
   "failed_queue": [
     {
       "title_en": "열심히 번역하고 있습니다 잘봐주세요 (샘알트먼 G20)",
@@ -21,6 +21,86 @@
     }
   ],
   "articles": [
+    {
+      "title_en": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Tech Rev",
+      "category": "News",
+      "date": "2027-01-02",
+      "image_url": null,
+      "title": "숨쉬는 것이 편안해질 때까지",
+      "summary_kr": "정보가 부족하여 요약본을 만들지 못했음."
+    },
+    {
+      "title_en": "Postdoc Portrait: Lauren Ward Studies How Chemical Exposures Affect Health",
+      "url": "https://www.the-scientist.com/postdoc-portrait-lauren-ward-studies-how-chemical-exposures-affect-health-75436",
+      "source": "The Scientist",
+      "category": "News",
+      "date": "2027-01-02",
+      "image_url": "https://cdn.the-scientist.com/assets/image/57784/lauren-ward-800-x-5606-t.jpg",
+      "title": "박사후연구원 로런 워드: 화학물질 노출이 건강에 미치는 영향 연구",
+      "summary_kr": "본 박사후연구원은 PFAS, 금속, 살충제를 비롯한 일상적인 화학물질 노출이 면역 체계 및 감염병과 어떻게 상호작용하는지 조사하고 있습니다."
+    },
+    {
+      "title_en": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2027-01-02",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-500x500.jpg",
+      "title": "비눗방울로 구현하는 이국적인 양자 소용돌이 모델",
+      "summary_kr": "장애물을 지나 흐르는 비눗방울 용액을 설명하는 수학적 계산이 양자 거동과 일치하는 것으로 나타났다."
+    },
+    {
+      "title_en": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2027-01-02",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-500x500.jpg",
+      "title": "세균 잔해가 세포의 내부 시계를 재설정할 수 있다",
+      "summary_kr": "세포마다 세균 잔해에 대한 반응이 다르게 나타나지만, 이러한 효과를 매개하는 요인은 아직 알려지지 않았다."
+    },
+    {
+      "title_en": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2027-01-02",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-500x500-1798727981.jpg",
+      "title": "코드의 여왕들: NSA의 최고 비밀 숨은 주역들을 만나다",
+      "summary_kr": "아일린 벅홀츠(Eileen Buckholtz)의 신간은 1960년대, 70년대, 80년대 동안 미국 국가안보국(NSA)에서 활약했던 여성 컴퓨터 전문가들의 이야기를 다루고 있습니다."
+    },
+    {
+      "title_en": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "source": "Ars Technica",
+      "category": "News",
+      "date": "2027-01-02",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-500x500.jpg",
+      "title": "새로운 환경에서 덩치를 키운 고대의 특이한 오징어",
+      "summary_kr": "오징어 가계도의 고립된 가지에 속하는 고대의 한 오징어가 새로운 환경에서 덩치를 키운 것으로 나타났다."
+    },
+    {
+      "title_en": "Divergent early tauopathy mechanistic trajectories revealed by distinct FTD-associated <i>MAPT</i> mutations in mice",
+      "url": "https://www.nature.com/articles/s41593-026-02537-0",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2027-01-02",
+      "image_url": null,
+      "title": "전두측두엽 치매 연관 MAPT 돌연변이에 따라 서로 다른 초기 타우병증 기전 경로 확인",
+      "summary_kr": "네이처 뉴로사이언스(Nature Neuroscience)에 발표된 연구에 따르면, 전두측두엽 치매(Frontotemporal dementia)와 연관된 서로 다른 MAPT 돌연변이가 초기 타우병증(tauopathy)에서 각기 다른 기전 경로를 유발하는 것으로 나타났다. S305N 돌연변이는 타우 과인산화(tau hyperphosphorylation), 세포골격 손상, 시냅스 소실과 연관되어 있는 반면, P301S 돌연변이는 타우 시딩(tau seeding) 및 염색질 변화와 관련이 있었다. 이러한 결과는 타우병증의 이질성에 대한 기저 원인을 시사한다."
+    },
+    {
+      "title_en": "Tau accumulation in temporal lobe epilepsy related to network changes and memory",
+      "url": "https://www.nature.com/articles/s41593-026-02527-2",
+      "source": "Nature Neuroscience",
+      "category": "Paper",
+      "date": "2027-01-02",
+      "image_url": null,
+      "title": "측두엽 간질 환자의 뇌 네트워크 변화 및 기억력 저하와 연관된 타우 축적",
+      "summary_kr": "측두엽 간질은 인지 기능 저하와 연관되어 있으나 살아있는 뇌에서의 타우(tau) 병리 간의 관계는 여전히 불분명했습니다. 이번 연구에서 저자들은 환자들에게서 널리 관찰되는 타우 축적이 뇌 네트워크 조직 및 저하된 기억력 수행 능력과 연관되어 있음을 밝혔습니다."
+    },
     {
       "title_en": "How Copenhagen charts a path forward for clean shipping",
       "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
